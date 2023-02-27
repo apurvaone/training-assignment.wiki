@@ -6,11 +6,18 @@ Git configuration allows users to customize and configure their Git environment.
 
 Example commands:
 
-git config --global user.name "John Doe" - set the username globally 
-git config --global user.email johndoe@example.com - set the email globally
+> git config --global user.name "Apurva Shukla" - set the username globally 
+
+> git config --global user.email "apurvashukla15@gmill.com" - set the email globally> 
 
 ## Repository
 A Git repository is a directory that contains a collection of files and directories, along with metadata that describes the history of changes made to them. Git repositories can be created using the git init command.
+
+commonly used Git commands related to repositories:
+
+* git init: Initializes a new Git repository in the current directory.
+* git clone <repository-url>: Clones an existing Git repository from the specified URL.
+* git remote add <remote-name> <remote-url>: Adds a new remote repository to your local repository, identified by the specified remote name.
 
 ## Commit
 A commit is a snapshot of changes made to a Git repository. A commit can be thought of as a record of changes made to the repository at a specific point in time. To commit changes in Git, use the git commit command.
