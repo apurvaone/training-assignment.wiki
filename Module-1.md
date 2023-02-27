@@ -10,6 +10,9 @@ Example commands:
 
 > git config --global user.email "apurvashukla15@gmill.com" - set the email globally> 
 
+<img width="600" alt="git config" src="https://user-images.githubusercontent.com/57245377/221580780-554274b5-4e1d-41cf-b536-a08b2d9e9e11.png">
+
+
 ## Repository
 A Git repository is a directory that contains a collection of files and directories, along with metadata that describes the history of changes made to them. Git repositories can be created using the git init command.
 
@@ -19,8 +22,14 @@ commonly used Git commands related to repositories:
 * git clone <repository-url>: Clones an existing Git repository from the specified URL.
 * git remote add <remote-name> <remote-url>: Adds a new remote repository to your local repository, identified by the specified remote name.
 
+<img width="600" alt="git_init" src="https://user-images.githubusercontent.com/57245377/221580898-c324de4f-18bd-4e35-ad33-37ab39ec89c6.png">
+
+
 ## Commit
 A commit is a snapshot of changes made to a Git repository. A commit can be thought of as a record of changes made to the repository at a specific point in time. To commit changes in Git, use the git commit command.
+
+<img width="600" alt="git commit" src="https://user-images.githubusercontent.com/57245377/221580962-96f37441-0332-44d9-82c8-8219cd3cbe68.png">
+
 
 ## Stages of a file - Untracked, Staged, Tracked & Modified/Dirty
 Files in a Git repository can be in one of several stages:
@@ -29,6 +38,9 @@ Files in a Git repository can be in one of several stages:
 * Staged: A file is staged when it has been marked to be included in the next commit.
 * Tracked: A file is tracked when it has been committed to the repository.
 * Modified/Dirty: A file is modified or dirty when it has been changed since the last commit.
+
+<img width="600" alt="git stages" src="https://user-images.githubusercontent.com/57245377/221581022-2e0363f1-70c5-4ecf-88f3-068844a42737.png">
+
 
 ## .gitignore
 The .gitignore file is used to specify files or directories that should be ignored by Git. This can be useful for excluding files that are not necessary for the project or that should not be committed to the repository.
