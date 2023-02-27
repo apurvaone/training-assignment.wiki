@@ -1,3 +1,113 @@
-Welcome to the training-assignment wiki!
+# Github
+
+
+## Configuration - Git config
+Git configuration allows users to customize and configure their Git environment. The Git configuration file is located in the user's home directory (~/.gitconfig). The git config command can be used to view and modify Git configuration settings.
+
+Example commands:
+
+git config --global user.name "John Doe" - set the username globally 
+git config --global user.email johndoe@example.com - set the email globally
+
+## Repository
+A Git repository is a directory that contains a collection of files and directories, along with metadata that describes the history of changes made to them. Git repositories can be created using the git init command.
+
+## Commit
+A commit is a snapshot of changes made to a Git repository. A commit can be thought of as a record of changes made to the repository at a specific point in time. To commit changes in Git, use the git commit command.
+
+## Stages of a file - Untracked, Staged, Tracked & Modified/Dirty
+Files in a Git repository can be in one of several stages:
+
+* Untracked: A file is untracked when it has been added to the repository but not yet committed.
+* Staged: A file is staged when it has been marked to be included in the next commit.
+* Tracked: A file is tracked when it has been committed to the repository.
+* Modified/Dirty: A file is modified or dirty when it has been changed since the last commit.
+
+## .gitignore
+The .gitignore file is used to specify files or directories that should be ignored by Git. This can be useful for excluding files that are not necessary for the project or that should not be committed to the repository.
+
+Example .gitignore contents:
+
+```
+# Ignore build directories
+build/
+
+# Ignore log files
+*.log
+
+# Ignore files with a .tmp extension
+*.tmp
+
+```
+
+
+## Log command
+The git log command displays a list of commit history for a Git repository. By default, it displays the most recent commits first. The output includes the commit message, author, date, and commit hash.
+
+Example commands:
+
+git log - show the commit history
+git log --oneline - show a more compact version of the commit history with only the commit hash and message
+
+
+## Reset and Revert
+git reset and git revert are two commands that can be used to undo changes in a Git repository.
+
+git reset moves the HEAD pointer to a previous commit, effectively removing any commits that come after it. This command is used to "undo" changes that have not been pushed to a remote repository.
+
+git revert creates a new commit that undoes the changes made in a previous commit. This command is used to "undo" changes that have already been pushed to a remote repository.
+
+Example commands:
+
+git reset HEAD~1 - undo the last commit
+git revert HEAD - create a new commit that undoes the changes made in the last commit
+
+
+## Cherry Pick
+git cherry-pick allows users to apply a specific commit from one branch to another branch. This can be useful for bringing changes from one branch into another without merging the entire branch.
+
+Example commands:
+
+git cherry-pick <commit hash> - apply the commit with the given hash to the current branch
+
+## Merge conflicts
+
+Merge conflicts occur when two or more people make changes to the same file or line of code, and then try to merge their changes together. The merge tool will try to automatically merge the changes, but if it detects conflicts, it will pause the merge and ask you to resolve the conflicts manually. This typically involves reviewing the conflicting changes, deciding which changes to keep and which to discard, and then making the necessary edits to the file.
+
+## Stashing
+
+Stashing is a way to temporarily save changes to your working directory without committing them to the Git repository. This can be useful if you need to switch to a different branch or work on a different task, but don't want to commit your changes yet. Stashing allows you to save your changes and come back to them later, without cluttering up your commit history. You can stash your changes using the git stash command, and then apply the stash later using git stash apply.
+
+## Remote
+
+In Git, a remote is a copy of a Git repository that is hosted on a separate server or location from your local machine. When you clone a repository, Git automatically sets up a remote named "origin" that points to the repository you cloned from. You can add additional remotes using the git remote add command, and then fetch changes from those remotes using git fetch. You can also push your local changes to a remote using git push, and pull changes from a remote using git pull. Remotes are an essential part of collaborating on a Git project with other developers.
+
+## Git and GitHub
+
+Git is a distributed version control system for tracking changes in source code during software development. GitHub and GitLab are web-based platforms that provide a graphical interface for managing Git repositories.
+
+## Pull & Push
+
+Git is a distributed version control system that allows multiple developers to work on the same codebase simultaneously. Push and pull are two of the most common Git commands that allow developers to share code changes with each other.
+
+push command is used to upload local repository content to a remote repository.
+pull command is used to download remote repository content to a local repository.
+
+## GitHub & GitLab
+
+GitHub and GitLab are web-based platforms that provide a graphical interface for managing Git repositories. These platforms are used by developers to collaborate on code, track changes, and manage software development projects.
+
+GitHub is a web-based Git repository hosting service that offers collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
+GitLab is another web-based Git repository hosting service that offers similar features to GitHub, but it is open-source and can be self-hosted.
+Merge Request
+A Merge Request is a feature in GitLab that allows developers to propose changes to a project's codebase. This feature enables developers to collaborate on code changes, review each other's work, and merge changes into the main codebase.
+
+## Pull Request
+A Pull Request is a feature in GitHub that allows developers to propose changes to a project's codebase. This feature enables developers to collaborate on code changes, review each other's work, and merge changes into the main codebase.
+
+## Forking
+Forking is the process of creating a copy of a repository in GitHub or GitLab. This feature enables developers to work on a codebase without affecting the original codebase. Forking is often used when developers want to contribute to a project, but they don't have permission to make changes to the original codebase.
+
+Forking also enables developers to experiment with new features or functionality without affecting the original codebase. Once the changes have been made, developers can submit a Pull Request or Merge Request to merge the changes back into the original codebase.
 
 
