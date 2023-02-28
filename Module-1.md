@@ -65,8 +65,8 @@ The git log command displays a list of commit history for a Git repository. By d
 
 Example commands:
 
-git log - show the commit history
-git log --oneline - show a more compact version of the commit history with only the commit hash and message
+git log - shows the commit history
+git log --oneline - shows a more compact version of the commit history with only the commit hash and message
 
 
 ## Reset and Revert
