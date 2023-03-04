@@ -135,3 +135,100 @@ public class ExampleClass {
 }
 ```
 
+# OOPs
+
+Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. OOP is used to organize and structure code in a way that is easy to understand and maintain. The four pillars of OOP are encapsulation, inheritance, polymorphism, and abstraction.
+
+## Encapsulation
+Encapsulation is a mechanism in Java that allows you to hide the implementation details of a class from other classes. This is done by making the class variables private and providing public getter and setter methods to access and modify them.
+
+Example:
+```
+public class ExampleClass {
+    private int exampleVariable;
+    public int getExampleVariable() {
+        return exampleVariable;
+    }
+    public void setExampleVariable(int exampleVariable) {
+        this.exampleVariable = exampleVariable;
+    }
+}
+```
+## Inheritance
+
+Inheritance is a mechanism in Java that allows you to create a new class based on an existing class. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
+
+Example:
+```
+public class Animal {
+    public void eat() {
+        System.out.println("Eating...");
+    }
+}
+public class Dog extends Animal {
+    public void bark() {
+        System.out.println("Barking...");
+    }
+}
+```
+
+## Polymorphism
+Polymorphism is a mechanism in Java that allows you to use a single interface to represent multiple different types of objects. This is done through method overloading and method overriding. Polymorphism is used to write more flexible and reusable code.
+
+Example:
+```
+public interface Shape {
+    public void draw();
+}
+public class Circle implements Shape {
+    public void draw() {
+        System.out.println("Drawing Circle...");
+    }
+}
+public class Rectangle implements Shape {
+    public void draw() {
+        System.out.println("Drawing Rectangle...");
+    }
+}
+
+```
+
+## Overriding/Overloading
+
+Overriding is a mechanism in Java that allows you to provide a new implementation for a method that already exists in a superclass. This is done by creating a method in the subclass with the same name, return type, and parameters as the method in the superclass.
+
+Example:
+```
+public class Animal {
+    public void makeSound() {
+        System.out.println("Animal is making a sound...");
+    }
+}
+public class Dog extends Animal {
+    public void makeSound() {
+        System.out.println("Dog is barking...");
+    }
+}
+```
+
+Overloading is a mechanism in Java that allows you to create multiple methods with the same name, but with different parameters. Overloading is used to create methods with different functionalities but with the same name for easy invocation.
+
+Example:
+
+```
+public class ExampleClass {
+    public void exampleMethod() {
+        //method body here
+    }
+    public void exampleMethod(int arg) {
+        //method body here
+    }
+    public void exampleMethod(String arg) {
+        //method body here
+    }
+}
+
+```
+
+
+
