@@ -528,5 +528,218 @@ String dateString = dateFormat.format(date);
 
 The java.time package introduced in Java 8 provides a new set of classes for working with dates and times, including LocalDate, LocalTime, LocalDateTime, ZonedDateTime, Period, Duration, and more. These classes provide improved functionality over the Date and Calendar classes, and are recommended for new development.
 
+# Wrapper Classes
+
+Wrapper classes are classes that encapsulate primitive types within an object. In Java, there are eight primitive types, and each has a corresponding wrapper class. The wrapper classes provide a mechanism to convert primitive data types into objects and vice versa.
+
+The eight wrapper classes in Java are:
+
+* Byte
+* Short
+* Integer
+* Long
+* Float
+* Double
+* Character
+* Boolean
+
+## Using Wrapper Classes
+
+Wrapper classes can be used in a variety of ways, such as:
+
+* Converting primitive data types into objects
+* Performing mathematical operations on primitive data types
+* Storing primitive data types in collections or arrays
+* Creating Wrapper Objects
+* Wrapper objects can be created using the constructor of the corresponding wrapper class.
+
+Example:
+
+```
+Integer myInt = new Integer(10);
+Double myDouble = new Double(3.14);
+Character myChar = new Character('a');
+Boolean myBoolean = new Boolean(true);
+```
+
+## Autoboxing
+
+Autoboxing is the automatic conversion of a primitive type into its corresponding wrapper class. Autoboxing allows us to use primitive data types as objects without the need for explicit instantiation of the wrapper class.
+
+Example:
+```
+int myInt = 10;
+Integer myInteger = myInt; // autoboxing
+
+```
+
+## Wrapper Objects Conversion
+Wrapper objects can be converted to primitive data types using the xxxValue() methods provided by the wrapper classes.
+
+Example:
+```
+Integer myInt = new Integer(10);
+int primitiveInt = myInt.intValue(); // converting Integer to int
+```
+
+#Garbage Collection
+
+Garbage collection is an automatic memory management process in Java. It is the process of reclaiming memory that is no longer being used by the program. In Java, the garbage collector runs in the background, periodically scanning the heap for objects that are no longer referenced by the program.
+
+The garbage collector identifies and deletes objects that are no longer being used by the program, freeing up memory for new objects to be created. Garbage collection ensures that memory is used efficiently, preventing memory leaks and out-of-memory errors.
+
+## Java Memory Management Overview
+
+Java's memory management is automatic and transparent to the developer. Memory is managed by the Java Virtual Machine (JVM), which provides a heap where objects are allocated and managed.
+
+Java's memory management consists of three main components:
+
+* Heap: This is where objects are allocated and managed. The heap is divided into two areas: the young generation and the old generation.
+* Stack: This is where method calls and local variables are stored. The stack is organized as a stack of frames, with each frame containing the state of a method invocation.
+* Method Area: This is where class-level data is stored, such as class definitions, static variables, and method code.
+
+When an object is created in Java, memory is allocated from the heap. When an object is no longer referenced by the program, it becomes eligible for garbage collection. The garbage collector periodically scans the heap for objects that are no longer referenced and frees up memory for new objects to be created.
+
+Java's memory management is designed to be automatic and efficient, reducing the risk of memory leaks and other memory-related issues. However, it is important for developers to understand how memory is managed in Java to avoid common pitfalls and optimize their programs for performance.
+
+
+# Collections and Generics
+
+Collections and generics are important concepts in Java programming. Collections are used to store and manipulate groups of objects, while generics provide a mechanism for creating parameterized types.
+
+## HashCode and Equals methods
+
+In Java, the hashCode() and equals() methods are used to compare objects for equality. The hashCode() method returns an integer value that represents the object's unique hash code, while the equals() method compares two objects for equality.
+
+When implementing the equals() method, it is important to also implement the hashCode() method to ensure that equal objects have the same hash code.
+
+Example:
+
+```
+public class Person {
+    private int id;
+    private String name;
+    
+    // constructors, getters and setters
+    
+    @Override
+    public boolean equals(Object obj) {
+        if (obj == this) return true;
+        if (!(obj instanceof Person)) return false;
+        Person other = (Person) obj;
+        return other.getId() == this.getId() &&
+               other.getName().equals(this.getName());
+    }
+    
+    @Override
+    public int hashCode() {
+        return Objects.hash(id, name);
+    }
+}
+
+```
+
+## Collections classes
+
+The java.util package provides a set of classes that implement various collection types, such as lists, sets, and maps. These classes provide a convenient and efficient way to store and manipulate groups of objects.
+
+Example:
+
+```
+List<String> myList = new ArrayList<String>();
+myList.add("John");
+myList.add("Mary");
+myList.add("Bob");
+
+Set<Integer> mySet = new HashSet<Integer>();
+mySet.add(1);
+mySet.add(2);
+mySet.add(3);
+
+Map<String, Integer> myMap = new HashMap<String, Integer>();
+myMap.put("John", 30);
+myMap.put("Mary", 25);
+myMap.put("Bob", 40);
+```
+
+## Comparator and Comparable interfaces
+
+The Comparator and Comparable interfaces are used to define custom sorting order for objects. Comparable is an interface that defines a natural ordering for objects, while Comparator is an interface that defines a custom ordering.
+
+Example:
+
+```
+public class Person implements Comparable<Person> {
+    private String name;
+    private int age;
+    
+    // constructors, getters and setters
+    
+    @Override
+    public int compareTo(Person other) {
+        return this.getAge() - other.getAge();
+    }
+}
+
+List<Person> myList = new ArrayList<Person>();
+myList.add(new Person("John", 30));
+myList.add(new Person("Mary", 25));
+myList.add(new Person("Bob", 40));
+
+Collections.sort(myList); // sorts by age in ascending order
+```
+
+## Collections Sorting
+
+The Collections class provides a set of static methods that can be used to sort collections. The sort() method is used to sort a collection in natural order, while the sort() method that takes a Comparator argument is used to sort a collection using a custom ordering.
+
+Example:
+
+```
+List<String> myList = new ArrayList<String>();
+myList.add("John");
+myList.add("Mary");
+myList.add("Bob");
+
+Collections.sort(myList); // sorts in natural order
+
+Collections.sort(myList, new Comparator<String>() {
+    public int compare(String s1, String s2) {
+        return s1.length() - s2.length();
+    }
+}); // sorts by length of strings in ascending order
+
+```
+
+## Generics
+Generics provide a way to create parameterized types, enabling the type safety of a programming language to be extended to collections and other generic types. Generics allow a single class or method to be used with different types of objects.
+
+Generics are defined using angle brackets (< and >), and can be used with classes, interfaces, and methods. The type parameter is specified inside the angle brackets, and can be any valid Java type.
+
+Example:
+
+```
+public class Box<T> {
+    private T item;
+    
+    public void setItem(T item) {
+        this.item = item;
+    }
+    
+    public T getItem() {
+        return item;
+    }
+}
+
+Box<String> boxOfStrings = new Box<String>();
+boxOfStrings.setItem("Hello");
+String s = boxOfStrings.getItem();
+
+Box<Integer> boxOfIntegers = new Box<Integer>();
+boxOfIntegers.setItem(42);
+int i = boxOfIntegers.getItem();
+
+```
+
 
 
