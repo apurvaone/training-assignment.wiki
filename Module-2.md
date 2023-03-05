@@ -741,5 +741,84 @@ int i = boxOfIntegers.getItem();
 
 ```
 
+# File IO
+
+File I/O (input/output) is a way of working with files to read from and write to them. Java provides a variety of classes to work with files and streams.
+
+## File Class
+The File class is used to work with files and directories on the file system. It provides methods for creating, deleting, and renaming files and directories.
+
+Example:
+```
+File file = new File("example.txt");
+if (!file.exists()) {
+    file.createNewFile();
+}
+File directory = new File("example_directory");
+if (!directory.exists()) {
+    directory.mkdir();
+}
+```
+
+## FileInputStream and FileOutputStream Classes
+
+The FileInputStream and FileOutputStream classes are used to read and write files as streams of bytes. They can be used to read and write any type of file, including text files and binary files.
+
+Example:
+
+```
+try (FileInputStream input = new FileInputStream("example.txt");
+     FileOutputStream output = new FileOutputStream("example_copy.txt")) {
+    byte[] buffer = new byte[1024];
+    int bytesRead;
+    while ((bytesRead = input.read(buffer)) != -1) {
+        output.write(buffer, 0, bytesRead);
+    }
+} catch (IOException e) {
+    e.printStackTrace();
+}
+
+```
+
+## BufferedReader and BufferedWriter Classes
+
+The BufferedReader and BufferedWriter classes are used to read and write text files. They can be used to read and write text files line by line, which is more efficient than reading and writing the entire file at once.
+
+Example:
+
+```
+try (BufferedReader reader = new BufferedReader(new FileReader("example.txt"));
+     BufferedWriter writer = new BufferedWriter(new FileWriter("example_copy.txt"))) {
+    String line;
+    while ((line = reader.readLine()) != null) {
+        writer.write(line);
+        writer.newLine();
+    }
+} catch (IOException e) {
+    e.printStackTrace();
+}
+```
+
+## Class Hierarchy
+
+The File, InputStream, OutputStream, Reader, and Writer classes are all part of the Java I/O class hierarchy. The FileInputStream and FileOutputStream classes are subclasses of InputStream and OutputStream, respectively. The BufferedReader and BufferedWriter classes are subclasses of Reader and Writer, respectively.
+
+```
+    java.lang.Object
+        |
+    java.io.InputStream        java.io.OutputStream
+        |                             |
+    java.io.FileInputStream   java.io.FileOutputStream
+                                |
+                           java.io.FilterOutputStream
+                                |
+                           java.io.PrintStream
+                                
+    java.io.Reader             java.io.Writer
+        |                             |
+    java.io.BufferedReader   java.io.BufferedWriter
+
+```
+
 
 
