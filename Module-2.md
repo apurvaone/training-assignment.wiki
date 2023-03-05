@@ -821,4 +821,93 @@ The File, InputStream, OutputStream, Reader, and Writer classes are all part of 
 ```
 
 
+# Java Stream API
+
+The Java Stream API provides a convenient and efficient way to process collections of data. It is a modern way to process data that is functional in nature and uses lambda expressions.
+
+## Lambda Expressions
+
+Lambda expressions are a way to create anonymous functions in Java. They are used extensively in the Stream API to provide concise and readable code for processing collections.
+
+Example:
+```
+List<String> list = Arrays.asList("apple", "banana", "orange");
+list.stream()
+    .filter(s -> s.startsWith("a"))
+    .forEach(System.out::println);
+```
+
+## Functional Interfaces
+
+Functional interfaces are interfaces that have only one abstract method. They are used extensively in the Stream API as the types of lambda expressions.
+
+Example:
+```
+@FunctionalInterface
+interface MyFunctionalInterface {
+    void doSomething();
+}
+
+```
+
+## Supplier, Consumer, and BiConsumer
+
+The Supplier interface represents a function that takes no arguments and returns a value. The Consumer interface represents a function that takes an argument and returns no value. The BiConsumer interface represents a function that takes two arguments and returns no value.
+
+Example:
+
+```
+Supplier<Integer> supplier = () -> 42;
+Consumer<String> consumer = s -> System.out.println(s);
+BiConsumer<String, Integer> biConsumer = (s, i) -> System.out.println(s + i);
+
+```
+
+## Predicate and BiPredicate
+
+The Predicate interface represents a function that takes an argument and returns a boolean value. The BiPredicate interface represents a function that takes two arguments and returns a boolean value.
+
+Example:
+
+```
+Predicate<String> predicate = s -> s.startsWith("a");
+BiPredicate<String, Integer> biPredicate = (s, i) -> s.length() == i;
+```
+
+## Function and BiFunction
+
+The Function interface represents a function that takes an argument and returns a value. The BiFunction interface represents a function that takes two arguments and returns a value.
+
+Example:
+
+```
+Function<String, Integer> function = s -> s.length();
+BiFunction<String, Integer, String> biFunction = (s, i) -> s.substring(0, i);
+```
+
+## UnaryOperator and BinaryOperator
+
+The UnaryOperator interface represents a function that takes one argument and returns a value of the same type. The BinaryOperator interface represents a function that takes two arguments of the same type and returns a value of the same type.
+
+Example:
+```
+UnaryOperator<Integer> unaryOperator = i -> i * i;
+BinaryOperator<Integer> binaryOperator = (i1, i2) -> i1 + i2;
+```
+## Using Java Streams with Collections
+
+Java Streams can be used to process any type of collection, including lists, sets, and maps.
+
+Example:
+
+```
+List<String> list = Arrays.asList("apple", "banana", "orange");
+list.stream()
+    .filter(s -> s.startsWith("a"))
+    .map(String::toUpperCase)
+    .forEach(System.out::println);
+```
+This code creates a stream from the list, filters out all the elements that do not start with "a", converts the remaining elements to upper case, and then prints them to the console.
+
+
 
