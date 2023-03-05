@@ -1209,7 +1209,7 @@ System.out.println(t1.getCount() + t2.getCount());
 ```
 In this example, the increment() method is marked as synchronized to ensure that only one thread can modify the count variable at a time.
 
-# Locks:
+## Locks:
 
 Locks are used to synchronize access to shared resources and to prevent thread interference and memory consistency errors. They provide a more flexible way to obtain and release locks than the synchronized block.
 
