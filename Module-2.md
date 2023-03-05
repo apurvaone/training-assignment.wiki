@@ -394,8 +394,139 @@ for (int i = 0; i < 10; i++) {
             break outer;
         }
         if (i == 3 && j == 3) {
-            continue;
+            continue;}
+       }
 ```
+
+
+# Exceptions in Java
+
+Exceptions in Java are a way of handling errors and unexpected situations in a program. When an error occurs, an exception object is created and thrown by the Java runtime system. If the exception is not caught and handled, the program will terminate with an error message.
+
+## Using Try-Catch and Try-with-Resource
+
+The try-catch block in Java is used to catch exceptions that may be thrown by a piece of code. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
+
+Example:
+
+```
+try {
+    // Code that might throw an exception
+} catch (ExceptionType e) {
+    // Code that handles the exception
+}
+```
+
+The try-with-resources block is used to automatically close resources that are opened in the try block. The resources must implement the AutoCloseable interface.
+
+Example:
+```
+try (BufferedReader reader = new BufferedReader(new FileReader("file.txt"))) {
+    // Code that reads from the file
+} catch (IOException e) {
+    // Code that handles the exception
+}
+```
+
+## Finally
+
+The finally block in Java is used to execute code that should always be executed, regardless of whether an exception is thrown or not. The finally block is typically used to release resources that were acquired in the try block.
+
+Example:
+```
+try {
+    // Code that might throw an exception
+} catch (ExceptionType e) {
+    // Code that handles the exception
+} finally {
+    // Code that is always executed
+}
+```
+
+## Exception Hierarchy
+The Java exception hierarchy is a tree-like structure that represents the relationships between different types of exceptions. At the top of the hierarchy is the Throwable class, which has two subclasses: Error and Exception. Error objects represent serious errors that cannot be handled by the program, while Exception objects represent less serious errors that can be handled by the program.
+
+Exception has many subclasses, such as IOException, NullPointerException, NumberFormatException, and so on.
+
+## Creating a Custom Exception
+In Java, it is possible to create your own exception classes by extending the Exception class or one of its subclasses. Custom exceptions are useful when you want to create a specific type of exception that is not covered by the standard Java exception classes.
+
+Example:
+```
+public class MyException extends Exception {
+    public MyException(String message) {
+        super(message);
+    }
+}
+
+try {
+    // Code that might throw a MyException
+} catch (MyException e) {
+    // Code that handles the exception
+}
+```
+
+# Strings in Java
+
+Strings in Java are used to represent a sequence of characters. In Java, strings are objects of the String class. Strings are immutable, which means that once a string object is created, its value cannot be changed.
+
+## String, StringBuilder and StringBuffer
+
+In addition to the String class, Java provides two other classes for working with strings: StringBuilder and StringBuffer. These classes are used to create mutable strings, which means that their values can be changed.
+
+The StringBuffer class is thread-safe, which means that it can be safely accessed by multiple threads at the same time. The StringBuilder class is not thread-safe.
+
+## String Manipulation and Various Methods on String Class
+
+The String class in Java provides a wide range of methods for manipulating strings. Some of the most commonly used methods are:
+
+* length(): Returns the length of the string.
+* charAt(int index): Returns the character at the specified index.
+* substring(int beginIndex, int endIndex): Returns a new string that is a substring of the original string.
+* indexOf(String str): Returns the index of the first occurrence of the specified string.
+* split(String regex): Splits the string into an array of substrings based on the specified regular expression.
+* trim(): Returns a new string with leading and trailing white space removed.
+
+## String and Memory
+
+In Java, strings are stored in the heap memory. When a string object is created, it is stored in the heap memory and a reference to the object is returned. If another string object is created with the same value, it will be stored in a different location in memory.
+
+Because strings are immutable, creating a new string object every time a modification is made to a string can be inefficient in terms of memory usage. In these cases, it is recommended to use the StringBuilder or StringBuffer class to create mutable strings. These classes allow you to modify a string without creating a new object every time.
+
+# Dates in Java
+
+Working with dates in Java is done using the Date class and related classes in the java.time package, which were introduced in Java 8. Dates in Java are represented as the number of milliseconds since January 1, 1970, 00:00:00 GMT (also known as the "epoch").
+
+## Working with Dates and Time Zones
+The Date class represents a specific moment in time, but it does not contain any information about time zones. Time zones are handled in Java using the TimeZone class.
+
+To create a Date object representing the current date and time, you can use the new Date() constructor. To create a Date object representing a specific date and time, you can use the Date(long milliseconds) constructor, where milliseconds is the number of milliseconds since the epoch.
+
+To work with time zones in Java, you can use the TimeZone class. To get the default time zone for the system, you can use the TimeZone.getDefault() method. To set the time zone for a Calendar object, you can use the Calendar.setTimeZone(TimeZone timezone) method.
+
+## Date Parsing and Conversion
+To parse a string into a Date object, you can use the SimpleDateFormat class. The SimpleDateFormat class allows you to specify a pattern that describes the format of the date string.
+
+Example:
+
+```
+String dateString = "2023-03-05";
+SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
+Date date = dateFormat.parse(dateString);
+```
+
+To convert a Date object to a string, you can use the SimpleDateFormat class again.
+
+Example:
+
+```
+Date date = new Date();
+SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
+String dateString = dateFormat.format(date);
+
+```
+
+The java.time package introduced in Java 8 provides a new set of classes for working with dates and times, including LocalDate, LocalTime, LocalDateTime, ZonedDateTime, Period, Duration, and more. These classes provide improved functionality over the Date and Calendar classes, and are recommended for new development.
 
 
 
