@@ -2,6 +2,31 @@
 
 SQL (Structured Query Language) is a programming language used to manage and manipulate relational databases. SQL allows users to retrieve and modify data stored in tables, create new tables, define relationships between them, and apply various data operations such as sorting, filtering, and grouping.
 
+
+## MYSQL Data Types
+
+MySQL data types are used to define the type of data that can be stored in a database table column. Here are some commonly used MySQL data types:
+
+* INT - This data type is used to store integer values. The size of the integer can be defined by specifying the number of digits.
+
+* VARCHAR - This data type is used to store strings of variable length. The maximum length of the string can be specified.
+
+* CHAR - This data type is used to store strings of fixed length. The length of the string can be specified.
+
+* DATE - This data type is used to store date values in the format YYYY-MM-DD.
+
+* TIME - This data type is used to store time values in the format HH:MM:SS.
+
+* DATETIME - This data type is used to store date and time values in the format YYYY-MM-DD HH:MM:SS.
+
+* FLOAT - This data type is used to store floating-point values.
+
+* DOUBLE - This data type is used to store double-precision floating-point values.
+
+* BOOLEAN - This data type is used to store boolean values (true/false).
+
+TEXT - This data type is used to store large amounts of text data. The maximum size of the text can be specified.
+
 ## SQL Commands
 SQL commands can be broadly categorized into four types:
 
@@ -302,6 +327,36 @@ FULL OUTER JOIN Orders
 ON Customers.CustomerID = Orders.CustomerID;
 
 ```
+
+
+
+## MYSQL Aggregate Functions
+
+MySQL aggregate functions are used to perform calculations on a set of values and return a single value as a result. Here are some commonly used aggregate functions in MySQL
+
+
+* COUNT() - This function returns the number of rows that match the specified condition.
+
+* SUM() - This function returns the sum of all values in a column.
+
+* AVG() - This function returns the average of all values in a column.
+
+* MAX() - This function returns the maximum value in a column.
+
+* MIN() - This function returns the minimum value in a column.
+
+* GROUP_CONCAT() - This function concatenates values from a column into a single string. The values can be separated by a specified delimiter.
+
+* STD() - This function returns the standard deviation of all values in a column.
+
+* VARIANCE() - This function returns the variance of all values in a column.
+
+
+These functions can be used in conjunction with the GROUP BY clause to group the results by one or more columns. For example, you can use the COUNT() function to count the number of rows in a table grouped by a certain column, or use the AVG() function to calculate the average value of a column grouped by another column.
+
+Aggregate functions can also be used with the DISTINCT keyword to calculate the result based on unique values in a column. For example, you can use the COUNT(DISTINCT) function to count the number of unique values in a column.
+
+It's important to note that aggregate functions can't be used in the WHERE clause, since the WHERE clause is used to filter rows before the aggregate function is applied. Instead, you should use the HAVING clause to filter the results after the aggregate function has been applied.
 
 
 
