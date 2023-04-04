@@ -10,9 +10,9 @@ SQL commands can be broadly categorized into four types:
 * DQL (Data Query Language) - used to retrieve data from tables. Examples include SELECT, FROM, and WHERE.
 * DCL (Data Control Language) - used to control access to data stored in the database. Examples include GRANT and REVOKE.
 
-##DDL Commands
+## DDL Commands
 
-### CREATE
+### 1. CREATE
 The CREATE command is used to create a new database object, such as a table, index, view, or stored procedure. It specifies the name of the object, its structure, and any constraints that should be applied to it.
 
 Syntax: CREATE object_type object_name (column1 datatype, column2 datatype, ...)
@@ -28,10 +28,65 @@ Example:
 > );
 
 
+### 2. ALTER
+The ALTER command is used to modify the structure of an existing database object, such as a table, index, or view. It can be used to add, modify, or remove columns, constraints, or other properties of the object.
+
+Syntax: ALTER object_type object_name ADD column_name datatype, ALTER column_name datatype, DROP column_name, ...
+
+Example:
+> ALTER TABLE employees ADD email VARCHAR(100);
 
 
 
+### 3. DROP
+The DROP command is used to remove a database object, such as a table, index, view, or stored procedure. It permanently deletes the object and any associated data, so it should be used with caution.
 
+Syntax: DROP object_type object_name
+
+Example:
+
+> DROP TABLE employees;
+
+
+### 4. TRUNCATE
+The TRUNCATE command is used to remove all rows from a table while keeping its structure intact. It is faster than deleting all rows with the DELETE command since it does not log individual row deletions.
+
+Syntax: TRUNCATE TABLE table_name
+
+Example:
+
+> TRUNCATE TABLE employees;
+
+
+
+### 5. RENAME
+The RENAME command is used to rename a database object, such as a table, column, or view. It changes the name of the object without altering its structure or data.
+
+Syntax: RENAME object_type object_name TO new_name
+
+Example:
+
+> RENAME TABLE employees TO staff;
+
+
+### 6. COMMENT
+The COMMENT command is used to add a comment or description to a database object, such as a table, column, or view. It can be used for documentation or reference purposes.
+
+Syntax: COMMENT ON object_type object_name IS 'comment_text'
+
+Example:
+> COMMENT ON COLUMN employees.salary IS 'Monthly salary in USD';
+
+
+
+### 7. CONSTRAINT
+The CONSTRAINT command is used to add constraints to a table, such as a primary key, foreign key, or unique constraint. Constraints enforce rules or relationships between columns or tables.
+
+Syntax: ADD CONSTRAINT constraint_name constraint_type (column1, column2, ...)
+
+Example:
+
+> ALTER TABLE employees ADD CONSTRAINT pk_employee_id PRIMARY KEY (id);
 
 
 
@@ -78,6 +133,8 @@ Syntax: DELETE FROM table_name WHERE condition
 
 Example:
 > DELETE FROM employees WHERE last_name = 'Smith';
+
+
 
 
 ### 5.MERGE (also known as UPSERT)
