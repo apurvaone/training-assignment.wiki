@@ -149,7 +149,9 @@ Example:
 
 ## DCL Commands :
 
-### 1. GRANT: This command is used to grant users and roles privileges to access and manipulate database objects. Privileges can be granted at the database, table, or column level.
+### 1. GRANT: 
+
+This command is used to grant users and roles privileges to access and manipulate database objects. Privileges can be granted at the database, table, or column level.
 
 Syntax:
 GRANT privilege_name ON object_name TO user_name;
@@ -158,7 +160,8 @@ Example:
 > GRANT SELECT, INSERT, UPDATE ON employees TO john_doe;
 
 
-### 2. REVOKE: This command is used to revoke previously granted privileges from users and roles.
+### 2. REVOKE: 
+This command is used to revoke previously granted privileges from users and roles.
 
 
 Syntax:
@@ -166,7 +169,8 @@ Syntax:
 > REVOKE privilege_name ON object_name FROM user_name;
 
 
-### 3. DENY: This command is used to deny users and roles permissions to access and manipulate database objects. Unlike REVOKE, DENY overrides any other permissions or privileges granted to the user or role.
+### 3. DENY: 
+This command is used to deny users and roles permissions to access and manipulate database objects. Unlike REVOKE, DENY overrides any other permissions or privileges granted to the user or role.
 
 Syntax:
 DENY privilege_name ON object_name TO user_name;
