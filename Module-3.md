@@ -253,6 +253,54 @@ Example:
 >SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) > 50000;
 
 
+## Joins
+
+In database management systems, a join operation is used to combine data from two or more tables into a single result set based on a common column. There are several types of joins, each of which produces a different type of result. Here are the most common join types with examples:
+
+### 1. Inner Join: 
+An inner join returns only the matching rows from both tables. It only returns rows that have a matching value in both tables. For example, consider two tables: Customers and Orders. To get a list of all customers who have placed orders, you can perform an inner join on the CustomerID 
+
+`SELECT Customers.CustomerName, Orders.OrderID`
+`FROM Customers`
+`INNER JOIN Orders`
+`ON Customers.CustomerID = Orders.CustomerID;`
+
+
+### 2. Left Join: A left join returns all the rows from the left table (the one specified before the JOIN keyword) and the matching rows from the right table. If there is no match in the right table, the result will contain NULL values for the right table columns. For example, consider the same Customers and Orders tables. To get a list of all customers and their orders (even if they have not placed any orders), you can perform a left join
+
+`SELECT Customers.CustomerName, Orders.OrderID`
+`FROM Customers`
+`LEFT JOIN Orders`
+`ON Customers.CustomerID = Orders.CustomerID;`
+
+
+### 3. Right Join: 
+
+A right join is similar to a left join, but it returns all the rows from the right table and the matching rows from the left table. If there is no match in the left table, the result will contain NULL values for the left table columns. For example, to get a list of all orders and their corresponding customers (even if the customer has been deleted from the Customers table), you can perform a right join:
+
+`SELECT Customers.CustomerName, Orders.OrderID`
+`FROM Customers`
+`RIGHT JOIN Orders`
+`ON Customers.CustomerID = Orders.CustomerID;`
+
+
+### 4. Full Outer Join: 
+
+A full outer join returns all the rows from both tables, including those that do not have a matching value in the other table. If there is no match in one of the tables, the result will contain NULL values for the columns of the non-matching table. For example, to get a list of all customers and all orders (including those that have not been placed by any customer), you can perform a full outer join:
+
+`SELECT Customers.CustomerName, Orders.OrderID`
+`FROM Customers`
+`FULL OUTER JOIN Orders`
+`ON Customers.CustomerID = Orders.CustomerID;`
+
+
+
+
+
+
+
+
+
 
 
 
