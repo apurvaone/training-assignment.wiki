@@ -205,6 +205,70 @@ Example:
 
 
 
+## 4. DQL Commands
+
+### 1. SELECT: 
+
+This command is used to retrieve data from one or more database tables and to return the results as a result set.
+
+Syntax:
+SELECT column1, column2, ... FROM table_name WHERE condition;
+
+Example:
+> SELECT first_name, last_name, salary FROM employees WHERE department = 'Sales';
+
+
+### 2. JOIN: 
+This command is used to combine data from two or more tables based on a common column or set of columns.
+
+Syntax:
+
+SELECT column1, column2, ... FROM table1 JOIN table2 ON table1.column = table2.column WHERE condition;
+
+Example:
+
+> SELECT customers.customer_id, orders.order_id, orders.order_date FROM customers JOIN orders ON customers.customer_id = orders.customer_id WHERE customers.city = 'New York';
+
+
+### 3. GROUP BY: 
+This command is used to group rows based on one or more columns, and to perform aggregate functions such as SUM, AVG, MIN, and MAX on the grouped data.
+
+Syntax:
+
+SELECT column1, aggregate_function(column2) FROM table_name WHERE condition GROUP BY column1;
+
+Example:
+
+>SELECT department, AVG(salary) FROM employees GROUP BY department;
+
+
+### 4. HAVING: This command is used to filter the results of a GROUP BY query based on a condition.
+Syntax:
+
+SELECT column1, aggregate_function(column2) FROM table_name WHERE condition GROUP BY column1 HAVING condition2;
+
+Example:
+
+>SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) > 50000;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
