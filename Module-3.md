@@ -242,7 +242,8 @@ Example:
 >SELECT department, AVG(salary) FROM employees GROUP BY department;
 
 
-### 4. HAVING: This command is used to filter the results of a GROUP BY query based on a condition.
+### 4. HAVING:
+This command is used to filter the results of a GROUP BY query based on a condition.
 Syntax:
 
 SELECT column1, aggregate_function(column2) FROM table_name WHERE condition GROUP BY column1 HAVING condition2;
