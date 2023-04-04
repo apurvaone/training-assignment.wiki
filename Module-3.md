@@ -147,6 +147,69 @@ Example:
 > MERGE INTO employees USING new_employees ON employees.id = new_employees.id WHEN MATCHED THEN UPDATE SET employees.salary = new_employees.salary WHEN NOT MATCHED THEN INSERT (id, first_name, last_name, hire_date, salary) VALUES (new_employees.id, new_employees.first_name, new_employees.last_name, new_employees.hire_date, new_employees.salary);
 
 
+## DCL Commands :
+
+### 1. GRANT: This command is used to grant users and roles privileges to access and manipulate database objects. Privileges can be granted at the database, table, or column level.
+
+Syntax:
+GRANT privilege_name ON object_name TO user_name;
+
+Example:
+> GRANT SELECT, INSERT, UPDATE ON employees TO john_doe;
+
+
+### 2. REVOKE: This command is used to revoke previously granted privileges from users and roles.
+
+
+Syntax:
+
+> REVOKE privilege_name ON object_name FROM user_name;
+
+
+### 3. DENY: This command is used to deny users and roles permissions to access and manipulate database objects. Unlike REVOKE, DENY overrides any other permissions or privileges granted to the user or role.
+
+Syntax:
+DENY privilege_name ON object_name TO user_name;
+
+Example:
+
+> DENY DELETE ON employees TO bob_smith;
+
+
+### 4. CREATE ROLE: 
+This command is used to create a new role in the database.
+
+Syntax:
+CREATE ROLE role_name;
+
+Example:
+CREATE ROLE sales_team;
+
+
+### 5. DROP ROLE:
+
+This command is used to delete a role from the database.
+
+Syntax:
+
+DROP ROLE role_name;
+
+Example:
+
+> DROP ROLE sales_team;
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
