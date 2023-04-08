@@ -3,7 +3,7 @@ Java is a popular high-level, object-oriented programming language that is widel
 
 Java offers many features, including its platform independence, which means that programs written in Java can run on any platform that supports Java without requiring modification. This is because Java code is compiled into bytecode that is then interpreted by the Java Virtual Machine (JVM), which provides the platform independence.
 
-# Java Components
+## Java Components
 
 Java Components refer to the key software components that are required for developing, running, and executing Java applications. The three primary components of the Java platform are:
 
