@@ -3,6 +3,19 @@ Java is a popular high-level, object-oriented programming language that is widel
 
 Java offers many features, including its platform independence, which means that programs written in Java can run on any platform that supports Java without requiring modification. This is because Java code is compiled into bytecode that is then interpreted by the Java Virtual Machine (JVM), which provides the platform independence.
 
+# Java Components
+
+Java Components refer to the key software components that are required for developing, running, and executing Java applications. The three primary components of the Java platform are:
+
+### JVM
+JVM stands for Java Virtual Machine. It is an abstract machine that provides the runtime environment in which Java bytecode can be executed. The JVM is responsible for converting the bytecode into machine code that can be understood by the operating system. It is platform-dependent, meaning that the JVM for one platform, such as Windows, is different from the JVM for another platform, such as Linux.
+
+### JRE
+JRE stands for Java Runtime Environment. It is a software package that includes the JVM, libraries, and other components needed to run Java applications. The JRE provides a runtime environment for Java applications, but it does not include the development tools required to create Java programs.
+
+### JDK
+JDK stands for Java Development Kit. It is a software development kit that includes the JRE, development tools such as a compiler, debugger, and other utilities, and documentation. The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
+
 ## Declarations and Access Controls
 In Java, declarations and access controls are used to specify the visibility and scope of various components of a program, such as classes, interfaces, methods, and variables.
 
