@@ -148,15 +148,26 @@ public class MyClass {
 ## Access Modifiers (Public, Private, Protected)
 In Java, access modifiers are used to control the visibility and accessibility of class members. The three access modifiers in Java are public, private, and protected. Public members are accessible to all classes, private members are only accessible within the same class, and protected members are accessible within the same package and in subclasses.
 
+More about specific specifiers
+
+* public: The public access specifier is the least restrictive. It allows classes, interfaces, methods, and instance variables to be accessed from anywhere in the program.
+
+* protected: The protected access specifier allows access within the same package as well as by any subclass of the class in which the protected member is declared.
+
+* default (also known as package-private): The default access specifier does not use a keyword. It allows access within the same package only.
+
+* private: The private access specifier is the most restrictive. It allows access only within the same class in which the private member is declared.
+
 Example:
 
 ```
-public class ExampleClass {
-    private int exampleVariable;
-    public void exampleMethod() {
-        //method body here
-    }
+public class MyClass {
+    public int publicVar; // accessible from anywhere in the program
+    protected int protectedVar; // accessible within the same package and any subclass
+    int defaultVar; // accessible within the same package only
+    private int privateVar; // accessible within the same class only
 }
+
 ```
 
 ## Initialization Blocks
