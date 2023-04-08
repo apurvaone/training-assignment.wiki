@@ -92,7 +92,6 @@ public class ExampleClass {
 
 In Java, a constructor is a special method that is used to initialize objects of a class. Constructors are called when an object is created and can be used to set the initial values of the object's fields. Java does not have a built-in deconstructor, but it does have a garbage collector that automatically frees memory when an object is no longer needed.
 
-Example:
 ```
 public class Car {
     private String make;
@@ -104,6 +103,46 @@ public class Car {
         this.year = year;
     }
 }
+```
+
+
+In Java, there are four types of constructors:
+
+1. Default constructor: A default constructor is a constructor with no parameters. It is provided by Java automatically if no constructor is defined explicitly. The default constructor initializes all instance variables to their default values.
+
+2. Parameterized constructor: A parameterized constructor is a constructor with one or more parameters. It is used to initialize the instance variables of an object with values passed in as arguments.
+
+3. Copy constructor: A copy constructor is a constructor that creates a new object by copying the values of an existing object. It takes an object of the same class as a parameter and creates a new object with the same values.
+
+4. Private constructor: A private constructor is a constructor that is marked as private. It can only be called from within the same class and is typically used to enforce singleton patterns or prevent the creation of objects of a class.
+
+Example:
+
+```
+public class MyClass {
+    private int value;
+
+    // Default constructor
+    public MyClass() {
+        value = 0;
+    }
+
+    // Parameterized constructor
+    public MyClass(int value) {
+        this.value = value;
+    }
+
+    // Copy constructor
+    public MyClass(MyClass other) {
+        this.value = other.value;
+    }
+
+    // Private constructor
+    private MyClass(boolean isPrivate) {
+        value = 0;
+    }
+}
+
 ```
 
 ## Access Modifiers (Public, Private, Protected)
