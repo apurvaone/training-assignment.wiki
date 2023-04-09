@@ -258,6 +258,21 @@ public class ExampleClass {
     }
 }
 ```
+
+Encapsulation provides several benefits, including:
+
+* Security: By hiding the internal details of an object, you can prevent unauthorized access and modification of the object's state.
+
+* Flexibility: Encapsulation allows you to change the internal details of an object without affecting the rest of the program, as long as the external interface remains the same.
+
+* Modularity: Encapsulation helps to break a program down into smaller, more manageable pieces, making it easier to develop and maintain.
+
+* Code reuse: By encapsulating complex logic into an object, you can reuse that object in different parts of your program.
+
+* Testing: Encapsulation helps to isolate different parts of a program, making it easier to test them individually.
+
+In Java, encapsulation is achieved by defining private variables and methods inside a class. Private variables and methods can only be accessed from within the class itself. Public methods are then defined to provide access to the private variables and methods from outside the class.
+
 ## Inheritance
 
 Inheritance is a mechanism in Java that allows you to create a new class based on an existing class. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
