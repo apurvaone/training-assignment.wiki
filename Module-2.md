@@ -680,9 +680,7 @@ Strings in Java are used to represent a sequence of characters. In Java, strings
 
 In Java, Strings are immutable, which means once a String object is created, it cannot be modified. If we try to modify the string, a new String object is created, which is not efficient in terms of memory and performance.
 
-To solve this problem, Java provides two mutable classes - StringBuffer and StringBuilder. These classes are designed to work with String manipulation, where we can append, insert or delete characters from a String objec
-
-Java provides two classes for working with strings: StringBuilder and StringBuffer. These classes are used to create mutable strings, which means that their values can be changed.
+To solve this problem, Java provides two mutable classes - StringBuffer and StringBuilder. These classes are designed to work with String manipulation, where we can append, insert or delete characters from a String object.
 
 The StringBuffer class is thread-safe, which means that it can be safely accessed by multiple threads at the same time. The StringBuilder class is not thread-safe.
 
@@ -717,7 +715,6 @@ String str = sb.toString();
 System.out.println(str);
 
 ```
-
 
 
 ## String Manipulation and Various Methods on String Class
@@ -771,6 +768,47 @@ String dateString = dateFormat.format(date);
 ```
 
 The java.time package introduced in Java 8 provides a new set of classes for working with dates and times, including LocalDate, LocalTime, LocalDateTime, ZonedDateTime, Period, Duration, and more. These classes provide improved functionality over the Date and Calendar classes, and are recommended for new development.
+
+In Java, the java.time package provides classes for working with dates, times, and time zones. Here's an overview of some of the key classes and concepts in this package:
+
+1. LocalDate - This class represents a date (year, month, and day) without a time component. You can create a LocalDate instance using the of method, passing in the year, month, and day values. Here's an example:
+ ```
+LocalDate date = LocalDate.of(2023, 4, 10);
+ ```
+
+2. LocalTime - This class represents a time without a date component. You can create a LocalTime instance using the of method, passing in the hour, minute, second, and nanosecond values. Here's an example:
+```
+LocalTime time = LocalTime.of(14, 30, 0, 0);
+```
+
+3. LocalDateTime - This class represents a date and time. You can create a LocalDateTime instance using the of method, passing in the year, month, day, hour, minute, second, and nanosecond values. Here's an example:
+```
+LocalDateTime dateTime = LocalDateTime.of(2023, 4, 10, 14, 30, 0, 0);
+```
+
+4. ZonedDateTime - This class represents a date and time with a time zone. You can create a ZonedDateTime instance using the of method, passing in the LocalDateTime and the time zone. Here's an example:
+```
+ZonedDateTime zonedDateTime = ZonedDateTime.of(LocalDateTime.now(), ZoneId.of("America/New_York"));
+```
+
+5. DateTimeFormatter - This class allows you to format and parse dates and times. You can create a DateTimeFormatter instance using the ofPattern method, passing in a pattern string that specifies the format. Here's an example:
+```
+DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+```
+Once you have a DateTimeFormatter instance, you can use it to format a LocalDateTime or ZonedDateTime instance as a string:
+``` 
+String formattedDateTime = dateTime.format(formatter);
+```
+
+
+6. TimeZone - This class represents a time zone. You can create a TimeZone instance using the getTimeZone method, passing in the ID of the time zone. Here's an example:
+```
+TimeZone timeZone = TimeZone.getTimeZone("America/New_York");
+Date date = new Date();
+Calendar calendar = Calendar.getInstance(timeZone);
+calendar.setTime(date);
+
+```
 
 # Wrapper Classes
 
