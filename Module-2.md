@@ -291,6 +291,60 @@ public class Dog extends Animal {
 }
 ```
 
+
+In Java, there are four types of inheritance that you can use to create relationships between classes. These are:
+
+### Single Inheritance
+Single Inheritance refers to the concept of inheriting properties and methods from a single parent class. In other words, a child class can only inherit from one parent class. This is the most common type of inheritance.
+
+### Multilevel Inheritance
+Multilevel Inheritance refers to the concept of inheriting properties and methods from a parent class, which itself is derived from another parent class. This creates a chain of inheritance.
+
+### Hierarchical Inheritance
+Hierarchical Inheritance refers to the concept of inheriting properties and methods from a single parent class to multiple child classes. In other words, a parent class can have multiple child classes.
+
+### Multiple Inheritance (through interfaces)
+Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can inherit from multiple sources. This allows for greater flexibility and code reuse.
+
+Example
+```
+public interface Shape {
+    double calculateArea();
+}
+
+public interface Color {
+    void setColor(String color);
+}
+
+public class Square implements Shape, Color {
+    private double size;
+    private String color;
+
+    public Square(double size) {
+        this.size = size;
+    }
+
+    @Override
+    public double calculateArea() {
+        return size * size;
+    }
+
+    @Override
+    public void setColor(String color) {
+        this.color = color;
+    }
+
+    public void setSize(double size) {
+        this.size = size;
+    }
+
+    public String getColor() {
+        return color;
+    }
+}
+```
+
+
 ## Polymorphism
 Polymorphism is a mechanism in Java that allows you to use a single interface to represent multiple different types of objects. This is done through method overloading and method overriding. Polymorphism is used to write more flexible and reusable code.
 
