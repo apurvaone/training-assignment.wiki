@@ -597,6 +597,7 @@ Exception handling is a mechanism in Java that helps deal with runtime errors th
 
 ## Using Try-Catch and Try-with-Resource
 
+### The try-catch
 The try-catch block in Java is used to catch exceptions that may be thrown by a piece of code. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
 
 Example:
@@ -609,6 +610,7 @@ try {
 }
 ```
 
+### Try with resources
 The try-with-resources block is used to automatically close resources that are opened in the try block. The resources must implement the AutoCloseable interface.
 
 Prior to Java 7, it was necessary to manually close resources like files, sockets, and database connections using a finally block. This could be tedious and error-prone, as it was easy to forget to close a resource or to close it more than once.
@@ -641,7 +643,16 @@ try {
 ## Exception Hierarchy
 The Java exception hierarchy is a tree-like structure that represents the relationships between different types of exceptions. At the top of the hierarchy is the Throwable class, which has two subclasses: Error and Exception. Error objects represent serious errors that cannot be handled by the program, while Exception objects represent less serious errors that can be handled by the program.
 
-Exception has many subclasses, such as IOException, NullPointerException, NumberFormatException, and so on.
+![Exception-in-java1](https://user-images.githubusercontent.com/57245377/230777833-29f7d9a3-cf89-43bd-856e-c001f5cacb95.png)
+
+In Java, all exception classes are subclasses of the Throwable class. The Throwable class is at the top of the exception hierarchy. The exception hierarchy is as follows:
+
+* Throwable - This is the root class of the Java exception hierarchy. It has two subclasses: Error and Exception.
+* Error - This class represents errors that are not recoverable. Examples include OutOfMemoryError, StackOverflowError, and VirtualMachineError.
+* Exception - This class represents exceptional conditions that can be recovered from. It has two subclasses: RuntimeException and Checked Exception.
+* RuntimeException - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
+* Checked Exception - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
+
 
 ## Creating a Custom Exception
 In Java, it is possible to create your own exception classes by extending the Exception class or one of its subclasses. Custom exceptions are useful when you want to create a specific type of exception that is not covered by the standard Java exception classes.
