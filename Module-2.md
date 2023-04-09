@@ -571,6 +571,8 @@ for (int i = 0; i < 10; i++) {
 
 Labeled statements are used to label a block of code, such as a loop or a switch statement. The label is used with the break and continue statements to specify which block of code to exit or continue with. Unlabeled statements are not associated with a label.
 
+Labeled statements can be useful when there are nested loops or when you want to break out of a specific loop from within an inner loop. However, they can also make the code more complex and harder to read. It is generally recommended to use labeled statements sparingly and only when necessary.
+
 Example:
 
 ```
