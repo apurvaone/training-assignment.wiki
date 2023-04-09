@@ -346,8 +346,7 @@ public class Square implements Shape, Color {
 
 
 ## Polymorphism
-Polymorphism is a mechanism in Java that allows you to use a single interface to represent multiple different types of objects. This is done through method overloading and method overriding. Polymorphism is used to write more flexible and reusable code.
-
+Polymorphism is a feature in object-oriented programming that allows an object to take on multiple forms. In Java, polymorphism can be achieved through two mechanisms: method overloading and method overriding.
 Example:
 ```
 public interface Shape {
@@ -368,20 +367,36 @@ public class Rectangle implements Shape {
 
 ## Overriding/Overloading
 
-Overriding is a mechanism in Java that allows you to provide a new implementation for a method that already exists in a superclass. This is done by creating a method in the subclass with the same name, return type, and parameters as the method in the superclass.
+Overriding in Java is a process of providing a specific implementation for a method that is already implemented in a parent class or an interface. The method in the subclass or implementing class must have the same signature (name, parameters, and return type) as the one in the parent class or interface.
 
 Example:
 ```
-public class Animal {
+class Animal {
     public void makeSound() {
-        System.out.println("Animal is making a sound...");
+        System.out.println("The animal makes a sound");
     }
 }
-public class Dog extends Animal {
+
+class Dog extends Animal {
+    @Override
     public void makeSound() {
-        System.out.println("Dog is barking...");
+        System.out.println("The dog barks");
     }
 }
+
+public class Main {
+    public static void main(String[] args) {
+        Animal animal = new Animal();
+        animal.makeSound(); // Output: The animal makes a sound
+        
+        Dog dog = new Dog();
+        dog.makeSound(); // Output: The dog barks
+        
+        Animal anotherAnimal = new Dog();
+        anotherAnimal.makeSound(); // Output: The dog barks
+    }
+}
+
 ```
 
 Overloading is a mechanism in Java that allows you to create multiple methods with the same name, but with different parameters. Overloading is used to create methods with different functionalities but with the same name for easy invocation.
