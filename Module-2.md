@@ -1127,7 +1127,9 @@ In Java, there are two types of I/O streams: byte streams and character streams.
 
 Here are some of the commonly used I/O stream classes in Java:
 
-FileInputStream/FileOutputStream - Used to read/write binary data from/to a file, respectively.
+### FileInputStream/FileOutputStream 
+Used to read/write binary data from/to a file, respectively.
+
 Example:
 ```
 FileInputStream in = null;
@@ -1156,7 +1158,10 @@ try {
     }
 }
 ```
-FileReader/FileWriter - Used to read/write character data from/to a file, respectively.
+
+### FileReader/FileWriter
+Used to read/write character data from/to a file, respectively.
+
 Example:
 ```
 FileReader reader = null;
@@ -1186,8 +1191,10 @@ try {
 }
 ```
 
-ByteArrayInputStream/ByteArrayOutputStream - Used to read/write binary data to/from a byte array, respectively.
-Example:
+### ByteArrayInputStream/ByteArrayOutputStream
+Used to read/write binary data to/from a byte array, respectively.
+
+Example
 ```
 byte[] bytes = "Hello World".getBytes();
 ByteArrayInputStream in = new ByteArrayInputStream(bytes);
@@ -1202,8 +1209,10 @@ while ((c = in.read()) != -1) {
 byte[] outputBytes = out.toByteArray();
 ```
 
-CharArrayReader/CharArrayWriter - Used to read/write character data to/from a character array, respectively.
-Example:
+### CharArrayReader/CharArrayWriter
+Used to read/write character data to/from a character array, respectively.
+
+Example
 ```
 char[] chars = "Hello World".toCharArray();
 CharArrayReader reader = new CharArrayReader(chars);
@@ -1218,7 +1227,9 @@ while ((c = reader.read()) != -1) {
 char[] outputChars = writer.toCharArray();
 ```
 
-DataInputStream/DataOutputStream - Used to read/write primitive data types from/to a stream, respectively.
+### DataInputStream/DataOutputStream
+Used to read/write primitive data types from/to a stream, respectively.
+
 Example:
 ```
 FileOutputStream fileOut = new FileOutputStream("data.txt");
