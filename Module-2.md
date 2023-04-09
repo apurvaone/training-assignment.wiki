@@ -825,6 +825,14 @@ The eight wrapper classes in Java are:
 * Character
 * Boolean
 
+### Primitive data types vs Wrapper Objects
+
+* In Java, the primitive data types such as int, double, boolean, etc. are not objects, which means they cannot be used with methods that only accept objects. To overcome this limitation, Java provides wrapper classes such as Integer, Double, Boolean, etc. that wrap around the primitive data types, converting them into objects.
+
+* One major difference between int and Integer is that int is a primitive data type, while Integer is a class. Because of this, int variables can be declared and initialized without the use of the new keyword, while Integer variables must be created using the new keyword.
+
+* Another difference is that int variables cannot be set to null, while Integer variables can. This is because int is a primitive data type that always has a value, while Integer is an object that can be set to null.
+
 ## Using Wrapper Classes
 
 Wrapper classes can be used in a variety of ways, such as:
@@ -864,7 +872,16 @@ Integer myInt = new Integer(10);
 int primitiveInt = myInt.intValue(); // converting Integer to int
 ```
 
-#Garbage Collection
+```
+int num1 = 10;        // primitive int variable
+Integer num2 = 20;    // Integer object variable
+Integer num3 = null;  // Integer object variable set to null
+
+int sum = num1 + num2;  // using int and Integer together (autoboxing)
+// int sum2 = num1 + num3;  // error: cannot convert null to int (unboxing)
+```
+
+# Garbage Collection
 
 Garbage collection is an automatic memory management process in Java. It is the process of reclaiming memory that is no longer being used by the program. In Java, the garbage collector runs in the background, periodically scanning the heap for objects that are no longer referenced by the program.
 
