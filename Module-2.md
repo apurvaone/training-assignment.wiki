@@ -593,6 +593,8 @@ for (int i = 0; i < 10; i++) {
 
 Exceptions in Java are a way of handling errors and unexpected situations in a program. When an error occurs, an exception object is created and thrown by the Java runtime system. If the exception is not caught and handled, the program will terminate with an error message.
 
+Exception handling is a mechanism in Java that helps deal with runtime errors that may occur during the execution of a program. An exception is an event that disrupts the normal flow of the program and can cause it to terminate abnormally. Exception handling in Java involves detecting, handling, and recovering from such errors.
+
 ## Using Try-Catch and Try-with-Resource
 
 The try-catch block in Java is used to catch exceptions that may be thrown by a piece of code. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
@@ -608,6 +610,9 @@ try {
 ```
 
 The try-with-resources block is used to automatically close resources that are opened in the try block. The resources must implement the AutoCloseable interface.
+
+Prior to Java 7, it was necessary to manually close resources like files, sockets, and database connections using a finally block. This could be tedious and error-prone, as it was easy to forget to close a resource or to close it more than once.
+Java 7 introduced the try-with-resources statement as a new language feature that simplifies the handling of resources that require closing. The try-with-resources statement automatically closes the resources declared within the statement.
 
 Example:
 ```
