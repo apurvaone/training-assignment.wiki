@@ -312,7 +312,7 @@ Single Inheritance refers to the concept of _**inheriting properties and methods
 Multilevel Inheritance refers to the concept of _inheriting properties and methods from a parent class_, which itself is derived from another parent class**_. This creates a chain of inheritance.
 
 ### Hierarchical Inheritance
-Hierarchical Inheritance refers to the concept of _inheriting properties and methods from a single parent class to multiple child classes_. In other words, a parent class can have multiple child classes.
+Hierarchical Inheritance refers to the concept of _inheriting properties and methods from a single-parent class to multiple child classes_. In other words, a parent class can have multiple child classes.
 
 ### Multiple Inheritance (through interfaces)
 Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can _inherit from multiple sources._ This allows for greater flexibility and code reuse.
@@ -563,7 +563,7 @@ switch (day) {
 ```
 
 ## Continue and Break Statements
-The continue statement is used to skip the current iteration of a loop and continue with the next iteration. The break statement is used to exit a loop prematurely.
+The **continue** statement is used to skip the current iteration of a loop and continue with the next iteration. The **break** statement is used to exit a loop prematurely.
 
 Example:
 ```java
@@ -580,9 +580,9 @@ for (int i = 0; i < 10; i++) {
 
 ## Labeled and Unlabeled Statements
 
-Labeled statements are used to label a block of code, such as a loop or a switch statement. The label is used with the break and continue statements to specify which block of code to exit or continue with. Unlabeled statements are not associated with a label.
+* **Labeled** statements are used to label a block of code, such as a loop or a switch statement. The label is used with the break and continue statements to specify which block of code to exit or continue with. Unlabeled statements are not associated with a label.
 
-Labeled statements can be useful when there are nested loops or when you want to break out of a specific loop from within an inner loop. However, they can also make the code more complex and harder to read. It is generally recommended to use labeled statements sparingly and only when necessary.
+* **Labeled** statements can be useful when there are nested loops or when you want to break out of a specific loop from within an inner loop. However, they can also make the code more complex and harder to read. It is generally recommended to use labeled statements sparingly and only when necessary.
 
 Example:
 
@@ -602,14 +602,14 @@ for (int i = 0; i < 10; i++) {
 
 # Exceptions in Java
 
-Exceptions in Java are a way of handling errors and unexpected situations in a program. When an error occurs, an exception object is created and thrown by the Java runtime system. If the exception is not caught and handled, the program will terminate with an error message.
+**Exceptions** in Java are a way of handling errors and unexpected situations in a program. When an error occurs, an exception object is created and thrown by the Java runtime system. If the exception is not caught and handled, the program will terminate with an error message.
 
-Exception handling is a mechanism in Java that helps deal with runtime errors that may occur during the execution of a program. An exception is an event that disrupts the normal flow of the program and can cause it to terminate abnormally. Exception handling in Java involves detecting, handling, and recovering from such errors.
+**Exception handling** is a mechanism in Java that helps deal with runtime errors that may occur during the execution of a program. An _exception is an event that disrupts the normal flow of the program and can cause it to terminate abnormally_. Exception handling in Java involves detecting, handling, and recovering from such errors.
 
 ## Using Try-Catch and Try-with-Resource
 
 ### The try-catch
-The try-catch block in Java is used to catch exceptions that may be thrown by a piece of code. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
+The try-catch block in Java is _used to catch exceptions that may be thrown by a piece of code_. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
 
 Example:
 
@@ -622,7 +622,7 @@ try {
 ```
 
 ### Try with resources
-The try-with-resources block is used to automatically close resources that are opened in the try block. The resources must implement the AutoCloseable interface.
+The try-with-resources block is _used to automatically close resources that are opened in the try block_. The resources must implement the AutoCloseable interface.
 
 Prior to Java 7, it was necessary to manually close resources like files, sockets, and database connections using a finally block. This could be tedious and error-prone, as it was easy to forget to close a resource or to close it more than once.
 Java 7 introduced the try-with-resources statement as a new language feature that simplifies the handling of resources that require closing. The try-with-resources statement automatically closes the resources declared within the statement.
@@ -652,17 +652,17 @@ try {
 ```
 
 ## Exception Hierarchy
-The Java exception hierarchy is a tree-like structure that represents the relationships between different types of exceptions. At the top of the hierarchy is the Throwable class, which has two subclasses: Error and Exception. Error objects represent serious errors that cannot be handled by the program, while Exception objects represent less serious errors that can be handled by the program.
+The Java exception hierarchy is a tree-like structure that represents the relationships between different types of exceptions. At the top of the hierarchy is the _**Throwable**_ class, which has two subclasses: _**Error and Exception**_. Error objects represent serious errors that cannot be handled by the program, while Exception objects represent less serious errors that can be handled by the program.
 
 ![Exception-in-java1](https://user-images.githubusercontent.com/57245377/230777833-29f7d9a3-cf89-43bd-856e-c001f5cacb95.png)
 
-In Java, all exception classes are subclasses of the Throwable class. The Throwable class is at the top of the exception hierarchy. The exception hierarchy is as follows:
+In Java, _**all exception classes are subclasses of the Throwable class.**_ The Throwable class is at the top of the exception hierarchy. The exception hierarchy is as follows:
 
-* Throwable - This is the root class of the Java exception hierarchy. It has two subclasses: Error and Exception.
-* Error - This class represents errors that are not recoverable. Examples include OutOfMemoryError, StackOverflowError, and VirtualMachineError.
-* Exception - This class represents exceptional conditions that can be recovered from. It has two subclasses: RuntimeException and Checked Exception.
-* RuntimeException - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
-* Checked Exception - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
+* **Throwable** - This is the root class of the Java exception hierarchy. It has two subclasses: Error and Exception.
+* **Error** - This class represents errors that are not recoverable. Examples include OutOfMemoryError, StackOverflowError, and VirtualMachineError.
+* **Exception** - This class represents exceptional conditions that can be recovered from. It has two subclasses: RuntimeException and Checked Exception.
+* **RuntimeException** - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
+* **Checked Exception** - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
 
 
 ## Creating a Custom Exception
