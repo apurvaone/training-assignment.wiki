@@ -14,7 +14,7 @@ JVM stands for **Java Virtual Machine**. It is an abstract machine that provides
 JRE stands for **Java Runtime Environment**. It is a software package that includes the _**JVM**_, _**libraries**_, and **_other components_** needed to run Java applications. The JRE provides a runtime environment for Java applications, but it does not include the development tools required to create Java programs.
 
 ### JDK
-JDK stands for **Java Development Kit**. It is a software development kit that includes the _**JRE**_ , _**development tools **_such as a _**compiler, debugger, and other utilities**_, and _**documentation**_ . The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
+JDK stands for **Java Development Kit**. It is a software development kit that includes the _**JRE**_ , development tools such as a _**compiler, debugger, other utilities**_, and _**documentation**_ . The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
 
 **Graphical Representation-**
 
@@ -79,11 +79,10 @@ Here are some key features and uses of Java interfaces:
 
 ### Interface vs Abstract classes
 
-* Abstract classes can have both abstract and non-abstract methods, whereas interfaces can only have abstract methods.
-* Abstract classes can have fields and constructors, whereas interfaces cannot have fields or constructors.
-* A class can only extend one abstract class, but it can implement multiple interfaces.
-* Abstract classes are used to represent common characteristics and behavior for a family of related classes, whereas interfaces are used to define a set of common methods that can be implemented by unrelated classes.
-* Abstract classes are typically used when you want to share code between related classes that have similar behavior, whereas interfaces are used when you want to ensure that unrelated classes implement a common set of methods.
+![5137999](https://user-images.githubusercontent.com/57245377/230889463-d6f11604-23ac-4d1f-ac94-36aea79cebfc.png)
+
+* Abstract classes are used to represent common characteristics and behaviour for a family of related classes, whereas interfaces are used to define a set of common methods that can be implemented by unrelated classes.
+* Abstract classes are typically used when you want to share code between related classes that have similar behaviour, whereas interfaces are used when you want to ensure that unrelated classes implement a common set of methods.
 
 
 ## Declare Class Members
