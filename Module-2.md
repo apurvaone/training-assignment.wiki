@@ -119,13 +119,13 @@ public class Car {
 
 In Java, there are four types of constructors:
 
-1. Default constructor: A default constructor is a constructor with no parameters. It is provided by Java automatically if no constructor is defined explicitly. The default constructor initializes all instance variables to their default values.
+1. **Default constructor**: A default constructor is a constructor with no parameters. It is provided by Java automatically if no constructor is defined explicitly. The default constructor initializes all instance variables to their default values.
 
-2. Parameterized constructor: A parameterized constructor is a constructor with one or more parameters. It is used to initialize the instance variables of an object with values passed in as arguments.
+2. **Parameterized constructor**: A parameterized constructor is a constructor with one or more parameters. It is used to initialize the instance variables of an object with values passed in as arguments.
 
-3. Copy constructor: A copy constructor is a constructor that creates a new object by copying the values of an existing object. It takes an object of the same class as a parameter and creates a new object with the same values.
+3. **Copy constructor**: A copy constructor is a constructor that creates a new object by copying the values of an existing object. It takes an object of the same class as a parameter and creates a new object with the same values.
 
-4. Private constructor: A private constructor is a constructor that is marked as private. It can only be called from within the same class and is typically used to enforce singleton patterns or prevent the creation of objects of a class.
+4. **Private constructor**: A private constructor is a constructor that is marked as private. It can only be called from within the same class and is typically used to enforce singleton patterns or prevent the creation of objects of a class.
 
 Example:
 
@@ -161,13 +161,13 @@ In Java, access modifiers are used to control the visibility and accessibility o
 
 More about specific specifiers
 
-* public: The public access specifier is the least restrictive. It allows classes, interfaces, methods, and instance variables to be accessed from anywhere in the program.
+* **public**: The public access specifier is the _least restrictive_. It allows classes, interfaces, methods, and instance variables to be _a**ccessed from anywhere in the program**_.
 
-* protected: The protected access specifier allows access within the same package as well as by any subclass of the class in which the protected member is declared.
+* **protected**: The protected access specifier allows _**access within the same package as well as by any subclass**_ of the class in which the protected member is declared.
 
-* default (also known as package-private): The default access specifier does not use a keyword. It allows access within the same package only.
+* **default** (also known as package-private): The default access specifier does not use a keyword. It allows _**access within the same package only**_.
 
-* private: The private access specifier is the most restrictive. It allows access only within the same class in which the private member is declared.
+* **private**: The private access specifier is the most restrictive. It allows access only _**within the same class**_ in which the private member is declared.
 
 Example:
 
@@ -252,10 +252,10 @@ public class ExampleClass {
 
 # OOPs
 
-Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. OOP is used to organize and structure code in a way that is easy to understand and maintain. The four pillars of OOP are encapsulation, inheritance, polymorphism, and abstraction.
+Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. OOP is used to organize and structure code in a way that is easy to understand and maintain. The four pillars of OOP are **encapsulation, inheritance, polymorphism, and abstraction**.
 
 ## Encapsulation
-Encapsulation is a mechanism in Java that allows you to hide the implementation details of a class from other classes. This is done by making the class variables private and providing public getter and setter methods to access and modify them.
+Encapsulation is a mechanism in Java that allows you to **_hide the implementation details of a class_** from other classes. This is done by making the class variables private and providing public getter and setter methods to access and modify them.
 
 Example:
 ```java
@@ -272,24 +272,24 @@ public class ExampleClass {
 
 Encapsulation provides several benefits, including:
 
-* Security: By hiding the internal details of an object, you can prevent unauthorized access and modification of the object's state.
+* **Security**: By hiding the internal details of an object, you can prevent unauthorized access and modification of the object's state.
 
-* Flexibility: Encapsulation allows you to change the internal details of an object without affecting the rest of the program, as long as the external interface remains the same.
+* **Flexibility**: Encapsulation allows you to change the internal details of an object without affecting the rest of the program, as long as the external interface remains the same.
 
-* Modularity: Encapsulation helps to break a program down into smaller, more manageable pieces, making it easier to develop and maintain.
+* **Modularity**: Encapsulation helps to break a program down into smaller, more manageable pieces, making it easier to develop and maintain.
 
-* Code reuse: By encapsulating complex logic into an object, you can reuse that object in different parts of your program.
+* **Code reuse**: By encapsulating complex logic into an object, you can reuse that object in different parts of your program.
 
-* Testing: Encapsulation helps to isolate different parts of a program, making it easier to test them individually.
+* **Testing**: Encapsulation helps to isolate different parts of a program, making it easier to test them individually.
 
 In Java, encapsulation is achieved by defining private variables and methods inside a class. Private variables and methods can only be accessed from within the class itself. Public methods are then defined to provide access to the private variables and methods from outside the class.
 
 ## Inheritance
 
-Inheritance is a mechanism in Java that allows you to create a new class based on an existing class. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
+Inheritance is a mechanism in Java that _**allows you to create a new class based on an existing class**_. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
 
 Example:
-```java
+``` java
 public class Animal {
     public void eat() {
         System.out.println("Eating...");
@@ -306,16 +306,16 @@ public class Dog extends Animal {
 In Java, there are four types of inheritance that you can use to create relationships between classes. These are:
 
 ### Single Inheritance
-Single Inheritance refers to the concept of inheriting properties and methods from a single parent class. In other words, a child class can only inherit from one parent class. This is the most common type of inheritance.
+Single Inheritance refers to the concept of _**inheriting properties and methods from a single parent class**_. In other words, a child class can only inherit from one parent class. This is the most common type of inheritance.
 
 ### Multilevel Inheritance
-Multilevel Inheritance refers to the concept of inheriting properties and methods from a parent class, which itself is derived from another parent class. This creates a chain of inheritance.
+Multilevel Inheritance refers to the concept of _inheriting properties and methods from a parent class_, which itself is derived from another parent class**_. This creates a chain of inheritance.
 
 ### Hierarchical Inheritance
-Hierarchical Inheritance refers to the concept of inheriting properties and methods from a single parent class to multiple child classes. In other words, a parent class can have multiple child classes.
+Hierarchical Inheritance refers to the concept of _inheriting properties and methods from a single parent class to multiple child classes_. In other words, a parent class can have multiple child classes.
 
 ### Multiple Inheritance (through interfaces)
-Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can inherit from multiple sources. This allows for greater flexibility and code reuse.
+Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can _inherit from multiple sources._ This allows for greater flexibility and code reuse.
 
 Example
 ```java
@@ -357,7 +357,7 @@ public class Square implements Shape, Color {
 
 
 ## Polymorphism
-Polymorphism is a feature in object-oriented programming that allows an object to take on multiple forms. In Java, polymorphism can be achieved through two mechanisms: method overloading and method overriding.
+Polymorphism is a feature in object-oriented programming that allows an object to take on multiple forms. In Java, polymorphism can be achieved through two mechanisms: **method overloading** and  **method overriding**.
 Example:
 ```java
 public interface Shape {
@@ -378,7 +378,7 @@ public class Rectangle implements Shape {
 
 ## Overriding/Overloading
 
-Overriding in Java is a process of providing a specific implementation for a method that is already implemented in a parent class or an interface. The method in the subclass or implementing class must have the same signature (name, parameters, and return type) as the one in the parent class or interface.
+**Overriding** in Java is a process of _**providing a specific implementation for a method that is already implemented in a parent class or an interface**_. The method in the subclass or implementing class must have the same signature (name, parameters, and return type) as the one in the parent class or interface.
 
 Example:
 ```java
@@ -410,7 +410,7 @@ public class Main {
 
 ```
 
-Overloading is a mechanism in Java that allows you to create multiple methods with the same name, but with different parameters. Overloading is used to create methods with different functionalities but with the same name for easy invocation.
+**Overloading** is a mechanism in Java that _**allows you to create multiple methods with the same name, but with different parameters**_. Overloading is used to create methods with different functionalities but with the same name for easy invocation.
 
 Example:
 
@@ -430,9 +430,9 @@ public class ExampleClass {
 ```
 
 # Operators
-Operators in Java are symbols that perform operations on one or more operands. There are different types of operators in Java, including arithmetic, relational, logical, and bitwise operators.
+**Operators** in Java are symbols that perform operations on one or more operands. There are different types of operators in Java, including arithmetic, relational, logical, and bitwise operators.
 
-## Instanceof
+## instanceof
 The instanceof operator in Java is used to test if an object is an instance of a particular class or an interface. The instanceof operator returns a boolean value.
 
 Example:
@@ -448,7 +448,7 @@ if (exampleObject instanceof ExampleClass) {
 
 ```
 ## Conditional
-Conditional operators in Java are used to perform conditional operations. The ? and : operators form the conditional operator, also known as the ternary operator.
+**Conditional** operators in Java are used to perform conditional operations. The ? and : operators form the conditional operator, also known as the ternary operator.
 
 Example:
 ```java
@@ -460,7 +460,7 @@ System.out.println("The maximum value is: " + max);
 ```
 
 ## Logical
-Logical operators in Java are used to perform logical operations. The logical operators are && (logical AND), || (logical OR), and ! (logical NOT).
+**Logical** operators in Java are used to perform logical operations. The logical operators are && (logical AND), || (logical OR), and ! (logical NOT).
 
 Example:
 ```java
@@ -474,7 +474,7 @@ boolean result3 = !a;
 
 ## Arithmetic
 
-Arithmetic operators in Java are used to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. The arithmetic operators are + (addition), - (subtraction), * (multiplication), / (division), and % (modulus).
+**Arithmetic** operators in Java are used to perform basic arithmetic operations such as _**addition**_, _**subtraction**_, _**multiplication**_, and _**division**_. The arithmetic operators are + (addition), - (subtraction), * (multiplication), / (division), and % (modulus).
 
 Example:
 ```java
@@ -490,7 +490,7 @@ int remainder = x % y;
 
 # Control Flow Statements in Java
 
-Control flow statements in Java are used to control the order in which statements are executed in a program. There are several types of control flow statements in Java, including the for loop, enhanced for loop, while loop, do loop, switch statement, continue and break statements, and labeled and unlabeled statements.
+Control flow statements in Java are used to control the order in which statements are executed in a program. There are several types of control flow statements in Java, including the _**for loop,**_ _**enhanced for loop**_, _**while loop**_, _**do loop**_, _**switch statement**_, _**continue**_ and _**break**_ statements, and labeled and unlabeled statements.
 
 ## For Loop
 The for loop is used to execute a block of code repeatedly for a specified number of times. The loop consists of three parts: initialization, condition, and update. The initialization statement is executed only once at the beginning of the loop. The condition is checked before each iteration of the loop. The update statement is executed after each iteration of the loop.
