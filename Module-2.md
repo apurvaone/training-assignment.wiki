@@ -1312,7 +1312,15 @@ List<Integer> evenNumbers = numbers.stream()
 
 ## Lambda Expressions
 
-Lambda expressions are a way to create anonymous functions in Java. They are used extensively in the Stream API to provide concise and readable code for processing collections.
+Lambda expressions in Java are a concise way to represent a functional interface implementation. They are essentially anonymous functions that can be passed around as objects, just like any other object in Java. Lambda expressions were introduced in Java 8, and they provide a way to write more concise and readable code, particularly when working with collections and streams.
+
+In Java, a lambda expression is made up of three parts:
+
+* The parameter list: This defines the parameters that the lambda expression will take. It's similar to the parameter list in a method definition, except that the types of the parameters can often be inferred by the compiler.
+
+* The arrow token: This separates the parameter list from the body of the lambda expression. It's represented by the -> symbol.
+
+* The body of the lambda expression: This is the code that will be executed when the lambda expression is called. It can be a single expression or a block of code enclosed in braces. If the body contains a single expression, the braces can be omitted.
 
 Example:
 ```
