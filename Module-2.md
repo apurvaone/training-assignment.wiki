@@ -1612,25 +1612,50 @@ In this example, the Inner class is defined inside the Outer class and marked as
 
 # Threads
 
-A thread is a lightweight subprocess that can run concurrently with other threads. In Java, threads are used to achieve concurrency.
+Thread is a lightweight process that enables concurrent execution of two or more parts of a program for maximum utilization of CPU. Threads can be used to perform complex tasks in the background while keeping the main thread responsive to user input.
 
 ## Creating Threads and starting
-There are two ways to create a thread in Java: by extending the Thread class or by implementing the Runnable interface. Once a thread is created, it can be started by calling the start() method.
+To create a new thread in Java, there are two ways:
 
+1.Extending the Thread class:
+To create a new thread, we can create a class that extends the Thread class and override its run method. The run method contains the code that is executed in the new thread.
 Example:
 
-```
-public class MyThread extends Thread {
-    public void run() {
-        // thread code here
-    }
+```java
+class MyThread extends Thread {
+   public void run() {
+      System.out.println("MyThread is running.");
+   }
 }
 
-MyThread thread = new MyThread();
-thread.start();
+public class Main {
+   public static void main(String[] args) {
+      MyThread myThread = new MyThread();
+      myThread.start();
+   }
+}
 ```
 
-In this example, a new thread is created by extending the Thread class and overriding its run() method. The thread is started by calling its start() method.
+2.Implementing the Runnable interface:
+
+To create a new thread, we can create a class that implements the Runnable interface and override its run method. The run method contains the code that is executed in the new thread.
+
+Example
+``` java
+class MyRunnable implements Runnable {
+   public void run() {
+      System.out.println("MyRunnable is running.");
+   }
+}
+
+public class Main {
+   public static void main(String[] args) {
+      MyRunnable myRunnable = new MyRunnable();
+      Thread thread = new Thread(myRunnable);
+      thread.start();
+   }
+}
+```
 
 ## Thread States
 A thread can be in one of the following states: new, runnable, blocked, waiting, timed waiting, or terminated.
@@ -1760,5 +1785,8 @@ public class WaitNotifyExample {
 ```
 
 In this example, one thread calls the waitForSignal() method and waits until the setSignal() method is called by another thread. The setSignal() method sets the isReady flag to true and notifies all waiting threads. When the waiting thread wakes up, it checks the isReady flag again to make sure the condition has been met before proceeding.
+
+
+
 
 
