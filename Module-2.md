@@ -65,17 +65,17 @@ public interface Animal {
 
 Here are some key features and uses of Java interfaces:
 
-* Defining interfaces: In Java, an interface is defined using the "interface" keyword followed by the interface name. An interface can contain only abstract methods and final variables, but not instance variables or concrete methods.
+* **Defining interfaces**: In Java, an interface is defined using the "interface" keyword followed by the interface name. An interface can contain only abstract methods and final variables, but not instance variables or concrete methods.
 
-* Implementing interfaces: A class implements an interface by providing concrete implementations for all of the abstract methods defined in the interface. A class can implement multiple interfaces, which allows for greater flexibility in designing software.
+* **Implementing interfaces**: A class implements an interface by providing concrete implementations for all of the abstract methods defined in the interface. A class can implement multiple interfaces, which allows for greater flexibility in designing software.
 
-* Separation of concerns: Interfaces help separate the definition of a type from its implementation. This can be useful in large software projects where different teams may be responsible for different parts of the code.
+* **Separation of concerns**: Interfaces help separate the definition of a type from its implementation. This can be useful in large software projects where different teams may be responsible for different parts of the code.
 
-* Polymorphism: Interfaces are also used to implement polymorphism in Java. Since a class can implement multiple interfaces, it can be treated as different types of objects, depending on the interfaces it implements.
+* **Polymorphism**: Interfaces are also used to implement polymorphism in Java. Since a class can implement multiple interfaces, it can be treated as different types of objects, depending on the interfaces it implements.
 
-* API design: Interfaces are often used to define APIs (Application Programming Interfaces) in Java libraries. This allows library developers to specify a contract that other developers must follow when using their library.
+* **API design**: Interfaces are often used to define APIs (Application Programming Interfaces) in Java libraries. This allows library developers to specify a contract that other developers must follow when using their library.
 
-* Default methods: Starting from Java 8, interfaces can also include default methods that provide a default implementation for a method. This feature is useful for adding new methods to existing interfaces without breaking the existing implementations.
+* **Default methods**: Starting from Java 8, interfaces can also include default methods that provide a default implementation for a method. This feature is useful for adding new methods to existing interfaces without breaking the existing implementations.
 
 ### Interface vs Abstract classes
 
@@ -99,9 +99,9 @@ public class ExampleClass {
 
 ```
 
-## Constructors, Deconstructors
+## Constructors, Destructors
 
-In Java, a constructor is a special method that is used to initialize objects of a class. Constructors are called when an object is created and can be used to set the initial values of the object's fields. Java does not have a built-in deconstructor, but it does have a garbage collector that automatically frees memory when an object is no longer needed.
+In Java, a constructor is a special method that is used to initialize objects of a class. Constructors are called when an object is created and can be used to set the initial values of the object's fields. Java does not have a built-in destructor, but it does have a garbage collector that automatically frees memory when an object is no longer needed.
 
 ```java
 public class Car {
