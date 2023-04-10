@@ -1669,11 +1669,14 @@ A thread can be in one of the following states: new, runnable, blocked, waiting,
 * Sleep, notify, notifyAll, yield, join methods
 
 There are several methods that can be used to control a thread's behavior:
-> sleep(): Causes the thread to sleep for a specified amount of time.
-> notify(): Wakes up a single thread that is waiting on the object's monitor.
-> notifyAll(): Wakes up all threads that are waiting on the object's monitor.
-> yield(): Yields the CPU to other threads.
-> join(): Waits for the thread to die.
+
+* sleep(): Causes the thread to sleep for a specified amount of time.
+* notify(): Wakes up a single thread that is waiting on the object's monitor.
+* notifyAll(): Wakes up all threads that are waiting on the object's monitor.
+* yield(): This method causes the currently executing thread to pause and allows other threads to execute
+* join(): This method waits for the completion of the specified thread.
+
+
 Example:
 
 ```
