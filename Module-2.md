@@ -1,14 +1,14 @@
 # Java Fundamentals
 Java is a popular high-level, object-oriented programming language that is widely used to build web, mobile, and desktop applications. It was first released in 1995 and has since become one of the most widely used programming languages in the world.
 
-Java offers many features, including its platform independence, which means that programs written in Java can run on any platform that supports Java without requiring modification. This is because Java code is compiled into bytecode that is then interpreted by the Java Virtual Machine (JVM), which provides the platform independence.
+Java offers many features, including its platform independence, which means that programs written in Java can run on any platform that supports Java without requiring modification. This is because Java code is compiled into bytecode that is then interpreted by the Java Virtual Machine (JVM), which provides platform independence.
 
 ## Java Components
 
 Java Components refer to the key software components that are required for developing, running, and executing Java applications. The three primary components of the Java platform are:
 
 ### JVM
-JVM stands for Java Virtual Machine. It is an abstract machine that provides the runtime environment in which Java bytecode can be executed. The JVM is responsible for converting the bytecode into machine code that can be understood by the operating system. It is platform-dependent, meaning that the JVM for one platform, such as Windows, is different from the JVM for another platform, such as Linux.
+JVM stands for **Java Virtual Machine**. It is an abstract machine that provides the runtime environment in which Java bytecode can be executed. The JVM is responsible for _converting the bytecode into machine code_ that can be understood by the operating system. It is _platform-dependent_, meaning that the JVM for one platform, such as Windows, is different from the JVM for another platform, such as Linux.
 
 ### JRE
 JRE stands for Java Runtime Environment. It is a software package that includes the JVM, libraries, and other components needed to run Java applications. The JRE provides a runtime environment for Java applications, but it does not include the development tools required to create Java programs.
@@ -16,11 +16,15 @@ JRE stands for Java Runtime Environment. It is a software package that includes 
 ### JDK
 JDK stands for Java Development Kit. It is a software development kit that includes the JRE, development tools such as a compiler, debugger, and other utilities, and documentation. The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
 
+**Graphical Representation-**
+
+![jdk-1](https://user-images.githubusercontent.com/57245377/230885710-b4412d9c-ca9f-40e1-8fc1-1c4eb357fdcc.jpg)
+
 ## Declarations and Access Controls
 In Java, declarations and access controls are used to specify the visibility and scope of various components of a program, such as classes, interfaces, methods, and variables.
 
 Example:
-```
+```java
 public class ExampleClass {
     private int exampleVariable;
     public void exampleMethod() {
@@ -34,7 +38,7 @@ public class ExampleClass {
 In Java, a class is a blueprint or template for creating objects that define the properties and behaviors of the objects. A class can contain fields, methods, constructors, and other components that define its behavior. To declare a class in Java, use the class keyword followed by the class name.
 
 Example:
-```
+```java
 public class Car {
     private String make;
     private String model;
@@ -51,7 +55,7 @@ public class Car {
 In Java, an interface is a collection of abstract methods and constants that define a contract between two or more components of a program. Interfaces are used to establish a common protocol that components can use to communicate with each other. To declare an interface in Java, use the interface keyword followed by the interface name.
 
 Example:
-```
+```java
 public interface Animal {
     public void move();
     public void makeSound();
@@ -86,7 +90,7 @@ Here are some key features and uses of Java interfaces:
 In Java, class members are the variables, methods, constructors, and other components that define the behavior of a class. Class members can be declared using various access modifiers, such as public, private, and protected.
 
 Example:
-```
+```java
 public class ExampleClass {
     private int exampleVariable;
     public void exampleMethod() {
@@ -100,7 +104,7 @@ public class ExampleClass {
 
 In Java, a constructor is a special method that is used to initialize objects of a class. Constructors are called when an object is created and can be used to set the initial values of the object's fields. Java does not have a built-in deconstructor, but it does have a garbage collector that automatically frees memory when an object is no longer needed.
 
-```
+```java
 public class Car {
     private String make;
     private String model;
@@ -126,7 +130,7 @@ In Java, there are four types of constructors:
 
 Example:
 
-```
+```java
 public class MyClass {
     private int value;
 
@@ -168,7 +172,7 @@ More about specific specifiers
 
 Example:
 
-```
+```java
 public class MyClass {
     public int publicVar; // accessible from anywhere in the program
     protected int protectedVar; // accessible within the same package and any subclass
@@ -185,7 +189,7 @@ Initialization blocks in Java are code blocks that are executed when an instance
 These blocks are enclosed in curly braces and are defined within a class, but outside of any method, constructor, or static block. They are executed every time an instance of the class is created, before the constructor is called.
 Here's an example of an instance initialization block:
 
-```
+```java
 public class MyClass {
     int x;
 
@@ -207,7 +211,7 @@ In this example, the instance initialization block initializes the x variable to
 These blocks are also enclosed in curly braces, but are defined with the static keyword. They are executed when the class is loaded into the JVM, before any static member of the class is accessed.
 Here's an example of a static initialization block:
 
-```
+```java
 public class MyClass {
     static int x;
 
@@ -224,7 +228,7 @@ public class MyClass {
 Arrays are used in Java to store a collection of elements of the same type. Arrays in Java are objects, and they can be of any primitive or reference type. Enums, short for enumerations, are a special data type in Java that allows you to define a set of named constants.
 
 Example:
-```
+```java
 
 int[] intArray = new int[10];
 String[] stringArray = {"foo", "bar", "baz"};
@@ -238,7 +242,7 @@ enum ExampleEnum {
 Naming conventions are important in Java to make code more readable and maintainable. In general, class names should start with a capital letter, and variable and method names should start with a lowercase letter. Also, names should be descriptive and avoid abbreviations.
 
 Example:
-```
+```java
 public class ExampleClass {
     private int exampleVariable;
     public void exampleMethod() {
@@ -255,7 +259,7 @@ Object-oriented programming (OOP) is a programming paradigm based on the concept
 Encapsulation is a mechanism in Java that allows you to hide the implementation details of a class from other classes. This is done by making the class variables private and providing public getter and setter methods to access and modify them.
 
 Example:
-```
+```java
 public class ExampleClass {
     private int exampleVariable;
     public int getExampleVariable() {
@@ -286,7 +290,7 @@ In Java, encapsulation is achieved by defining private variables and methods ins
 Inheritance is a mechanism in Java that allows you to create a new class based on an existing class. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
 
 Example:
-```
+```java
 public class Animal {
     public void eat() {
         System.out.println("Eating...");
@@ -315,7 +319,7 @@ Hierarchical Inheritance refers to the concept of inheriting properties and meth
 Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can inherit from multiple sources. This allows for greater flexibility and code reuse.
 
 Example
-```
+```java
 public interface Shape {
     double calculateArea();
 }
@@ -356,7 +360,7 @@ public class Square implements Shape, Color {
 ## Polymorphism
 Polymorphism is a feature in object-oriented programming that allows an object to take on multiple forms. In Java, polymorphism can be achieved through two mechanisms: method overloading and method overriding.
 Example:
-```
+```java
 public interface Shape {
     public void draw();
 }
@@ -378,7 +382,7 @@ public class Rectangle implements Shape {
 Overriding in Java is a process of providing a specific implementation for a method that is already implemented in a parent class or an interface. The method in the subclass or implementing class must have the same signature (name, parameters, and return type) as the one in the parent class or interface.
 
 Example:
-```
+```java
 class Animal {
     public void makeSound() {
         System.out.println("The animal makes a sound");
@@ -411,7 +415,7 @@ Overloading is a mechanism in Java that allows you to create multiple methods wi
 
 Example:
 
-```
+```java
 public class ExampleClass {
     public void exampleMethod() {
         //method body here
@@ -434,7 +438,7 @@ The instanceof operator in Java is used to test if an object is an instance of a
 
 Example:
 
-```
+```java
 public class ExampleClass {
     //class body here
 }
@@ -448,7 +452,7 @@ if (exampleObject instanceof ExampleClass) {
 Conditional operators in Java are used to perform conditional operations. The ? and : operators form the conditional operator, also known as the ternary operator.
 
 Example:
-```
+```java
 int x = 10;
 int y = 20;
 int max = (x > y) ? x : y;
@@ -460,7 +464,7 @@ System.out.println("The maximum value is: " + max);
 Logical operators in Java are used to perform logical operations. The logical operators are && (logical AND), || (logical OR), and ! (logical NOT).
 
 Example:
-```
+```java
 boolean a = true;
 boolean b = false;
 boolean result1 = (a && b);
@@ -474,7 +478,7 @@ boolean result3 = !a;
 Arithmetic operators in Java are used to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. The arithmetic operators are + (addition), - (subtraction), * (multiplication), / (division), and % (modulus).
 
 Example:
-```
+```java
 int x = 10;
 int y = 5;
 int sum = x + y;
@@ -494,7 +498,7 @@ The for loop is used to execute a block of code repeatedly for a specified numbe
 
 Example:
 
-```
+```java
 for (int i = 0; i < 10; i++) {
     System.out.println(i);
 }
@@ -506,7 +510,7 @@ The enhanced for loop (also known as the for-each loop) is used to iterate over 
 
 Example:
 
-```
+```java
 int[] arr = {1, 2, 3, 4, 5};
 for (int num : arr) {
     System.out.println(num);
@@ -517,7 +521,7 @@ for (int num : arr) {
 The while loop is used to execute a block of code repeatedly as long as a condition is true. The condition is checked before each iteration of the loop.
 
 Example:
-```
+```java
 int i = 0;
 while (i < 10) {
     System.out.println(i);
@@ -529,7 +533,7 @@ while (i < 10) {
 The do loop is used to execute a block of code repeatedly as long as a condition is true. The condition is checked after each iteration of the loop.
 
 Example:
-```
+```java
 int i = 0;
 do {
     System.out.println(i);
@@ -541,7 +545,7 @@ do {
 The switch statement is used to execute different blocks of code based on the value of a variable or an expression. The switch statement compares the value of the variable or expression to a list of possible values and executes the block of code associated with the matching value.
 
 Example:
-```
+```java
 int day = 3;
 switch (day) {
     case 1:
@@ -563,7 +567,7 @@ switch (day) {
 The continue statement is used to skip the current iteration of a loop and continue with the next iteration. The break statement is used to exit a loop prematurely.
 
 Example:
-```
+```java
 for (int i = 0; i < 10; i++) {
     if (i == 5) {
         continue;
@@ -583,7 +587,7 @@ Labeled statements can be useful when there are nested loops or when you want to
 
 Example:
 
-```
+```java
 outer:
 for (int i = 0; i < 10; i++) {
     inner:
@@ -610,7 +614,7 @@ The try-catch block in Java is used to catch exceptions that may be thrown by a 
 
 Example:
 
-```
+```java
 try {
     // Code that might throw an exception
 } catch (ExceptionType e) {
@@ -625,7 +629,7 @@ Prior to Java 7, it was necessary to manually close resources like files, socket
 Java 7 introduced the try-with-resources statement as a new language feature that simplifies the handling of resources that require closing. The try-with-resources statement automatically closes the resources declared within the statement.
 
 Example:
-```
+```java
 try (BufferedReader reader = new BufferedReader(new FileReader("file.txt"))) {
     // Code that reads from the file
 } catch (IOException e) {
@@ -638,7 +642,7 @@ try (BufferedReader reader = new BufferedReader(new FileReader("file.txt"))) {
 The finally block in Java is used to execute code that should always be executed, regardless of whether an exception is thrown or not. The finally block is typically used to release resources that were acquired in the try block.
 
 Example:
-```
+```java
 try {
     // Code that might throw an exception
 } catch (ExceptionType e) {
@@ -666,7 +670,7 @@ In Java, all exception classes are subclasses of the Throwable class. The Throwa
 In Java, it is possible to create your own exception classes by extending the Exception class or one of its subclasses. Custom exceptions are useful when you want to create a specific type of exception that is not covered by the standard Java exception classes.
 
 Example:
-```
+```java
 public class MyException extends Exception {
     public MyException(String message) {
         super(message);
@@ -702,7 +706,7 @@ Difference b/w StringBuilder and StringBuffer
 
 Example:
 
-```
+```java
 // Create a new StringBuffer object
 StringBuffer sb = new StringBuffer();
 
@@ -758,7 +762,7 @@ To parse a string into a Date object, you can use the SimpleDateFormat class. Th
 
 Example:
 
-```
+```java
 String dateString = "2023-03-05";
 SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
 Date date = dateFormat.parse(dateString);
@@ -768,7 +772,7 @@ To convert a Date object to a string, you can use the SimpleDateFormat class aga
 
 Example:
 
-```
+```java
 Date date = new Date();
 SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
 String dateString = dateFormat.format(date);
@@ -780,37 +784,37 @@ The java.time package introduced in Java 8 provides a new set of classes for wor
 In Java, the java.time package provides classes for working with dates, times, and time zones. Here's an overview of some of the key classes and concepts in this package:
 
 1. LocalDate - This class represents a date (year, month, and day) without a time component. You can create a LocalDate instance using the of method, passing in the year, month, and day values. Here's an example:
- ```
+ ```java
 LocalDate date = LocalDate.of(2023, 4, 10);
  ```
 
 2. LocalTime - This class represents a time without a date component. You can create a LocalTime instance using the of method, passing in the hour, minute, second, and nanosecond values. Here's an example:
-```
+```java
 LocalTime time = LocalTime.of(14, 30, 0, 0);
 ```
 
 3. LocalDateTime - This class represents a date and time. You can create a LocalDateTime instance using the of method, passing in the year, month, day, hour, minute, second, and nanosecond values. Here's an example:
-```
+```java
 LocalDateTime dateTime = LocalDateTime.of(2023, 4, 10, 14, 30, 0, 0);
 ```
 
 4. ZonedDateTime - This class represents a date and time with a time zone. You can create a ZonedDateTime instance using the of method, passing in the LocalDateTime and the time zone. Here's an example:
-```
+```java
 ZonedDateTime zonedDateTime = ZonedDateTime.of(LocalDateTime.now(), ZoneId.of("America/New_York"));
 ```
 
 5. DateTimeFormatter - This class allows you to format and parse dates and times. You can create a DateTimeFormatter instance using the ofPattern method, passing in a pattern string that specifies the format. Here's an example:
-```
+```java
 DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 ```
 Once you have a DateTimeFormatter instance, you can use it to format a LocalDateTime or ZonedDateTime instance as a string:
-``` 
+``` java
 String formattedDateTime = dateTime.format(formatter);
 ```
 
 
 6. TimeZone - This class represents a time zone. You can create a TimeZone instance using the getTimeZone method, passing in the ID of the time zone. Here's an example:
-```
+```java
 TimeZone timeZone = TimeZone.getTimeZone("America/New_York");
 Date date = new Date();
 Calendar calendar = Calendar.getInstance(timeZone);
@@ -853,7 +857,7 @@ Wrapper classes can be used in a variety of ways, such as:
 
 Example:
 
-```
+```java
 Integer myInt = new Integer(10);
 Double myDouble = new Double(3.14);
 Character myChar = new Character('a');
@@ -865,7 +869,7 @@ Boolean myBoolean = new Boolean(true);
 Autoboxing is the automatic conversion of a primitive type into its corresponding wrapper class. Autoboxing allows us to use primitive data types as objects without the need for explicit instantiation of the wrapper class.
 
 Example:
-```
+```java
 int myInt = 10;
 Integer myInteger = myInt; // autoboxing
 
@@ -875,12 +879,12 @@ Integer myInteger = myInt; // autoboxing
 Wrapper objects can be converted to primitive data types using the xxxValue() methods provided by the wrapper classes.
 
 Example:
-```
+```java
 Integer myInt = new Integer(10);
 int primitiveInt = myInt.intValue(); // converting Integer to int
 ```
 
-```
+```java
 int num1 = 10;        // primitive int variable
 Integer num2 = 20;    // Integer object variable
 Integer num3 = null;  // Integer object variable set to null
@@ -922,7 +926,7 @@ When implementing the equals() method, it is important to also implement the has
 
 Example:
 
-```
+```java
 public class Person {
     private int id;
     private String name;
@@ -952,7 +956,7 @@ The java.util package provides a set of classes that implement various collectio
 
 Example:
 
-```
+```java
 List<String> myList = new ArrayList<String>();
 myList.add("John");
 myList.add("Mary");
@@ -975,7 +979,7 @@ The Comparator and Comparable interfaces are used to define custom sorting order
 
 Example:
 
-```
+```java
 public class Person implements Comparable<Person> {
     private String name;
     private int age;
@@ -994,7 +998,7 @@ myList.add(new Person("Mary", 25));
 myList.add(new Person("Bob", 40));
 
 Collections.sort(myList); // sorts by age in ascending order
-```
+```java
 
 ## Collections Sorting
 
@@ -1002,7 +1006,7 @@ The Collections class provides a set of static methods that can be used to sort 
 
 Example:
 
-```
+```java
 List<String> myList = new ArrayList<String>();
 myList.add("John");
 myList.add("Mary");
@@ -1025,7 +1029,7 @@ Generics are defined using angle brackets (< and >), and can be used with classe
 
 Example:
 
-```
+```java
 public class Box<T> {
     private T item;
     
@@ -1056,7 +1060,7 @@ File I/O (input/output) is a way of working with files to read from and write to
 The File class is used to work with files and directories on the file system. It provides methods for creating, deleting, and renaming files and directories.
 
 Example:
-```
+```java
 File file = new File("example.txt");
 if (!file.exists()) {
     file.createNewFile();
@@ -1073,7 +1077,7 @@ The FileInputStream and FileOutputStream classes are used to read and write file
 
 Example:
 
-```
+```java
 try (FileInputStream input = new FileInputStream("example.txt");
      FileOutputStream output = new FileOutputStream("example_copy.txt")) {
     byte[] buffer = new byte[1024];
@@ -1093,7 +1097,7 @@ The BufferedReader and BufferedWriter classes are used to read and write text fi
 
 Example:
 
-```
+```java
 try (BufferedReader reader = new BufferedReader(new FileReader("example.txt"));
      BufferedWriter writer = new BufferedWriter(new FileWriter("example_copy.txt"))) {
     String line;
@@ -1139,7 +1143,7 @@ Here are some of the commonly used I/O stream classes in Java:
 Used to read/write binary data from/to a file, respectively.
 
 Example:
-```
+```java
 FileInputStream in = null;
 FileOutputStream out = null;
 
@@ -1171,7 +1175,7 @@ try {
 Used to read/write character data from/to a file, respectively.
 
 Example:
-```
+```java
 FileReader reader = null;
 FileWriter writer = null;
 
@@ -1203,7 +1207,7 @@ try {
 Used to read/write binary data to/from a byte array, respectively.
 
 Example
-```
+```java
 byte[] bytes = "Hello World".getBytes();
 ByteArrayInputStream in = new ByteArrayInputStream(bytes);
 ByteArrayOutputStream out = new ByteArrayOutputStream();
@@ -1221,7 +1225,7 @@ byte[] outputBytes = out.toByteArray();
 Used to read/write character data to/from a character array, respectively.
 
 Example
-```
+```java
 char[] chars = "Hello World".toCharArray();
 CharArrayReader reader = new CharArrayReader(chars);
 CharArrayWriter writer = new CharArrayWriter();
@@ -1239,7 +1243,7 @@ char[] outputChars = writer.toCharArray();
 Used to read/write primitive data types from/to a stream, respectively.
 
 Example:
-```
+```java
 FileOutputStream fileOut = new FileOutputStream("data.txt");
 DataOutputStream out = new DataOutputStream(fileOut);
 
@@ -1303,7 +1307,7 @@ One of the main benefits of the Stream API is that it allows for parallel proces
 To use the Stream API, you first need to create a stream from a data source.
 
 Example
-```
+```java
 List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 List<Integer> evenNumbers = numbers.stream()
                                     .filter(n -> n % 2 == 0)
@@ -1323,7 +1327,7 @@ In Java, a lambda expression is made up of three parts:
 * The body of the lambda expression: This is the code that will be executed when the lambda expression is called. It can be a single expression or a block of code enclosed in braces. If the body contains a single expression, the braces can be omitted.
 
 Example:
-```
+```java
 List<String> list = Arrays.asList("apple", "banana", "orange");
 list.stream()
     .filter(s -> s.startsWith("a"))
@@ -1335,7 +1339,7 @@ list.stream()
 Functional interfaces are interfaces that have only one abstract method. They are used extensively in the Stream API as the types of lambda expressions.
 
 Example:
-```
+```java
 @FunctionalInterface
 interface MyFunctionalInterface {
     void doSomething();
@@ -1349,7 +1353,7 @@ The Supplier interface represents a function that takes no arguments and returns
 
 Example:
 
-```
+```java
 Supplier<Integer> supplier = () -> 42;
 Consumer<String> consumer = s -> System.out.println(s);
 BiConsumer<String, Integer> biConsumer = (s, i) -> System.out.println(s + i);
@@ -1362,7 +1366,7 @@ The Predicate interface represents a function that takes an argument and returns
 
 Example:
 
-```
+```java
 Predicate<String> predicate = s -> s.startsWith("a");
 BiPredicate<String, Integer> biPredicate = (s, i) -> s.length() == i;
 ```
@@ -1373,7 +1377,7 @@ The Function interface represents a function that takes an argument and returns 
 
 Example:
 
-```
+```java
 Function<String, Integer> function = s -> s.length();
 BiFunction<String, Integer, String> biFunction = (s, i) -> s.substring(0, i);
 ```
@@ -1383,7 +1387,7 @@ BiFunction<String, Integer, String> biFunction = (s, i) -> s.substring(0, i);
 The UnaryOperator interface represents a function that takes one argument and returns a value of the same type. The BinaryOperator interface represents a function that takes two arguments of the same type and returns a value of the same type.
 
 Example:
-```
+```java
 UnaryOperator<Integer> unaryOperator = i -> i * i;
 BinaryOperator<Integer> binaryOperator = (i1, i2) -> i1 + i2;
 ```
@@ -1393,7 +1397,7 @@ Java Streams can be used to process any type of collection, including lists, set
 
 Example:
 
-```
+```java
 List<String> list = Arrays.asList("apple", "banana", "orange");
 list.stream()
     .filter(s -> s.startsWith("a"))
@@ -1412,7 +1416,7 @@ Serialization is the process of converting an object into a stream of bytes that
 The ObjectOutputStream and ObjectInputStream classes are used to serialize and deserialize objects. ObjectOutputStream writes objects to a stream, and ObjectInputStream reads objects from a stream.
 
 Example:
-```
+```java
 class MyClass implements Serializable {
     private int x;
     private transient String s; // transient fields are not serialized
@@ -1439,7 +1443,7 @@ An object graph is a collection of objects that are connected to each other thro
 
 Example:
 
-```
+```java
 class Person implements Serializable {
     private String name;
     private Address address;
@@ -1471,7 +1475,7 @@ The writeObject and readObject methods can be used to customize the serializatio
 
 Example:
 
-```
+```java
 class MyClass implements Serializable {
     private int x;
     private String s;
@@ -1514,7 +1518,7 @@ A regular inner class is a non-static inner class that is defined inside another
 
 Example:
 
-```
+```java
 public class Outer {
     private int x;
     
@@ -1543,7 +1547,7 @@ In this example, the Inner class is defined inside the Outer class. It can acces
 A method-local inner class is a class that is defined inside a method. It has access to the method's final or effectively final variables.
 
 Example:
-```
+```java
 public class Outer {
     public void foo() {
         final int x = 42;
@@ -1570,7 +1574,7 @@ An anonymous inner class is a class that is defined and instantiated at the same
 
 Example:
 
-```
+```java
 public class Outer {
     public void foo() {
         Runnable r = new Runnable() { // anonymous inner class
@@ -1593,7 +1597,7 @@ In this example, the anonymous inner class implements the Runnable interface. It
 A static inner class is a class that is defined inside another class and marked as static. It does not have access to the outer class's fields and methods.
 
 Example:
-```
+```java
 public class Outer {
     private static int x;
     
@@ -1679,7 +1683,7 @@ There are several methods that can be used to control a thread's behavior:
 
 Example:
 
-```
+```java
 public class MyThread extends Thread {
     public void run() {
         synchronized(this) {
@@ -1705,7 +1709,7 @@ In Java, synchronization is used to control access to shared resources. A block 
 
 Example:
 
-```
+```java
 public class MyThread extends Thread {
     private int count;
     
@@ -1737,7 +1741,7 @@ Locks are used to synchronize access to shared resources and to prevent thread i
 Java provides two types of locks: ReentrantLock and ReentrantReadWriteLock. ReentrantLock is used for exclusive access to a shared resource, while ReentrantReadWriteLock is used for shared access, allowing multiple readers but only one writer at a time.
 
 Here's an example of how to use ReentrantLock to synchronize access to a shared resource:
-```
+```java
 import java.util.concurrent.locks.*;
 
 public class Example {
@@ -1770,7 +1774,7 @@ Thread interaction refers to the way threads communicate with each other in orde
 
 One common way to achieve thread interaction is through the wait/notify mechanism. In this mechanism, one thread waits for another thread to notify it when a certain condition is met. Here's an example:
 
-```
+```java
 public class WaitNotifyExample {
     private boolean isReady = false;
 
