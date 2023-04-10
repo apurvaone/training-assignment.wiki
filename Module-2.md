@@ -11,10 +11,10 @@ Java Components refer to the key software components that are required for devel
 JVM stands for **Java Virtual Machine**. It is an abstract machine that provides the runtime environment in which Java bytecode can be executed. The JVM is responsible for _converting the bytecode into machine code_ that can be understood by the operating system. It is _platform-dependent_, meaning that the JVM for one platform, such as Windows, is different from the JVM for another platform, such as Linux.
 
 ### JRE
-JRE stands for Java Runtime Environment. It is a software package that includes the JVM, libraries, and other components needed to run Java applications. The JRE provides a runtime environment for Java applications, but it does not include the development tools required to create Java programs.
+JRE stands for **Java Runtime Environment**. It is a software package that includes the _**JVM**_, _**libraries**_, and **_other components_** needed to run Java applications. The JRE provides a runtime environment for Java applications, but it does not include the development tools required to create Java programs.
 
 ### JDK
-JDK stands for Java Development Kit. It is a software development kit that includes the JRE, development tools such as a compiler, debugger, and other utilities, and documentation. The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
+JDK stands for **Java Development Kit**. It is a software development kit that includes the _**JRE**_ , _**development tools **_such as a _**compiler, debugger, and other utilities**_, and _**documentation**_ . The JDK provides everything needed to develop and run Java applications, including tools for writing, testing, and debugging Java code.
 
 **Graphical Representation-**
 
