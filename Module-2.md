@@ -1259,6 +1259,14 @@ String stringValue = in.readUTF();
 in.close();
 ```
 
+### FilterInputStream/FilterOutputStream
+
+FilterInputStream and FilterOutputStream are classes in Java that are used to wrap other input/output streams and provide additional functionality. They are subclasses of InputStream and OutputStream, respectively, and can be used to add buffering, encryption, compression, or other types of filtering to an input/output stream.
+
+FilterInputStream is a class that provides methods for reading bytes from an input stream and can be used to filter data as it is read. Some examples of filters that can be applied to an input stream include buffering, decryption, and decompression.FilterInputStream class is an abstract class and must be extended by a concrete subclass that implements the read method.
+
+FilterOutputStream is a class that provides methods for writing bytes to an output stream and can be used to filter data as it is written
+
 ## Class Hierarchy
 
 The File, InputStream, OutputStream, Reader, and Writer classes are all part of the Java I/O class hierarchy. The FileInputStream and FileOutputStream classes are subclasses of InputStream and OutputStream, respectively. The BufferedReader and BufferedWriter classes are subclasses of Reader and Writer, respectively.
