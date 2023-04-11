@@ -250,5 +250,4 @@ public class ExampleClass {
 ```
 
 
-![naming_conventions_in_java-f](https://user-images.githubusercontent.com/57245377/231040351-7e437a1e-eaa4-49d0-8e33-8069861a093f.png)
-
+![naming_conventions_in_java-f](https://user-images.githubusercontent.com/57245377/231040967-3ba03b93-821a-4f73-a519-5b90b43c3956.png)
