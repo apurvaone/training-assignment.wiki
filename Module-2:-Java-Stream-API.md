@@ -1,8 +1,8 @@
 **Java Stream API** is a set of classes and interfaces in the Java programming language that supports functional-style operations on streams of elements. Streams are a way of processing collections of data in a declarative way, without the need for explicit iteration or looping constructs.
 
-The Stream API was introduced in Java 8 and has since become an essential part of the Java ecosystem.** `Streams`** can be created from various data sources, such as collections, arrays, I/O channels, and generators. Once a stream is created, it can be transformed and manipulated using a rich set of operations, such as `filtering`, `mapping`, `reducing`, and `collecting`.
+The Stream API was introduced in Java 8 and has since become an essential part of the Java ecosystem.**Streams** can be created from various data sources, such as collections, arrays, I/O channels, and generators. Once a stream is created, it can be transformed and manipulated using a rich set of operations, such as `filtering`, `mapping`, `reducing`, and `collecting`.
 
-One of the main benefits of the Stream API is that it `allows for parallel processing of data,` making use of multiple CPU cores and increasing the performance of the application. Another advantage is that it encourages a more functional programming style, which can lead to more concise and readable code.
+One of the main benefits of the **`Stream`** API is that it allows for parallel processing of data, making use of multiple CPU cores and increasing the performance of the application. Another advantage is that it encourages a more functional programming style, which can lead to more concise and readable code.
 
 To use the Stream API, you first need to create a stream from a data source.
 
@@ -16,7 +16,7 @@ List<Integer> evenNumbers = numbers.stream()
 
 ## Lambda Expressions
 
-Lambda expressions in Java are a concise way to represent a functional interface implementation. They are essentially anonymous functions that can be passed around as objects, just like any other object in Java. Lambda expressions were introduced in Java 8, and they provide a way to write more concise and readable code, particularly when working with collections and streams.
+**Lambda** expressions in Java are a concise way to represent a functional interface implementation. They are essentially _**anonymous functions**_ that can be passed around as objects, just like any other object in Java. Lambda expressions were introduced in Java 8, and they provide a way to write more concise and readable code, particularly when working with collections and streams.
 
 In Java, a lambda expression is made up of three parts:
 
