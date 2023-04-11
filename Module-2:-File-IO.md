@@ -83,7 +83,7 @@ In Java, there are two types of I/O streams: `byte streams` and `character strea
 
 Here are some of the commonly used I/O stream classes in Java:
 
-### **`FileInputStream`**/**`FileOutputStream `**
+### **FileInputStream**/**FileOutputStream**
 Used to read/write binary data from/to a file, respectively.
 
 Example:
@@ -217,7 +217,7 @@ in.close();
 
 ## Class Hierarchy
 
-The File, InputStream, OutputStream, Reader, and Writer classes are all part of the Java I/O class hierarchy. The FileInputStream and FileOutputStream classes are subclasses of InputStream and OutputStream, respectively. The BufferedReader and BufferedWriter classes are subclasses of Reader and Writer, respectively.
+The `File`, `InputStream`, `OutputStream`, `Reader`, and `Writer` classes are all part of the _**Java I/O class **_hierarchy. The `FileInputStream` and `FileOutputStream` classes are subclasses of **`InputStream`** and **`OutputStream`**, respectively. The `BufferedReader` and `BufferedWriter` classes are subclasses of **`Reader`** and **`Writer`**, respectively.
 
 ```
     java.lang.Object
