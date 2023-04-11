@@ -34,6 +34,8 @@ In Java, encapsulation is achieved by defining private variables and methods ins
 
 Inheritance is a mechanism in Java that _**allows you to create a new class based on an existing class**_. The new class, called the subclass, inherits the properties and methods of the existing class, called the superclass. Inheritance is used to achieve code reuse and to create a hierarchical class structure.
 
+![Screenshot (3190)](https://user-images.githubusercontent.com/57245377/231046215-deed7af3-4b6e-489a-b61e-f6bc20ca7faa.png)
+
 Example:
 ``` java
 public class Animal {
@@ -63,7 +65,6 @@ Hierarchical Inheritance refers to the concept of _inheriting properties and met
 ### Multiple Inheritance (through interfaces)
 Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can _inherit from multiple sources._ This allows for greater flexibility and code reuse.
 
-![Screenshot (3190)](https://user-images.githubusercontent.com/57245377/231046215-deed7af3-4b6e-489a-b61e-f6bc20ca7faa.png)
 
 
 Example
