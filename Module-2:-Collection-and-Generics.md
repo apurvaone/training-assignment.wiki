@@ -87,7 +87,7 @@ Collections.sort(myList); // sorts by age in ascending order
 
 ## Collections Sorting
 
-The Collections class provides a set of static methods that can be used to sort collections. The `sort()` method is used to sort a collection in natural order, while the `sort()` method that takes a Comparator argument is used to sort a collection using a custom ordering.
+The `Collections` class provides a set of static methods that can be used to sort collections. The `sort()` method is used to sort a collection in natural order, while the `sort()` method that takes a Comparator argument is used to sort a collection using a custom ordering.
 
 Example:
 
