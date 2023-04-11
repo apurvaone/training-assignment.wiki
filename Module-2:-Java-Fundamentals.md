@@ -1,4 +1,4 @@
-Java is a popular high-level, object-oriented programming language that is widely used to build web, mobile, and desktop applications. It was first released in 1995 and has since become one of the most widely used programming languages in the world.
+**Java** is a popular high-level, object-oriented programming language that is widely used to build web, mobile, and desktop applications. It was first released in 1995 and has since become one of the most widely used programming languages in the world.
 
 Java offers many features, including its platform independence, which means that programs written in Java can run on any platform that supports Java without requiring modification. This is because Java code is compiled into bytecode that is then interpreted by the Java Virtual Machine (JVM), which provides platform independence.
 
@@ -160,13 +160,13 @@ In Java, access modifiers are used to control the visibility and accessibility o
 
 More about specific specifiers
 
-* **public**: The public access specifier is the _least restrictive_. It allows classes, interfaces, methods, and instance variables to be _a**ccessed from anywhere in the program**_.
+* **public**: The `public` access specifier is the _least restrictive_. It allows classes, interfaces, methods, and instance variables to be _a**ccessed from anywhere in the program**_.
 
-* **protected**: The protected access specifier allows _**access within the same package as well as by any subclass**_ of the class in which the protected member is declared.
+* **protected**: The `protected` access specifier allows _**access within the same package as well as by any subclass**_ of the class in which the protected member is declared.
 
-* **default** (also known as package-private): The default access specifier does not use a keyword. It allows _**access within the same package only**_.
+* **default** (also known as package-private): The `default` access specifier does not use a keyword. It allows _**access within the same package only**_.
 
-* **private**: The private access specifier is the most restrictive. It allows access only _**within the same class**_ in which the private member is declared.
+* **private**: The `private` access specifier is the most restrictive. It allows access only _**within the same class**_ in which the private member is declared.
 
 Example:
 
@@ -248,4 +248,7 @@ public class ExampleClass {
     }
 }
 ```
+
+
+![naming_conventions_in_java-f](https://user-images.githubusercontent.com/57245377/231040351-7e437a1e-eaa4-49d0-8e33-8069861a093f.png)
 
