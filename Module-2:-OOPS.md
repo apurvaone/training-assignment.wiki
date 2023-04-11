@@ -63,6 +63,9 @@ Hierarchical Inheritance refers to the concept of _inheriting properties and met
 ### Multiple Inheritance (through interfaces)
 Multiple inheritance in Java can be achieved through interfaces. In Java, a class can implement multiple interfaces, which means it can _inherit from multiple sources._ This allows for greater flexibility and code reuse.
 
+![Screenshot (3190)](https://user-images.githubusercontent.com/57245377/231046215-deed7af3-4b6e-489a-b61e-f6bc20ca7faa.png)
+
+
 Example
 ```java
 public interface Shape {
