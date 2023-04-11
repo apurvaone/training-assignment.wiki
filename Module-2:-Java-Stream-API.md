@@ -20,11 +20,11 @@ Lambda expressions in Java are a concise way to represent a functional interface
 
 In Java, a lambda expression is made up of three parts:
 
-* The parameter list: This defines the parameters that the lambda expression will take. It's similar to the parameter list in a method definition, except that the types of the parameters can often be inferred by the compiler.
+* **The parameter list**: This defines the parameters that the lambda expression will take. It's similar to the parameter list in a method definition, except that the types of the parameters can often be inferred by the compiler.
 
-* The arrow token: This separates the parameter list from the body of the lambda expression. It's represented by the -> symbol.
+* **The arrow token**: This separates the parameter list from the body of the lambda expression. It's represented by the `-> `symbol.
 
-* The body of the lambda expression: This is the code that will be executed when the lambda expression is called. It can be a single expression or a block of code enclosed in braces. If the body contains a single expression, the braces can be omitted.
+* **The body** of the lambda expression: This is the code that will be executed when the lambda expression is called. It can be a single expression or a block of code enclosed in braces. If the body contains a single expression, the braces can be omitted.
 
 Example:
 ```java
@@ -36,7 +36,7 @@ list.stream()
 
 ## Functional Interfaces
 
-Functional interfaces are interfaces that have only one abstract method. They are used extensively in the Stream API as the types of lambda expressions.
+**Functional interfaces** are interfaces that have`** only one abstract method**`. They are used extensively in the Stream API as the types of lambda expressions.
 
 Example:
 ```java
@@ -47,9 +47,9 @@ interface MyFunctionalInterface {
 
 ```
 
-## Supplier, Consumer, and BiConsumer
+## **Supplier, Consumer, and BiConsumer**
 
-The Supplier interface represents a function that takes no arguments and returns a value. The Consumer interface represents a function that takes an argument and returns no value. The BiConsumer interface represents a function that takes two arguments and returns no value.
+The **`Supplier`** interface represents a function that takes no arguments and returns a value. The **`Consumer`** interface represents a function that takes an argument and returns no value. The BiConsumer interface represents a function that takes two arguments and returns no value.
 
 Example:
 
@@ -62,7 +62,7 @@ BiConsumer<String, Integer> biConsumer = (s, i) -> System.out.println(s + i);
 
 ## Predicate and BiPredicate
 
-The Predicate interface represents a function that takes an argument and returns a boolean value. The BiPredicate interface represents a function that takes two arguments and returns a boolean value.
+The `**Predicate**` interface represents a function that takes an argument and returns a boolean value. The `**BiPredicate**` interface represents a function that takes two arguments and returns a boolean value.
 
 Example:
 
@@ -73,7 +73,7 @@ BiPredicate<String, Integer> biPredicate = (s, i) -> s.length() == i;
 
 ## Function and BiFunction
 
-The Function interface represents a function that takes an argument and returns a value. The BiFunction interface represents a function that takes two arguments and returns a value.
+The **`Function`** interface represents a function that takes an argument and returns a value. The **`BiFunction`** interface represents a function that takes two arguments and returns a value.
 
 Example:
 
@@ -84,16 +84,21 @@ BiFunction<String, Integer, String> biFunction = (s, i) -> s.substring(0, i);
 
 ## UnaryOperator and BinaryOperator
 
-The UnaryOperator interface represents a function that takes one argument and returns a value of the same type. The BinaryOperator interface represents a function that takes two arguments of the same type and returns a value of the same type.
+The **`UnaryOperator`** interface represents a function that takes one argument and returns a value of the same type. The **`BinaryOperator`** interface represents a function that takes two arguments of the same type and returns a value of the same type.
 
 Example:
 ```java
 UnaryOperator<Integer> unaryOperator = i -> i * i;
 BinaryOperator<Integer> binaryOperator = (i1, i2) -> i1 + i2;
+
 ```
+![Functional interface examples in Java](https://user-images.githubusercontent.com/57245377/231068470-b0603a97-4f70-4fc9-92cc-142cdee035ff.png)
+
+
+
 ## Using Java Streams with Collections
 
-Java Streams can be used to process any type of collection, including lists, sets, and maps.
+Java Streams can be used to process any type of collection, including `lists`, `sets`, and `maps`.
 
 Example:
 
