@@ -1,7 +1,7 @@
 **Operators** in Java are symbols that perform operations on one or more operands. There are different types of operators in Java, including arithmetic, relational, logical, and bitwise operators.
 
 ## instanceof
-The instanceof operator in Java is used to test if an object is an instance of a particular class or an interface. The instanceof operator returns a boolean value.
+The `instanceof` operator in Java is used to test if an object is an instance of a particular class or an interface. The instanceof operator **_returns a boolean value_.**
 
 Example:
 
@@ -16,7 +16,7 @@ if (exampleObject instanceof ExampleClass) {
 
 ```
 ## Conditional
-**Conditional** operators in Java are used to perform conditional operations. The ? and : operators form the conditional operator, also known as the ternary operator.
+**Conditional** operators in Java are used to perform conditional operations. The `?` and `:` operators form the conditional operator, also known as the _**ternary operator**_.
 
 Example:
 ```java
@@ -28,7 +28,7 @@ System.out.println("The maximum value is: " + max);
 ```
 
 ## Logical
-**Logical** operators in Java are used to perform logical operations. The logical operators are && (logical AND), || (logical OR), and ! (logical NOT).
+**Logical** operators in Java are used to perform logical operations. The logical operators are `&&`(logical AND), `||` (logical OR), and `!` (logical NOT).
 
 Example:
 ```java
@@ -42,7 +42,7 @@ boolean result3 = !a;
 
 ## Arithmetic
 
-**Arithmetic** operators in Java are used to perform basic arithmetic operations such as _**addition**_, _**subtraction**_, _**multiplication**_, and _**division**_. The arithmetic operators are + (addition), - (subtraction), * (multiplication), / (division), and % (modulus).
+**Arithmetic** operators in Java are used to perform basic arithmetic operations such as _**addition**_, _**subtraction**_, _**multiplication**_, and _**division**_. The arithmetic operators are `+` (addition), `-` (subtraction), `*` (multiplication), `/` (division), and `%` (modulus).
 
 Example:
 ```java
