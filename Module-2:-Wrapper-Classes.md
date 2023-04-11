@@ -2,14 +2,14 @@ Wrapper classes are classes that encapsulate primitive types within an object. I
 
 The eight wrapper classes in Java are:
 
-* Byte
-* Short
-* Integer
-* Long
-* Float
-* Double
-* Character
-* Boolean
+* **`Byte`**
+* **`Short`**
+* **`Integer`**
+* **`Long`**
+* **`Float`**
+* **`Double`**
+* **`Character`**
+* **`Boolean`**
 
 ### Primitive data types vs Wrapper Objects
 
