@@ -14,4 +14,10 @@ Java's memory management consists of three main components:
 
 When an object is created in Java, memory is allocated from the heap. When an object is no longer referenced by the program, it becomes eligible for garbage collection. The garbage collector periodically scans the heap for objects that are no longer referenced and frees up memory for new objects to be created.
 
+### Working of Garbage Collectors
+* Garbage collectors work by periodically scanning the heap (the area of memory used by objects) to identify objects that are no longer reachable.
+* An object is considered reachable if it is still being referenced by some part of the program (such as a variable, a data structure, or a method call stack).
+* Garbage collectors use various algorithms to determine which objects are still reachable and which ones can be removed.
+* One common algorithm used by garbage collectors is called mark-and-sweep, which involves marking all reachable objects and then sweeping through the heap to remove all unmarked objects.
+
 Java's memory management is designed to be automatic and efficient, reducing the risk of memory leaks and other memory-related issues. However, it is important for developers to understand how memory is managed in Java to avoid common pitfalls and optimize their programs for performance.
