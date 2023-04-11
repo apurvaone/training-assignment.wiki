@@ -10,11 +10,11 @@ The _**StringBuffer**_ class is thread-safe, which means that it can be safely a
 
 Difference b/w _**StringBuilder**_ and _**StringBuffer**_
 
-* Thread-safety: StringBuffer is thread-safe, which means that it can be used in a multi-threaded environment without any issues. On the other hand, StringBuilder is not thread-safe and can lead to issues in a multi-threaded environment.
+* **Thread-safety:** StringBuffer is thread-safe, which means that it can be used in a multi-threaded environment without any issues. On the other hand, StringBuilder is not thread-safe and can lead to issues in a multi-threaded environment.
 
-* Performance: StringBuilder is faster than StringBuffer because it is not thread-safe and does not have the overhead of synchronization.
+* **Performance**: StringBuilder is faster than StringBuffer because it is not thread-safe and does not have the overhead of synchronization.
 
-* Mutability: Both classes are mutable, which means that they allow changes to the string. However, StringBuffer is more flexible because it can be modified at any time, whereas StringBuilder is not thread-safe and should not be modified during a multi-threaded operation.
+* **Mutability**: Both classes are mutable, which means that they allow changes to the string. However, StringBuffer is more flexible because it can be modified at any time, whereas StringBuilder is not thread-safe and should not be modified during a multi-threaded operation.
 
 Example:
 
@@ -45,7 +45,7 @@ System.out.println(str);
 
 The String class in Java provides a wide range of methods for manipulating strings. Some of the most commonly used methods are:
 
-*` length():` Returns the length of the string.
+* `length():` Returns the length of the string.
 * `charAt(int index):` Returns the character at the specified index.
 * `substring(int beginIndex, int endIndex)`: Returns a new string that is a substring of the original string.
 *` indexOf(String str)`: Returns the index of the first occurrence of the specified string.
