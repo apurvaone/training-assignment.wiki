@@ -2,9 +2,9 @@ Collections and generics are important concepts in Java programming. Collections
 
 ## HashCode and Equals methods
 
-In Java, the hashCode() and equals() methods are used to compare objects for equality. The hashCode() method returns an integer value that represents the object's unique hash code, while the equals() method compares two objects for equality.
+In Java, the `hashCode()` and `equals()` methods are used to compare objects for equality. The `hashCode()` method returns an integer value that represents the object's unique hash code, while the `equals()` method compares two objects for equality.
 
-When implementing the equals() method, it is important to also implement the hashCode() method to ensure that equal objects have the same hash code.
+When implementing the `equals()` method, it is important to also implement the `hashCode() `method to ensure that equal objects have the same hash code.
 
 Example:
 
@@ -34,7 +34,7 @@ public class Person {
 
 ## Collections classes
 
-The java.util package provides a set of classes that implement various collection types, such as lists, sets, and maps. These classes provide a convenient and efficient way to store and manipulate groups of objects.
+The _**java.util**_ package provides a set of classes that implement various collection types, such as lists, sets, and maps. These classes provide a convenient and efficient way to store and manipulate groups of objects.
 
 ![Collection-Framework-1](https://user-images.githubusercontent.com/57245377/231064173-8dd09c11-667b-4a70-bcb5-a8fe4dc93972.png)
 
@@ -60,7 +60,7 @@ myMap.put("Bob", 40);
 
 ## Comparator and Comparable interfaces
 
-The Comparator and Comparable interfaces are used to define custom sorting order for objects. Comparable is an interface that defines a natural ordering for objects, while Comparator is an interface that defines a custom ordering.
+The `Comparator` and `Comparable` interfaces are used to define custom sorting order for objects. `Comparable` is an interface that defines a natural ordering for objects, while `Comparator` is an interface that defines a custom ordering.
 
 Example:
 
@@ -87,7 +87,7 @@ Collections.sort(myList); // sorts by age in ascending order
 
 ## Collections Sorting
 
-The Collections class provides a set of static methods that can be used to sort collections. The sort() method is used to sort a collection in natural order, while the sort() method that takes a Comparator argument is used to sort a collection using a custom ordering.
+The Collections class provides a set of static methods that can be used to sort collections. The `sort()` method is used to sort a collection in natural order, while the `sort()` method that takes a Comparator argument is used to sort a collection using a custom ordering.
 
 Example:
 
@@ -108,7 +108,7 @@ Collections.sort(myList, new Comparator<String>() {
 ```
 
 ## Generics
-Generics provide a way to create parameterized types, enabling the type safety of a programming language to be extended to collections and other generic types. Generics allow a single class or method to be used with different types of objects.
+_**Generics**_ provide a way to create parameterized types, enabling the type safety of a programming language to be extended to collections and other generic types. Generics allow a single class or method to be used with different types of objects.
 
 Generics are defined using angle brackets (< and >), and can be used with classes, interfaces, and methods. The type parameter is specified inside the angle brackets, and can be any valid Java type.
 
