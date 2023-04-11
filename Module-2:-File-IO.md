@@ -220,9 +220,6 @@ in.close();
 The `File`, `InputStream`, `OutputStream`, `Reader`, and `Writer` classes are all part of the _**Java I/O class **_hierarchy. The `FileInputStream` and `FileOutputStream` classes are subclasses of **`InputStream`** and **`OutputStream`**, respectively. The `BufferedReader` and `BufferedWriter` classes are subclasses of **`Reader`** and **`Writer`**, respectively.
 
 
-![file_io](https://user-images.githubusercontent.com/57245377/230833448-e093f5f4-a1d4-4935-8c0e-86a1f5eda1e8.jpg)
-
-
 ```
     java.lang.Object
         |
@@ -240,4 +237,6 @@ The `File`, `InputStream`, `OutputStream`, `Reader`, and `Writer` classes are al
 
 ```
 
+
+![file_io](https://user-images.githubusercontent.com/57245377/230833448-e093f5f4-a1d4-4935-8c0e-86a1f5eda1e8.jpg)
 
