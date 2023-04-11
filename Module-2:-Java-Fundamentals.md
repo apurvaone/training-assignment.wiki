@@ -64,7 +64,7 @@ public interface Animal {
 
 Here are some key features and uses of Java interfaces:
 
-* **Defining interfaces**: In Java, an interface is defined using the "interface" keyword followed by the interface name. An interface can contain only abstract methods and final variables, but not instance variables or concrete methods.
+* **Defining interfaces**: In Java, an interface is defined using the `interface` keyword followed by the interface name. An interface can contain only abstract methods and final variables, but not instance variables or concrete methods.
 
 * **Implementing interfaces**: A class implements an interface by providing concrete implementations for all of the abstract methods defined in the interface. A class can implement multiple interfaces, which allows for greater flexibility in designing software.
 
@@ -118,9 +118,9 @@ public class Car {
 
 In Java, there are four types of constructors:
 
-1. **Default constructor**: A default constructor is a constructor with no parameters. It is provided by Java automatically if no constructor is defined explicitly. The default constructor initializes all instance variables to their default values.
+1. **Default constructor**: A default constructor is a constructor with _**no parameters**_. It is provided by Java automatically if no constructor is defined explicitly. The default constructor initializes all instance variables to their default values.
 
-2. **Parameterized constructor**: A parameterized constructor is a constructor with one or more parameters. It is used to initialize the instance variables of an object with values passed in as arguments.
+2. **Parameterized constructor**: A parameterized constructor is a constructor with _**one or more parameters**_. It is used to initialize the instance variables of an object with values passed in as arguments.
 
 3. **Copy constructor**: A copy constructor is a constructor that creates a new object by copying the values of an existing object. It takes an object of the same class as a parameter and creates a new object with the same values.
 
