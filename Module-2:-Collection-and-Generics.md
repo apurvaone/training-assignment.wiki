@@ -36,6 +36,9 @@ public class Person {
 
 The java.util package provides a set of classes that implement various collection types, such as lists, sets, and maps. These classes provide a convenient and efficient way to store and manipulate groups of objects.
 
+![Collection-Framework-1](https://user-images.githubusercontent.com/57245377/231064173-8dd09c11-667b-4a70-bcb5-a8fe4dc93972.png)
+
+
 Example:
 
 ```java
