@@ -54,6 +54,10 @@ A thread can be in one of the following states: `new,` `runnable`, `blocked`,` w
 * **Terminated**: A thread that has completed execution.
 * `Sleep`, `notify`, `notifyAll`, `yield`, `join` methods
 
+**Thread Lifecycle:**
+
+![lifecycleofthread](https://user-images.githubusercontent.com/57245377/231072810-c465c3d0-c197-4e84-bbd4-066973e790c6.jpg)
+
 There are several methods that can be used to control a thread's behavior:
 
 * `sleep()`: Causes the thread to sleep for a specified amount of time.
