@@ -4,13 +4,42 @@
 ## Configuration - Git config
 Git configuration allows users to customize and configure their Git environment. The Git configuration file is located in the user's home directory (~/.gitconfig). The git config command can be used to view and modify Git configuration settings.
 
+The configuration settings are organized into three levels: `system`, `global`, and `local`.
+
+### **1. System-level Configuration**
+**System-level** configuration applies to all users on a particular machine and is stored in the `/etc/gitconfig` file. It can be edited using the `--system `option when running git config. These settings apply to all repositories on the machine and take precedence over global and local settings.
+
+### **2. Global Configuration**
+**Global** configuration applies to a specific user and is stored in the `~/.gitconfig `file. It can be edited using the `--global` option when running git config. These settings apply to all repositories for a particular user and take precedence over local settings.
+
+### **3. Local Configuration**
+**Local** configuration applies to a specific repository and is stored in the `.git/config `file within the repository. It can be edited using the `--local `option when running git config. These settings apply only to the repository in which they are set.
+
 Example commands:
+```git
+git config --global user.name "Apurva Shukla" - set the username globally 
 
-> git config --global user.name "Apurva Shukla" - set the username globally 
-
-> git config --global user.email "apurvashukla15@gmill.com" - set the email globally> 
+git config --global user.email "apurvashukla15@gmaill.com" - set the email globally> 
+```
 
 <img width="600" alt="git config" src="https://user-images.githubusercontent.com/57245377/221580780-554274b5-4e1d-41cf-b536-a08b2d9e9e11.png">
+
+### Git Config Commands:
+There are several git config commands that allow you to view, set, and remove configuration settings. Here are some of the most commonly used commands:
+
+`git config --list`: This command lists all the configuration settings for the current repository.
+
+`git config --global user.name "Your Name"`: This command sets the global user name for Git.
+
+`git config --global user.email "youremail@example.com"`: This command sets the global user email for Git.
+
+`git config --global core.editor "nano"`: This command sets the default text editor for Git.
+
+`git config --unset <key>`: This command removes a specific configuration setting.
+
+`git config --unset-all`: This command removes all configuration settings for a repository.
+
+`git config --edit`: This command opens the Git configuration file in your default text editor, allowing you to edit it directly.
 
 
 ## Repository
