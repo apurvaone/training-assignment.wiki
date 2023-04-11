@@ -40,13 +40,26 @@ Boolean myBoolean = new Boolean(true);
 
 ## Autoboxing
 
-Autoboxing is the automatic conversion of a primitive type into its corresponding wrapper class. Autoboxing allows us to use primitive data types as objects without the need for explicit instantiation of the wrapper class.
+`autoboxing` is the automatic conversion of a primitive type into its corresponding wrapper class. Autoboxing allows us to use primitive data types as objects without the need for explicit instantiation of the wrapper class.
 
 Example:
 ```java
 int myInt = 10;
 Integer myInteger = myInt; // autoboxing
 
+```
+
+## Unboxing
+
+In Java, `unboxing` refers to the process of converting a wrapper class object to its corresponding primitive data type.
+
+For example, let's say you have an Integer object and you want to get its value as an int. You can use the intValue() method to "unbox" the Integer object and get its value as an int:
+
+Example:
+```java
+
+Integer myInteger = 10;
+int myInt = myInteger.intValue();
 ```
 
 ## Wrapper Objects Conversion
