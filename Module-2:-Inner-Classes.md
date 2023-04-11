@@ -29,7 +29,7 @@ inner.foo();
 
 In this example, the Inner class is defined inside the Outer class. It can access the Outer class's x field and bar method.
 
-##** Method-Local Inner Class**
+## **Method-Local Inner Class**
 
 A method-local inner class is a class that is defined inside a method. It has access to the method's final or effectively final variables.
 
