@@ -15,7 +15,7 @@ if (!directory.exists()) {
 }
 ```
 
-## **`FileInputStream`** and **`FileOutputStream`** Classes
+## **FileInputStream** and **FileOutputStream** Classes
 
 The `FileInputStream` and `FileOutputStream` classes are used to read and write files as _**streams of bytes**_. They can be used to read and write any type of file, including text files and binary files.
 
@@ -35,7 +35,7 @@ try (FileInputStream input = new FileInputStream("example.txt");
 
 ```
 
-## **`BufferedReader`** and **`BufferedWriter`** Classes
+## **BufferedReader** and **BufferedWriter** Classes
 
 The **`BufferedReader`** and **`BufferedWriter`** classes are used to read and write text files. They can be used to read and write text files line by line, which is more efficient than reading and writing the entire file at once.
 
@@ -115,7 +115,7 @@ try {
 }
 ```
 
-### **`FileReader`**/**`FileWriter`**
+### **FileReader**/**FileWriter**
 Used to read/write character data from/to a file, respectively.
 
 Example:
@@ -147,7 +147,7 @@ try {
 }
 ```
 
-### **`ByteArrayInputStream`**/**`ByteArrayOutputStream`**
+### **ByteArrayInputStream**/**ByteArrayOutputStream**
 Used to read/write binary data to/from a byte array, respectively.
 
 Example
@@ -165,7 +165,7 @@ while ((c = in.read()) != -1) {
 byte[] outputBytes = out.toByteArray();
 ```
 
-### **`CharArrayReader`**/**`CharArrayWriter`**
+### **CharArrayReader**/**CharArrayWriter**
 Used to read/write character data to/from a character array, respectively.
 
 Example
@@ -183,7 +183,7 @@ while ((c = reader.read()) != -1) {
 char[] outputChars = writer.toCharArray();
 ```
 
-### **`DataInputStream`**/**`DataOutputStream`**
+### **DataInputStream**/**DataOutputStream**
 Used to read/write primitive data types from/to a stream, respectively.
 
 Example:
@@ -207,7 +207,7 @@ String stringValue = in.readUTF();
 in.close();
 ```
 
-### **`FilterInputStream`**/**`FilterOutputStream`**
+### **FilterInputStream**/**FilterOutputStream**
 
 `FilterInputStream` and `FilterOutputStream` are classes in Java that are used to wrap other input/output streams and provide additional functionality. They are subclasses of InputStream and OutputStream, respectively, and can be used to add buffering, encryption, compression, or other types of filtering to an input/output stream.
 
