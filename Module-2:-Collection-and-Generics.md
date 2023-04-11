@@ -1,0 +1,135 @@
+Collections and generics are important concepts in Java programming. Collections are used to store and manipulate groups of objects, while generics provide a mechanism for creating parameterized types.
+
+## HashCode and Equals methods
+
+In Java, the hashCode() and equals() methods are used to compare objects for equality. The hashCode() method returns an integer value that represents the object's unique hash code, while the equals() method compares two objects for equality.
+
+When implementing the equals() method, it is important to also implement the hashCode() method to ensure that equal objects have the same hash code.
+
+Example:
+
+```java
+public class Person {
+    private int id;
+    private String name;
+    
+    // constructors, getters and setters
+    
+    @Override
+    public boolean equals(Object obj) {
+        if (obj == this) return true;
+        if (!(obj instanceof Person)) return false;
+        Person other = (Person) obj;
+        return other.getId() == this.getId() &&
+               other.getName().equals(this.getName());
+    }
+    
+    @Override
+    public int hashCode() {
+        return Objects.hash(id, name);
+    }
+}
+
+```
+
+## Collections classes
+
+The java.util package provides a set of classes that implement various collection types, such as lists, sets, and maps. These classes provide a convenient and efficient way to store and manipulate groups of objects.
+
+Example:
+
+```java
+List<String> myList = new ArrayList<String>();
+myList.add("John");
+myList.add("Mary");
+myList.add("Bob");
+
+Set<Integer> mySet = new HashSet<Integer>();
+mySet.add(1);
+mySet.add(2);
+mySet.add(3);
+
+Map<String, Integer> myMap = new HashMap<String, Integer>();
+myMap.put("John", 30);
+myMap.put("Mary", 25);
+myMap.put("Bob", 40);
+```
+
+## Comparator and Comparable interfaces
+
+The Comparator and Comparable interfaces are used to define custom sorting order for objects. Comparable is an interface that defines a natural ordering for objects, while Comparator is an interface that defines a custom ordering.
+
+Example:
+
+```java
+public class Person implements Comparable<Person> {
+    private String name;
+    private int age;
+    
+    // constructors, getters and setters
+    
+    @Override
+    public int compareTo(Person other) {
+        return this.getAge() - other.getAge();
+    }
+}
+
+List<Person> myList = new ArrayList<Person>();
+myList.add(new Person("John", 30));
+myList.add(new Person("Mary", 25));
+myList.add(new Person("Bob", 40));
+
+Collections.sort(myList); // sorts by age in ascending order
+```java
+
+## Collections Sorting
+
+The Collections class provides a set of static methods that can be used to sort collections. The sort() method is used to sort a collection in natural order, while the sort() method that takes a Comparator argument is used to sort a collection using a custom ordering.
+
+Example:
+
+```java
+List<String> myList = new ArrayList<String>();
+myList.add("John");
+myList.add("Mary");
+myList.add("Bob");
+
+Collections.sort(myList); // sorts in natural order
+
+Collections.sort(myList, new Comparator<String>() {
+    public int compare(String s1, String s2) {
+        return s1.length() - s2.length();
+    }
+}); // sorts by length of strings in ascending order
+
+```
+
+## Generics
+Generics provide a way to create parameterized types, enabling the type safety of a programming language to be extended to collections and other generic types. Generics allow a single class or method to be used with different types of objects.
+
+Generics are defined using angle brackets (< and >), and can be used with classes, interfaces, and methods. The type parameter is specified inside the angle brackets, and can be any valid Java type.
+
+Example:
+
+```java
+public class Box<T> {
+    private T item;
+    
+    public void setItem(T item) {
+        this.item = item;
+    }
+    
+    public T getItem() {
+        return item;
+    }
+}
+
+Box<String> boxOfStrings = new Box<String>();
+boxOfStrings.setItem("Hello");
+String s = boxOfStrings.getItem();
+
+Box<Integer> boxOfIntegers = new Box<Integer>();
+boxOfIntegers.setItem(42);
+int i = boxOfIntegers.getItem();
+
+```
