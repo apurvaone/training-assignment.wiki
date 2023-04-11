@@ -80,7 +80,7 @@ myList.add(new Person("Mary", 25));
 myList.add(new Person("Bob", 40));
 
 Collections.sort(myList); // sorts by age in ascending order
-```java
+```
 
 ## Collections Sorting
 
