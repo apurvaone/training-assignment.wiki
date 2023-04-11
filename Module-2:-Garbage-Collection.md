@@ -1,4 +1,4 @@
-Garbage collection is an automatic memory management process in Java. It is the process of reclaiming memory that is no longer being used by the program. In Java, the garbage collector runs in the background, periodically scanning the heap for objects that are no longer referenced by the program.
+**Garbage collection** is an automatic memory management process in Java. It is the process of reclaiming memory that is no longer being used by the program. In Java, the garbage collector runs in the background, periodically scanning the heap for objects that are no longer referenced by the program.
 
 The garbage collector identifies and deletes objects that are no longer being used by the program, freeing up memory for new objects to be created. Garbage collection ensures that memory is used efficiently, preventing memory leaks and out-of-memory errors.
 
@@ -8,9 +8,9 @@ Java's memory management is automatic and transparent to the developer. Memory i
 
 Java's memory management consists of three main components:
 
-* Heap: This is where objects are allocated and managed. The heap is divided into two areas: the young generation and the old generation.
-* Stack: This is where method calls and local variables are stored. The stack is organized as a stack of frames, with each frame containing the state of a method invocation.
-* Method Area: This is where class-level data is stored, such as class definitions, static variables, and method code.
+* **Heap**: This is where objects are allocated and managed. The heap is divided into two areas: the young generation and the old generation.
+* **Stack**: This is where method calls and local variables are stored. The stack is organized as a stack of frames, with each frame containing the state of a method invocation.
+* **Method Area**: This is where class-level data is stored, such as class definitions, static variables, and method code.
 
 When an object is created in Java, memory is allocated from the heap. When an object is no longer referenced by the program, it becomes eligible for garbage collection. The garbage collector periodically scans the heap for objects that are no longer referenced and frees up memory for new objects to be created.
 
