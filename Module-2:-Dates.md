@@ -73,6 +73,6 @@ calendar.setTime(date);
 
 ```
 
-**Some Methods in Date class:**
+**Some Methods in `Date` class:**
 ![util date-class-methods](https://user-images.githubusercontent.com/57245377/231050528-eb7319f5-4594-41b4-a1b0-a2019ba6b275.png)
 
