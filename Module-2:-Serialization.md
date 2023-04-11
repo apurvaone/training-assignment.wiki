@@ -1,8 +1,8 @@
-Serialization is the process of converting an object into a stream of bytes that can be sent over a network or saved to a file. Deserialization is the process of converting the byte stream back into an object. In Java, serialization is done through the java.io.Serializable interface.
+**Serialization** is the process of converting an object into a stream of bytes that can be sent over a network or saved to a file. **Deserialization** is the process of converting the byte stream back into an object. In Java, serialization is done through the `java.io.Serializable` interface.
 
-## ObjectOutputStream and ObjectInputStream
+## **ObjectOutputStream** and **ObjectInputStream**
 
-The ObjectOutputStream and ObjectInputStream classes are used to serialize and deserialize objects. ObjectOutputStream writes objects to a stream, and ObjectInputStream reads objects from a stream.
+The `ObjectOutputStream` and `ObjectInputStream` classes are used to serialize and deserialize objects. ObjectOutputStream writes objects to a stream, and ObjectInputStream reads objects from a stream.
 
 Example:
 ```java
@@ -26,7 +26,7 @@ MyClass obj2 = (MyClass) in.readObject();
 in.close();
 
 ```
-## Object Graphs
+## **Object Graphs**
 
 An object graph is a collection of objects that are connected to each other through references. When an object graph is serialized, all the objects in the graph are serialized.
 
@@ -58,9 +58,9 @@ in.close();
 
 In this example, both the Person and Address objects are serialized because they are connected to each other through the Person object's address field.
 
-## Using writeObject and readObject
+## Using **writeObject** and **readObject**
 
-The writeObject and readObject methods can be used to customize the serialization and deserialization process. These methods are called by the ObjectOutputStream and ObjectInputStream classes, respectively, during serialization and deserialization.
+The `writeObject` and `readObject` methods can be used to customize the serialization and deserialization process. These methods are called by the ObjectOutputStream and ObjectInputStream classes, respectively, during serialization and deserialization.
 
 Example:
 
