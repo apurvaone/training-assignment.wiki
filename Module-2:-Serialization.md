@@ -1,5 +1,7 @@
 **Serialization** is the process of converting an object into a stream of bytes that can be sent over a network or saved to a file. **Deserialization** is the process of converting the byte stream back into an object. In Java, serialization is done through the `java.io.Serializable` interface.
 
+![1628497417-103268](https://user-images.githubusercontent.com/57245377/231070878-6941d9c0-ee8d-40a6-b05a-26407d3a4067.png)
+
 ## **ObjectOutputStream** and **ObjectInputStream**
 
 The `ObjectOutputStream` and `ObjectInputStream` classes are used to serialize and deserialize objects. ObjectOutputStream writes objects to a stream, and ObjectInputStream reads objects from a stream.
@@ -60,7 +62,7 @@ In this example, both the Person and Address objects are serialized because they
 
 ## Using **writeObject** and **readObject**
 
-The `writeObject` and `readObject` methods can be used to customize the serialization and deserialization process. These methods are called by the ObjectOutputStream and ObjectInputStream classes, respectively, during serialization and deserialization.
+The `writeObject` and `readObject` methods can be used to customize the serialization and deserialization process. These methods are called by the `ObjectOutputStream` and `ObjectInputStream` classes, respectively, during serialization and deserialization.
 
 Example:
 
