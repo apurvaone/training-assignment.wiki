@@ -60,6 +60,21 @@ In Java, _**all exception classes are subclasses of the Throwable class.**_ The 
 * **`RuntimeException`** - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
 * **`Checked Exception`** - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
 
+* **`Throw`**- In Java, `throw` is a keyword that is used to explicitly throw an exception within a method or block of code. When a method throws an exception, it means that it has encountered an error or exceptional condition that it cannot handle and needs to pass on to the calling method to handle.
+
+* **`Throws`** - The `Throws` keyword, on the other hand, is used in the method signature to declare that the method may throw one or more types of exceptions. This is used to provide information to the calling method or the compiler that the method may potentially throw an exception and that the caller should be prepared to handle it.
+
+Example
+```java
+public void withdraw(double amount) throws InsufficientFundsException {
+  if (amount > balance) {
+    throw new InsufficientFundsException("Withdrawal amount is greater than account balance.");
+  }
+  balance -= amount;
+  System.out.println("Withdrawal of " + amount + " successful. New balance is " + balance);
+}
+```
+
 
 ## Creating a Custom Exception
 In Java, it is possible to create your own exception classes by extending the Exception class or one of its subclasses. Custom exceptions are useful when you want to create a specific type of exception that is not covered by the standard Java exception classes.
