@@ -1,7 +1,7 @@
 File I/O (input/output) is a way of working with files to read from and write to them. Java provides a variety of classes to work with files and streams.
 
 ## File Class
-The File class is used to work with files and directories on the file system. It provides methods for creating, deleting, and renaming files and directories.
+The **`File`** class is used to work with files and directories on the file system. It provides methods for creating, deleting, and renaming files and directories.
 
 Example:
 ```java
@@ -15,9 +15,9 @@ if (!directory.exists()) {
 }
 ```
 
-## FileInputStream and FileOutputStream Classes
+## **`FileInputStream`** and **`FileOutputStream`** Classes
 
-The FileInputStream and FileOutputStream classes are used to read and write files as streams of bytes. They can be used to read and write any type of file, including text files and binary files.
+The `FileInputStream` and `FileOutputStream` classes are used to read and write files as _**streams of bytes**_. They can be used to read and write any type of file, including text files and binary files.
 
 Example:
 
@@ -35,9 +35,9 @@ try (FileInputStream input = new FileInputStream("example.txt");
 
 ```
 
-## BufferedReader and BufferedWriter Classes
+## **`BufferedReader`** and **`BufferedWriter`** Classes
 
-The BufferedReader and BufferedWriter classes are used to read and write text files. They can be used to read and write text files line by line, which is more efficient than reading and writing the entire file at once.
+The **`BufferedReader`** and **`BufferedWriter`** classes are used to read and write text files. They can be used to read and write text files line by line, which is more efficient than reading and writing the entire file at once.
 
 Example:
 
@@ -56,34 +56,34 @@ try (BufferedReader reader = new BufferedReader(new FileReader("example.txt"));
 
 There are several file-related classes in Java that are used for performing file input/output operations. Here are some of the most commonly used file-related classes in Java:
 
-* File: The File class is used to represent a file or directory path in the file system. It provides methods for creating, deleting, renaming, and listing files and directories.
+* **`File`**: The `File` class is used to represent a file or directory path in the file system. It provides methods for creating, deleting, renaming, and listing files and directories.
 
-* FileInputStream and FileOutputStream: These classes are used for reading and writing binary data to and from files.
+* **`FileInputStream`** and **`FileOutputStream`**: These classes are used for reading and writing binary data to and from files.
 
-* FileReader and FileWriter: These classes are used for reading and writing character data to and from files.
+* **`FileReader`** and **`FileWriter`**: These classes are used for reading and writing character data to and from files.
 
-* BufferedReader and BufferedWriter: These classes are used for reading and writing text data to and from files with improved performance by buffering data.
+* **`BufferedReader`** and **`BufferedWriter`**: These classes are used for reading and writing text data to and from files with improved performance by buffering data.
 
-* RandomAccessFile: This class provides methods for both reading and writing data to a file at a specific position.
+* **`RandomAccessFile`**: This class provides methods for both reading and writing data to a file at a specific position.
 
-* Scanner: The Scanner class is used to parse data from a file or other input source.
+* **`Scanner`**: The `Scanner` class is used to parse data from a file or other input source.
 
-* Path and Paths: These classes provide methods for working with file paths in a platform-independent way.
+* **`Path`** and **`Paths`**: These classes provide methods for working with file paths in a platform-independent way.
 
-* Files: The Files class provides methods for performing common file operations such as copying, moving, deleting, and checking for file existence.
+* **`Files`**: The Files class provides methods for performing common file operations such as copying, moving, deleting, and checking for file existence.
 
-* DirectoryStream: This interface is used for iterating over the contents of a directory.
+* **`DirectoryStream`**: This interface is used for iterating over the contents of a directory.
 
-* ZipInputStream and ZipOutputStream: These classes are used for reading and writing data to and from compressed ZIP files.
+* **`ZipInputStream`** and **`ZipOutputStream`**: These classes are used for reading and writing data to and from compressed ZIP files.
 
 ## Various IO Stream Classes and their usages.
 
 
-In Java, there are two types of I/O streams: byte streams and character streams. Byte streams are used to handle I/O of raw binary data, while character streams are used to handle I/O of character data.
+In Java, there are two types of I/O streams: `byte streams` and `character streams`. Byte streams are used to handle I/O of raw binary data, while character streams are used to handle I/O of character data.
 
 Here are some of the commonly used I/O stream classes in Java:
 
-### FileInputStream/FileOutputStream 
+### **`FileInputStream`**/**`FileOutputStream `**
 Used to read/write binary data from/to a file, respectively.
 
 Example:
@@ -115,7 +115,7 @@ try {
 }
 ```
 
-### FileReader/FileWriter
+### **`FileReader`**/**`FileWriter`**
 Used to read/write character data from/to a file, respectively.
 
 Example:
@@ -147,7 +147,7 @@ try {
 }
 ```
 
-### ByteArrayInputStream/ByteArrayOutputStream
+### **`ByteArrayInputStream`**/**`ByteArrayOutputStream`**
 Used to read/write binary data to/from a byte array, respectively.
 
 Example
@@ -165,7 +165,7 @@ while ((c = in.read()) != -1) {
 byte[] outputBytes = out.toByteArray();
 ```
 
-### CharArrayReader/CharArrayWriter
+### **`CharArrayReader`**/**`CharArrayWriter`**
 Used to read/write character data to/from a character array, respectively.
 
 Example
@@ -183,7 +183,7 @@ while ((c = reader.read()) != -1) {
 char[] outputChars = writer.toCharArray();
 ```
 
-### DataInputStream/DataOutputStream
+### **`DataInputStream`**/**`DataOutputStream`**
 Used to read/write primitive data types from/to a stream, respectively.
 
 Example:
@@ -207,13 +207,13 @@ String stringValue = in.readUTF();
 in.close();
 ```
 
-### FilterInputStream/FilterOutputStream
+### **`FilterInputStream`**/**`FilterOutputStream`**
 
-FilterInputStream and FilterOutputStream are classes in Java that are used to wrap other input/output streams and provide additional functionality. They are subclasses of InputStream and OutputStream, respectively, and can be used to add buffering, encryption, compression, or other types of filtering to an input/output stream.
+`FilterInputStream` and `FilterOutputStream` are classes in Java that are used to wrap other input/output streams and provide additional functionality. They are subclasses of InputStream and OutputStream, respectively, and can be used to add buffering, encryption, compression, or other types of filtering to an input/output stream.
 
-FilterInputStream is a class that provides methods for reading bytes from an input stream and can be used to filter data as it is read. Some examples of filters that can be applied to an input stream include buffering, decryption, and decompression.FilterInputStream class is an abstract class and must be extended by a concrete subclass that implements the read method.
+`FilterInputStream` is a class that provides methods for reading bytes from an input stream and can be used to filter data as it is read. Some examples of filters that can be applied to an input stream include buffering, decryption, and decompression.FilterInputStream class is an abstract class and must be extended by a concrete subclass that implements the read method.
 
-FilterOutputStream is a class that provides methods for writing bytes to an output stream and can be used to filter data as it is written
+`FilterOutputStream` is a class that provides methods for writing bytes to an output stream and can be used to filter data as it is written
 
 ## Class Hierarchy
 
