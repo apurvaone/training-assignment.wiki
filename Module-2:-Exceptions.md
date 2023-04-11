@@ -5,7 +5,7 @@
 ## Using Try-Catch and Try-with-Resource
 
 ### The try-catch
-The try-catch block in Java is _used to catch exceptions that may be thrown by a piece of code_. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
+The `try-catch` block in Java is _used to catch exceptions that may be thrown by a piece of code_. The code that might throw an exception is enclosed in the try block, and the code that handles the exception is enclosed in the catch block.
 
 Example:
 
@@ -18,7 +18,7 @@ try {
 ```
 
 ### Try with resources
-The try-with-resources block is _used to automatically close resources that are opened in the try block_. The resources must implement the AutoCloseable interface.
+The `try-with-resources` block is _used to automatically close resources that are opened in the try block_. The resources must implement the AutoCloseable interface.
 
 Prior to Java 7, it was necessary to manually close resources like files, sockets, and database connections using a finally block. This could be tedious and error-prone, as it was easy to forget to close a resource or to close it more than once.
 Java 7 introduced the try-with-resources statement as a new language feature that simplifies the handling of resources that require closing. The try-with-resources statement automatically closes the resources declared within the statement.
@@ -34,7 +34,7 @@ try (BufferedReader reader = new BufferedReader(new FileReader("file.txt"))) {
 
 ## Finally
 
-The finally block in Java is used to execute code that should always be executed, regardless of whether an exception is thrown or not. The finally block is typically used to release resources that were acquired in the try block.
+The `finally` block in Java is used to execute code that should always be executed, regardless of whether an exception is thrown or not. The finally block is typically used to release resources that were acquired in the try block.
 
 Example:
 ```java
@@ -54,11 +54,11 @@ The Java exception hierarchy is a tree-like structure that represents the relati
 
 In Java, _**all exception classes are subclasses of the Throwable class.**_ The Throwable class is at the top of the exception hierarchy. The exception hierarchy is as follows:
 
-* **Throwable** - This is the root class of the Java exception hierarchy. It has two subclasses: Error and Exception.
-* **Error** - This class represents errors that are not recoverable. Examples include OutOfMemoryError, StackOverflowError, and VirtualMachineError.
-* **Exception** - This class represents exceptional conditions that can be recovered from. It has two subclasses: RuntimeException and Checked Exception.
-* **RuntimeException** - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
-* **Checked Exception** - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
+* **`Throwable`** - This is the root class of the Java exception hierarchy. It has two subclasses: Error and Exception.
+* **`Error`** - This class represents errors that are not recoverable. Examples include OutOfMemoryError, StackOverflowError, and VirtualMachineError.
+* **`Exception`** - This class represents exceptional conditions that can be recovered from. It has two subclasses: RuntimeException and Checked Exception.
+* **`RuntimeException`** - This class represents exceptions that occur due to programming errors such as accessing an array element outside of its bounds or dividing by zero.
+* **`Checked Exception`** - This class represents exceptions that are checked at compile-time. These exceptions must be either caught or declared in the method signature using the throws keyword.
 
 
 ## Creating a Custom Exception
