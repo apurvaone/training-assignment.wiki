@@ -79,3 +79,5 @@ Integer num3 = null;  // Integer object variable set to null
 int sum = num1 + num2;  // using int and Integer together (autoboxing)
 // int sum2 = num1 + num3;  // error: cannot convert null to int (unboxing)
 ```
+
+![java-wrapper-classes-1024x477](https://user-images.githubusercontent.com/57245377/231062293-1cc6a822-9e6d-40ce-a41c-d094ce14c201.png)
