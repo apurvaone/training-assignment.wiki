@@ -366,7 +366,62 @@ $ git commit
 
 ## Stashing
 
-Stashing is a way to temporarily save changes to your working directory without committing them to the Git repository. This can be useful if you need to switch to a different branch or work on a different task, but don't want to commit your changes yet. Stashing allows you to save your changes and come back to them later, without cluttering up your commit history. You can stash your changes using the git stash command, and then apply the stash later using git stash apply.
+Stashing is a feature in Git that allows you to temporarily save changes that are not yet ready to be committed, so that you can switch to another branch or work on a different task without losing your progress.
+
+When you stash your changes, Git will store them in a special "stash" object, which you can later retrieve and apply to your working directory.
+
+### Example Scenario
+
+* You are working on a branch called new_feature, and have made some changes to several files.
+
+* Suddenly, you realize that you need to switch to a different branch to fix a critical bug.
+
+* You don't want to commit your changes to the new_feature branch yet, because they are not complete.
+
+* Instead, you can stash your changes, switch to the main branch, fix the bug, and then retrieve your stashed changes when you switch back to the new_feature branch.
+
+
+### How to use Stashing
+
+When you stash your changes, Git will store them in a special "stash" object, which you can later retrieve and apply to your working directory.
+
+Here's an example scenario where stashing could be useful:
+
+You are working on a branch called new_feature, and have made some changes to several files.
+
+Suddenly, you realize that you need to switch to a different branch to fix a critical bug.
+
+You don't want to commit your changes to the new_feature branch yet, because they are not complete.
+
+Instead, you can stash your changes, switch to the main branch, fix the bug, and then retrieve your stashed changes when you switch back to the new_feature branch.
+
+Here are the basic steps to stash and retrieve changes in Git:
+
+1. To stash your changes, use the git stash command.
+```
+$ git stash
+Saved working directory and index state WIP on new_feature: 1234567 Add new feature
+```
+Git will save your changes to a special stash object, and remove them from your working directory.
+
+2. You can now switch to a different branch, or work on a different task.
+
+When you're ready to retrieve your stashed changes, use the git stash apply command.
+```
+$ git stash apply
+```
+Git will retrieve your stashed changes, and apply them to your working directory.
+
+3. If you have multiple stashes, you can specify which stash to apply by passing the stash number as an argument.
+
+```
+$ git stash apply stash@{1}
+```
+
+4. If you want to permanently remove a stash, use the git stash drop command.
+```
+$ git stash drop stash@{1}
+```
 
 ## Remote
 
