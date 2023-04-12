@@ -218,6 +218,45 @@ git rm --cached filename.txt
 You can then add the file to your `.gitignore` file to ensure it is not tracked by Git in the future.
 
 
+## Diffing
+
+Diffing is the process of comparing two sets of code or files and identifying the differences between them. It is a fundamental concept in software development and is often used to track changes in code over time, identify bugs or errors, and manage collaboration between multiple developers.
+
+Here are some key concepts related to diffing:
+
+* Changeset: A changeset is a set of differences between two versions of code or files. It can be represented as a patch, which lists the lines of code that have been added, removed, or modified.
+
+* Unified diff format: The unified diff format is a standard way of representing differences between two sets of code or files. It includes information about which lines have been added, removed, or modified, and can be used to apply changes to a file automatically.
+
+* Diff tool: A diff tool is a program or plugin that can be used to compare two sets of code or files and display the differences between them. Some popular diff tools include Git diff, WinMerge, and Beyond Compare.
+
+* Merge conflict: A merge conflict occurs when two or more developers make changes to the same file or code at the same time, and those changes conflict with each other. Diffing can be used to identify merge conflicts so that developers can resolve them before merging changes into the main codebase.
+
+* Code review: Diffing is often used in code review to allow other developers to review changes made by a developer and suggest improvements or identify issues.Changeset: A changeset is a set of differences between two versions of code or files. It can be represented as a patch, which lists the lines of code that have been added, removed, or modified.
+
+* Unified diff format: The unified diff format is a standard way of representing differences between two sets of code or files. It includes information about which lines have been added, removed, or modified, and can be used to apply changes to a file automatically.
+
+* Diff tool: A diff tool is a program or plugin that can be used to compare two sets of code or files and display the differences between them. Some popular diff tools include Git diff, WinMerge, and Beyond Compare.
+
+* Merge conflict: A merge conflict occurs when two or more developers make changes to the same file or code at the same time, and those changes conflict with each other. Diffing can be used to identify merge conflicts so that developers can resolve them before merging changes into the main codebase.
+
+* Code review: Diffing is often used in code review to allow other developers to review changes made by a developer and suggest improvements or identify issues.
+
+```git
+$ git diff
+diff --git a/index.html b/index.html
+index 67a97c3..ce013b3 100644
+--- a/index.html
++++ b/index.html
+@@ -1,3 +1,4 @@
+ <html>
+ <head>
++  <title>Welcome to my website</title>
+ </head>
+ <body>
+```
+
+
 ## Log command
 The git log command displays a list of commit history for a Git repository. By default, it displays the most recent commits first. The output includes the commit message, author, date, and commit hash.
 
