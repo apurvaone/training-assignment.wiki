@@ -228,16 +228,36 @@ git log --oneline - shows a more compact version of the commit history with only
 
 
 ## Reset and Revert
-git reset and git revert are two commands that can be used to undo changes in a Git repository.
 
-git reset moves the HEAD pointer to a previous commit, effectively removing any commits that come after it. This command is used to "undo" changes that have not been pushed to a remote repository.
+In Git, `reset` and `revert` are two commands that can be used to undo changes in a repository, but they do so in different ways.
 
-git revert creates a new commit that undoes the changes made in a previous commit. This command is used to "undo" changes that have already been pushed to a remote repository.
+### Git Reset
+The git reset command is used to move the HEAD pointer to a specific commit in the repository, effectively "rewinding" the history of the repository to that point. This can be useful for undoing commits or un-staging changes.
+
+There are three different modes of git reset: `soft`, `mixed`, and `hard`.
+
+* `git reset --soft`: This mode moves the HEAD pointer to the specified commit, but leaves the changes from subsequent commits in the staging area. This allows you to make changes to the staging area before committing the changes again.
+
+* `git reset --mixed`: This mode is the default mode and moves the HEAD pointer to the specified commit and removes the changes from subsequent commits from the staging area. The changes will still be present in your working directory, and you can make changes to them before committing the changes again.
+
+* `git reset --hard`: This mode moves the HEAD pointer to the specified commit and removes all changes from subsequent commits. This means that any changes you have made to the files in your working directory will be permanently lost.
+
+### Git Revert
+The `git revert` command, on the other hand, is used to create a new commit that undoes the changes made in a specific commit. This allows you to undo changes without rewriting the history of the repository.
+
+When you use `git revert`, Git will create a new commit that contains the changes necessary to undo the specified commit. This new commit will be added to the repository, and the repository history will reflect the fact that the changes have been undone.
+
+When to Use Reset and Revert
+In general, you should use git revert if you want to undo changes in a repository without rewriting the history. This is useful if you have already pushed the changes to a remote repository and other developers have already pulled the changes.
+
+You should use git reset if you want to "rewind" the history of a repository, either to undo commits or to un-stage changes. This is useful if you have not yet pushed the changes to a remote repository and you want to change the commit history.
+
 
 Example commands:
-
-git reset HEAD~1 - undo the last commit
-git revert HEAD - create a new commit that undoes the changes made in the last commit
+```
+git reset HEAD~1 // undo the last commit
+git revert HEAD // create a new commit that undoes the changes made in the last commit
+```
 
 
 ## Cherry Pick
