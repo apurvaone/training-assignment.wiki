@@ -24,6 +24,30 @@ git config --global user.email "apurvashukla15@gmaill.com" - set the email globa
 
 <img width="600" alt="git config" src="https://user-images.githubusercontent.com/57245377/221580780-554274b5-4e1d-41cf-b536-a08b2d9e9e11.png">
 
+### **Editing the git config file in editor**
+
+You can also edit the Git configuration file (gitconfig) directly in your favorite text editor. Here's how:
+
+1. Locate the Git configuration file. Depending on your operating system, the file may be located in different directories. Use the following command to locate the file:
+
+```
+git config --list --show-origin
+```
+This will display a list of all Git configuration settings and their respective files. Look for the file path that ends with `.gitconfig `or `.config/git/config.`
+
+2. Open the Git configuration file in your text editor. For example, to open the global Git configuration file in Vim, use the following command:
+
+```
+vim ~/.gitconfig
+```
+3. Edit the configuration values as needed. The file format is a simple INI-style format with sections and keys. For example:
+```
+[user]
+    name = John Doe
+    email = johndoe@example.com
+```
+4. Save the file and exit the text editor.
+
 ### Git Config Commands:
 There are several git config commands that allow you to view, set, and remove configuration settings. Here are some of the most commonly used commands:
 
