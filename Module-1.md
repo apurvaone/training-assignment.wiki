@@ -293,7 +293,8 @@ Some additional options you can use with git cherry-pick:
 
 Example commands:
 
-```git cherry-pick <commit hash>  //apply the commit with the given hash to the current branch
+``` 
+git cherry-pick <commit hash>  //apply the commit with the given hash to the current branch
 ```
 
 ## Merge conflicts
