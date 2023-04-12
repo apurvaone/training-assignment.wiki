@@ -298,8 +298,71 @@ git cherry-pick <commit hash>  //apply the commit with the given hash to the cur
 ```
 
 ## Merge conflicts
+A merge conflict in Git occurs when two branches have made different changes to the same file or files, and Git is unable to automatically merge the changes.
 
-Merge conflicts occur when two or more people make changes to the same file or line of code, and then try to merge their changes together. The merge tool will try to automatically merge the changes, but if it detects conflicts, it will pause the merge and ask you to resolve the conflicts manually. This typically involves reviewing the conflicting changes, deciding which changes to keep and which to discard, and then making the necessary edits to the file.
+When Git encounters a merge conflict, it will pause the merge process and mark the conflicted files as "unmerged". Git will then prompt you to manually resolve the conflict before you can proceed with the merge.
+
+Here's an example scenario where a merge conflict could occur:
+
+* You create a new branch off of the main branch called `new_feature`.
+
+* You make some changes to a file called fileA on the new_feature branch, and commit the changes.
+
+* Meanwhile, someone else makes changes to the same fileA on the main branch, and also commits the changes.
+
+* When you try to merge the `new_feature` branch back into main, Git will detect a conflict because both branches have made changes to fileA.
+
+* Git will prompt you to manually resolve the conflict by editing the file, identifying and removing the conflicting code, and then committing the changes.
+
+
+### Steps to resolve Merge Conflict:
+
+
+1. Use git status to identify the files that have conflicts.
+
+```git 
+git status
+On branch new_feature
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	fileA
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+2. Open the file(s) in question and identify the conflicting code. The code will be marked with conflict markers <<<<<<<, =======, and >>>>>>>.
+```
+<<<<<<< HEAD
+// code from the main branch
+=======
+// your code from the new_feature branch
+>>>>>>> new_feature
+```
+3. Remove the conflict markers and decide which code to keep. This may involve manually merging the changes from both branches, or discarding one set of changes entirely.
+
+// your final merged code
+Save the file, and then use git add to mark the file as resolved.
+```
+$ git add fileA
+```
+4. Use git status to ensure that all conflicts have been resolved.
+```
+$ git status
+On branch new_feature
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   fileA
+```
+5. Finally, commit the changes with a new commit message.
+```
+$ git commit
+```
 
 ## Stashing
 
