@@ -103,7 +103,7 @@ git clone <remote_repository_url>
 A commit is a snapshot of changes made to a Git repository. A commit can be thought of as a record of changes made to the repository at a specific point in time. To commit changes in Git, use the git commit command.
 
 
-1.** Creating a Commit**
+1.**Creating a Commit:**
 To create a commit, you first need to make changes to one or more files in the repository. Once you've made your changes, you can add them to the staging area using the git add command. The staging area is where you prepare changes to be committed.
 
 ```
@@ -116,7 +116,7 @@ git commit -m "Updated file1.txt"
 ```
 This will create a new commit with the changes you've made to the file(s) you added to the staging area.
 
-2. **Viewing Commit History**
+2. **Viewing Commit History:**
 To view the commit history for a repository, you can use the git log command. This will show you a list of all the commits made to the repository, along with information about each commit, such as the author, date, and commit message.
 
 ```
@@ -127,7 +127,7 @@ You can also view the changes made in a specific commit using the git show comma
 ```
 git show 1234567
 ```
-3. **Reverting Commits**
+3. **Reverting Commits:**
 If you need to revert a commit, you can use the git revert command. This creates a new commit that undoes the changes made in the specified commit.
 
 ```
