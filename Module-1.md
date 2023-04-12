@@ -383,18 +383,6 @@ When you stash your changes, Git will store them in a special "stash" object, wh
 
 ### How to use Stashing
 
-When you stash your changes, Git will store them in a special "stash" object, which you can later retrieve and apply to your working directory.
-
-Here's an example scenario where stashing could be useful:
-
-You are working on a branch called new_feature, and have made some changes to several files.
-
-Suddenly, you realize that you need to switch to a different branch to fix a critical bug.
-
-You don't want to commit your changes to the new_feature branch yet, because they are not complete.
-
-Instead, you can stash your changes, switch to the main branch, fix the bug, and then retrieve your stashed changes when you switch back to the new_feature branch.
-
 Here are the basic steps to stash and retrieve changes in Git:
 
 1. To stash your changes, use the git stash command.
