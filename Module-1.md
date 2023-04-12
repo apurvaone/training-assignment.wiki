@@ -432,8 +432,27 @@ GitHub and GitLab are web-based platforms that provide a graphical interface for
 
 GitHub is a web-based Git repository hosting service that offers collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
 GitLab is another web-based Git repository hosting service that offers similar features to GitHub, but it is open-source and can be self-hosted.
-Merge Request
-A Merge Request is a feature in GitLab that allows developers to propose changes to a project's codebase. This feature enables developers to collaborate on code changes, review each other's work, and merge changes into the main codebase.
+## Merge Request
+A Merge Request is a request to merge changes made to a source code repository from one branch to another. In other words, it is a way for developers to propose changes to the main codebase and request that those changes be incorporated.
+
+Here are the key components of a Merge Request:
+
+* Source branch: This is the branch that contains the changes that the developer wants to merge into the target branch.
+
+* Target branch: This is the branch that the developer wants to merge the changes into. Usually, this is the main branch, such as the master branch.
+
+* Changes: The changes made to the source branch are displayed in the Merge Request. The changes could include additions, deletions, and modifications to the code.
+
+* Comments: Developers can add comments to the Merge Request to explain the changes they made and why they are proposing them.
+
+* Reviews: Other developers can review the Merge Request and leave comments, suggestions, or feedback on the changes made.
+
+* Approval: Once the Merge Request has been reviewed and all issues have been addressed, it can be approved and merged into the target branch.
+
+```
+git checkout main
+git merge my-feature-branch
+```
 
 ## Pull Request
 A Pull Request is a feature in GitHub that allows developers to propose changes to a project's codebase. This feature enables developers to collaborate on code changes, review each other's work, and merge changes into the main codebase.
