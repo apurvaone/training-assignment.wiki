@@ -261,11 +261,40 @@ git revert HEAD // create a new commit that undoes the changes made in the last 
 
 
 ## Cherry Pick
-git cherry-pick allows users to apply a specific commit from one branch to another branch. This can be useful for bringing changes from one branch into another without merging the entire branch.
+git cherry-pick is a Git command that allows you to apply a specific commit from one branch to another. This can be useful when you want to pick and apply only specific changes from one branch to another.
+
+Here are the steps to use git cherry-pick:
+
+* First, ensure that you are on the branch where you want to apply the changes.
+```
+$ git checkout target_branch
+```
+* Next, identify the commit hash of the commit that you want to cherry-pick. You can get the commit hash by running the git log command.
+```
+$ git log
+```
+* Once you have the commit hash, use git cherry-pick command to apply the changes to the target branch.
+```
+$ git cherry-pick commit_hash
+```
+* If the changes conflict with other changes in the target branch, Git will prompt you to resolve the conflicts. You will need to manually resolve the conflicts before proceeding.
+
+* Finally, commit the changes with a new commit message.
+```
+$ git commit
+```
+Some additional options you can use with git cherry-pick:
+
+`-n` or `--no-commit`: This option allows you to apply the changes without committing them. You will need to manually commit the changes later.
+
+`-x` or `--keep-redundant-commits`: This option adds a note to the commit message indicating that the changes were cherry-picked from another commit.
+
+`--edit`: This option opens the commit message in an editor, allowing you to modify the message before committing the changes.
 
 Example commands:
 
-git cherry-pick <commit hash> - apply the commit with the given hash to the current branch
+```git cherry-pick <commit hash>  //apply the commit with the given hash to the current branch
+```
 
 ## Merge conflicts
 
