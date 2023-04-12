@@ -1,4 +1,4 @@
-# Github
+# Git & Github
 
 
 ## Configuration - Git config
