@@ -139,12 +139,37 @@ This will create a new commit that undoes the changes made in the commit with th
 
 
 ## Stages of a file - Untracked, Staged, Tracked & Modified/Dirty
-Files in a Git repository can be in one of several stages:
+In Git, there are four stages that a file can be in: untracked, staged, tracked, and modified/dirty. 
 
-* Untracked: A file is untracked when it has been added to the repository but not yet committed.
-* Staged: A file is staged when it has been marked to be included in the next commit.
-* Tracked: A file is tracked when it has been committed to the repository.
-* Modified/Dirty: A file is modified or dirty when it has been changed since the last commit.
+### Untracked
+When you create a new file in your repository, or if you have an existing file that you have not yet added to Git, it is considered "`untracked`". This means that Git is not currently monitoring changes to the file, and it will not be included in any commits until you add it to the staging area.
+
+To add an untracked file to the staging area, you can use the git add command:
+```
+git add filename.txt
+```
+### Staged
+Once a file has been added to the staging area, it is considered "`staged`". This means that Git is now monitoring changes to the file, and the changes will be included in the next commit.
+
+To view the files that are currently staged, you can use the git status command:
+```
+git status
+```
+This will show you a list of all the files in the repository, along with their status (untracked, modified, or staged).
+
+### Tracked
+When you have committed changes to a file in your Git repository, the file is considered `tracked`. This means that Git is keeping a record of the changes made to the file, and you can view the commit history for the file using the git log command.
+
+### Modified/Dirty
+If you make changes to a file that is already tracked by Git, it is considered `modified` or `dirty`. This means that Git has detected changes to the file since the last commit, but the changes have not yet been added to the staging area.
+
+To add the changes to the staging area, you can use the git add command:
+```
+git add filename.txt
+```
+Once the changes have been added to the staging area, you can create a commit to save them to the repository.
+
+Screenshot:
 
 <img width="600" alt="git stages" src="https://user-images.githubusercontent.com/57245377/221581022-2e0363f1-70c5-4ecf-88f3-068844a42737.png">
 
