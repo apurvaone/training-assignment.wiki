@@ -42,20 +42,55 @@ The _**java.util**_ package provides a set of classes that implement various col
 Example:
 
 ```java
+//ArrayList
 List<String> myList = new ArrayList<String>();
 myList.add("John");
 myList.add("Mary");
 myList.add("Bob");
 
+//HashSet
 Set<Integer> mySet = new HashSet<Integer>();
 mySet.add(1);
 mySet.add(2);
 mySet.add(3);
 
+//HashMap
 Map<String, Integer> myMap = new HashMap<String, Integer>();
 myMap.put("John", 30);
 myMap.put("Mary", 25);
 myMap.put("Bob", 40);
+
+//LinkedList
+LinkedList<String> myLinkedList = new LinkedList<String>();
+myLinkedList.add("apple");
+myLinkedList.add("banana");
+myLinkedList.add("cherry");
+
+//Stack
+Stack<String> myStack = new Stack<String>();
+myStack.push("apple");
+myStack.push("banana");
+myStack.push("cherry");
+
+//Queue
+Queue<String> myQueue = new LinkedList<String>();
+myQueue.add("apple");
+myQueue.add("banana");
+myQueue.add("cherry");
+
+//TreeSet
+TreeSet<Integer> myTreeSet = new TreeSet<Integer>();
+myTreeSet.add(3);
+myTreeSet.add(1);
+myTreeSet.add(2);
+
+//Priority Queue
+PriorityQueue<String> myPriorityQueue = new PriorityQueue<String>();
+myPriorityQueue.add("apple");
+myPriorityQueue.add("banana");
+myPriorityQueue.add("cherry");
+
+
 ```
 
 ## Comparator and Comparable interfaces
