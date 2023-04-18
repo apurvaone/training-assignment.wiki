@@ -9,8 +9,9 @@ Functional code tends to be more concise, more predictable, and easier to test t
 * Pure functions
 * Function composition
 * Avoid shared state
-* Avoid mutating state
-* Avoid side effects
+* Immutability
+* Recursion
+* Declarative approach
 
 
 ## Pure Functions
@@ -176,4 +177,19 @@ console.log(factorial(5)); // 120
 
 Recursion can be a powerful technique for solving problems in functional programming because it allows us to break down complex problems into smaller, more manageable sub-problems. However, it's important to be careful when using recursion, since it can lead to stack overflow errors if the function calls itself too many times without returning.
 
+
+
+## Declarative Programming
+
+Declarative programming is a programming paradigm that emphasizes the use of declarative statements to express what should be done, rather than how it should be done. In contrast to imperative programming, where code describes how to perform a task, declarative programming focuses on what the program should achieve.
+
+In functional programming, declarative programming is particularly powerful, since many functional programming languages provide high-level abstractions for common tasks, such as filtering, mapping, and reducing arrays. These abstractions allow developers to write code that is more concise and easier to understand.
+
+Here's an example of using declarative programming in JavaScript to filter an array:
+
+```js
+const numbers = [1, 2, 3, 4, 5, 6];
+const evenNumbers = numbers.filter(n => n % 2 === 0);
+console.log(evenNumbers); // [2, 4, 6]
+```
 
