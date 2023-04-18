@@ -91,6 +91,21 @@ Function composition is a powerful technique that can simplify complex data tran
 * A specific example of a race condition is when a user object is being saved, and a second save request is triggered before the first response is received, causing the second response to overwrite the first and resulting in incorrect data being saved.
 
 
+Example
+```js
+const originalArray = [1, 2, 3, 4, 5];
+
+// Use map() to create a new array with each element doubled
+const doubledArray = originalArray.map(x => x * 2);
+
+// The original array is unchanged
+console.log(originalArray); // [1, 2, 3, 4, 5]
+
+// The new array contains the doubled values
+console.log(doubledArray); // [2, 4, 6, 8, 10]
+```
+
+
 
 
 ## Immutability
