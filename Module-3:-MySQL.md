@@ -548,7 +548,37 @@ FOR variable IN value1..value2 LOOP
     SQL statements;
 END LOOP;
 ```
+## SQL conditional operaotors
 
+* **AND:** The AND operator is used to combine two or more conditions in a WHERE clause. For example, the following SQL statement selects all customers who live in New York and have a last name of Smith:
+```sql
+SELECT * FROM customers
+WHERE city = 'New York' AND last_name = 'Smith';
+```
+* **OR:** The OR operator is used to specify that at least one of two or more conditions must be true. For example, the following SQL statement selects all customers who live in New York or have a last name of Smith:
+```sql
+SELECT * FROM customers
+WHERE city = 'New York' OR last_name = 'Smith';
+```
+
+* **LIKE:** The LIKE operator is used to search for patterns in a column. It can be used with the '%' wildcard character to match any number of characters or the '_' wildcard character to match a single character. For example, the following SQL statement selects all customers whose last name starts with the letter S:
+```sql
+SELECT * FROM customers
+WHERE last_name LIKE 'S%';
+```
+
+* **IN:** The IN operator is used to specify multiple values for a single column. For example, the following SQL statement selects all customers who live in either New York or California:
+```sql
+SELECT * FROM customers
+WHERE city IN ('New York', 'California');
+```
+
+* **NOT:** 
+The NOT operator is used to negate a condition. For example, the following SQL statement selects all customers who do not live in New York:
+```sql
+SELECT * FROM customers
+WHERE NOT city = 'New York';
+```
 ## Normalization
 
 Normalization is a process of organizing data in a relational database to reduce data redundancy and increase data integrity. The process involves dividing a table into smaller tables and defining relationships between them. Normalization helps to ensure that data is stored in a logical and efficient manner, and that data is not duplicated unnecessarily.
