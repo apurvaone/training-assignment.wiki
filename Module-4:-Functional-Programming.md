@@ -110,5 +110,47 @@ console.log(doubledArray); // [2, 4, 6, 8, 10]
 
 ## Immutability
 
-An immutable object is an object that can’t be modified after it’s created. Conversely, a mutable object is any object which can be modified after it’s created.
+In functional programming, immutability is the concept of _**creating data structures that cannot be changed once they are created**_. This means that any modifications to the data must create a new data structure rather than modifying the existing one. Immutability is a core principle of functional programming and is important because it helps to prevent unintended side effects and makes code easier to reason about.
+
+
+In JavaScript, we can create immutable data structures using various techniques such as:
+
+1. Using const keyword to declare variables: 
+We can declare variables using the const keyword to ensure that their values cannot be reassigned. For example:
+```js
+const x = 1; // x is immutable
+```
+2. Using Object.freeze(): 
+We can use the Object.freeze() method to make an object immutable. Once an object is frozen, its properties cannot be modified. For example:
+```
+const obj = Object.freeze({ x: 1, y: 2 }); // obj is immutable
+
+
+// Trying to modify obj will result in an error
+obj.x = 3;
+console.log(obj); // { x: 1, y: 2 }
+```
+3. Using libraries: 
+There are several libraries such as Immutable.js and Mori that provide immutable data structures for JavaScript.
+Here's an example of using immutability to create a new array with a modified element:
+```js
+const originalArray = [1, 2, 3];
+
+// Create a new array with the second element replaced with 4
+const newArray = [
+  ...originalArray.slice(0, 1),
+  4,
+  ...originalArray.slice(2),
+];
+
+// The original array is unchanged
+console.log(originalArray); // [1, 2, 3]
+
+// The new array contains the modified element
+console.log(newArray); // [1, 4, 3]
+```
+
+In this example, we use the spread operator (...) to create a new array with the second element replaced with 4. We create a copy of the `originalArray` up to the first element using slice(), add the new element, and then add the rest of the `originalArray`. This creates a new array with the modified element, leaving the `originalArray` unchanged.
+
+By using immutable data structures, we can create more predictable and maintainable code that is less prone to errors and easier to reason about.
 
