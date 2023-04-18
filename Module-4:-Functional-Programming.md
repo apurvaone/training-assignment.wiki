@@ -42,11 +42,55 @@ Pure Functions are preferred in functional programming because
 * Pure functions are more composable, allowing for the creation of complex functions without worrying about side effects or unexpected interactions with other parts of the program.
 
 
+## Funtion Composition
+
+In functional programming, function composition is the _**process of combining multiple functions into a single function to create more complex behaviour. **_ This can be achieved by passing the output of one function as the input of another function, creating a chain of functions that operate on the input data.
+
+In JavaScript, function composition can be implemented using higher-order functions, which are functions that take other functions as arguments or return functions as their results. There are several ways to compose functions in JavaScript:
+
+1. Using the compose() function: 
+
+The compose() function is a utility function provided by libraries such as Ramda and Lodash. It takes multiple functions as arguments and returns a new function that applies those functions in reverse order. For example, if we have three functions f(), g(), and h(), we can compose them as follows:
+```js
+const composed = _.compose(f, g, h);
+const result = composed(input);
+```
+
+This will apply the functions h(), g(), and f() in that order to the input data.
+
+2. Using the pipe() function: 
+
+The pipe() function is similar to the compose() function but applies the functions in the order they are provided. For example:
+```js
+const piped = _.pipe(h, g, f);
+const result = piped(input);
+```
+This will apply the functions f(), g(), and h() in that order to the input data.
+
+3. Using function chaining: 
+
+Function chaining is a technique where functions are called in a chain, with each function modifying the output of the previous function. This can be achieved using the dot notation in JavaScript. For example:
+```js
+const result = input
+  .h()
+  .g()
+  .f();
+```
+This will apply the functions f(), g(), and h() in that order to the input data.
+
+Function composition is a powerful technique that can simplify complex data transformations and make code more modular and reusable. By breaking down complex behaviour into smaller, composable functions, we can create more flexible and maintainable code.
+
 ## Avoiding Shared state
 
 **Shared state** is any variable, object, or memory space that exists in a shared scope, or as the property of an object being passed between scopes. A shared scope can include global scope or closure scopes. Often, in object oriented programming, objects are shared between scopes by adding properties to other objects.
 
-> The problem with shared state is that in order to understand the effects of a function, you have to know the entire history of every shared variable that the function uses or affects.
+
+* Functional programming avoids shared state by relying on **immutable data structures** and **pure calculations** to derive new data from existing data.
+* **Shared state** can make it difficult to understand the effects of a function, as you have to know the _**entire history**_ of every shared variable that the function uses or affects.
+* _**Race conditions**_ are a common bug associated with shared state, where changing the order in which functions are called can cause failures because functions that act on the shared state are timing-dependent.
+* A specific example of a race condition is when a user object is being saved, and a second save request is triggered before the first response is received, causing the second response to overwrite the first and resulting in incorrect data being saved.
+
+
 
 
 ## Immutability
