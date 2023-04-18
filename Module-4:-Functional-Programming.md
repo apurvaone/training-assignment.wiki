@@ -25,7 +25,7 @@ Pure functions have lots of properties that are important in functional programm
 
 in other words
 
-In functional programming, a pure function is a function that has no side effects and always produces the same output for the same input. It means that a pure function only relies on its input and doesn't modify any external state or variables.
+In functional programming, _**a pure function is a function that has no side effects and always produces the same output for the same input**_. It means that a pure function only relies on its input and doesn't modify any external state or variables.
 
 Example
 ```js
@@ -47,11 +47,11 @@ Pure Functions are preferred in functional programming because
 
 In functional programming, function composition is the _**process of combining multiple functions into a single function to create more complex behaviour. **_ This can be achieved by passing the output of one function as the input of another function, creating a chain of functions that operate on the input data.
 
-In JavaScript, function composition can be implemented using higher-order functions, which are functions that take other functions as arguments or return functions as their results. There are several ways to compose functions in JavaScript:
+In JavaScript, function composition can be implemented using** higher-order functions**, which are functions that take other functions as arguments or return functions as their results. There are several ways to compose functions in JavaScript:
 
-1. Using the compose() function: 
+1. **Using the compose() function:**
 
-The compose() function is a utility function provided by libraries such as Ramda and Lodash. It takes multiple functions as arguments and returns a new function that applies those functions in reverse order. For example, if we have three functions f(), g(), and h(), we can compose them as follows:
+The `compose()` function is a utility function provided by libraries such as Ramda and Lodash. It takes multiple functions as arguments and returns a new function that applies those functions in reverse order. For example, if we have three functions `f(), g(), and h()`, we can compose them as follows:
 ```js
 const composed = _.compose(f, g, h);
 const result = composed(input);
@@ -59,18 +59,18 @@ const result = composed(input);
 
 This will apply the functions h(), g(), and f() in that order to the input data.
 
-2. Using the pipe() function: 
+2. **Using the pipe() function**: 
 
-The pipe() function is similar to the compose() function but applies the functions in the order they are provided. For example:
+The `pipe()` function is similar to the `compose()` function but applies the functions in the order they are provided. For example:
 ```js
 const piped = _.pipe(h, g, f);
 const result = piped(input);
 ```
 This will apply the functions f(), g(), and h() in that order to the input data.
 
-3. Using function chaining: 
+3. **Using function chaining:** 
 
-Function chaining is a technique where functions are called in a chain, with each function modifying the output of the previous function. This can be achieved using the dot notation in JavaScript. For example:
+Function chaining is a technique where functions are called in a chain, with each function modifying the output of the previous function. This can be achieved using _**the dot notation**_ in JavaScript. For example:
 ```js
 const result = input
   .h()
@@ -83,7 +83,7 @@ Function composition is a powerful technique that can simplify complex data tran
 
 ## Avoiding Shared state
 
-**Shared state** is any variable, object, or memory space that exists in a shared scope, or as the property of an object being passed between scopes. A shared scope can include global scope or closure scopes. Often, in object oriented programming, objects are shared between scopes by adding properties to other objects.
+**Shared state** is any variable, object, or memory space that exists in a shared scope, or as the property of an object being passed between scopes. A shared scope can include global scope or closure scope. Often, in object-oriented programming, objects are shared between scopes by adding properties to other objects.
 
 
 * Functional programming avoids shared state by relying on **immutable data structures** and **pure calculations** to derive new data from existing data.
@@ -116,12 +116,12 @@ In functional programming, immutability is the concept of _**creating data struc
 
 In JavaScript, we can create immutable data structures using various techniques such as:
 
-1. Using const keyword to declare variables: 
+1. **Using const keyword to declare variables:** 
 We can declare variables using the const keyword to ensure that their values cannot be reassigned. For example:
 ```js
 const x = 1; // x is immutable
 ```
-2. Using Object.freeze(): 
+2. **Using Object.freeze():**
 We can use the Object.freeze() method to make an object immutable. Once an object is frozen, its properties cannot be modified. For example:
 ```
 const obj = Object.freeze({ x: 1, y: 2 }); // obj is immutable
@@ -131,7 +131,7 @@ const obj = Object.freeze({ x: 1, y: 2 }); // obj is immutable
 obj.x = 3;
 console.log(obj); // { x: 1, y: 2 }
 ```
-3. Using libraries: 
+3. **Using libraries: **
 There are several libraries such as Immutable.js and Mori that provide immutable data structures for JavaScript.
 Here's an example of using immutability to create a new array with a modified element:
 ```js
@@ -181,7 +181,7 @@ Recursion can be a powerful technique for solving problems in functional program
 
 ## Declarative Programming
 
-Declarative programming is a programming paradigm that emphasizes the use of declarative statements to express what should be done, rather than how it should be done. In contrast to imperative programming, where code describes how to perform a task, declarative programming focuses on what the program should achieve.
+Declarative programming is a programming paradigm that _**emphasizes the use of declarative statements to express what should be done, rather than how it should be done.**_ In contrast to imperative programming, where code describes how to perform a task, declarative programming focuses on what the program should achieve.
 
 In functional programming, declarative programming is particularly powerful, since many functional programming languages provide high-level abstractions for common tasks, such as filtering, mapping, and reducing arrays. These abstractions allow developers to write code that is more concise and easier to understand.
 
@@ -195,7 +195,7 @@ console.log(evenNumbers); // [2, 4, 6]
 
 ## Things to avoid in functional programming 
 
-* Loops
+* **Loops**
     * while
     * do...while
     * for
@@ -203,10 +203,10 @@ console.log(evenNumbers); // [2, 4, 6]
     * for...in
     * Variable declarations with var or let
 
-* Variable declarations with var or let
-* Void functions
-* Object mutation (for example: o.x = 5;)
-* Array mutator methods
+* **Variable declarations with var or let**
+* **Void functions**
+* **Object mutation (for example: o.x = 5;)**
+* **Array mutator methods**
     * js
     * fill
     * pop
@@ -217,12 +217,12 @@ console.log(evenNumbers); // [2, 4, 6]
     * splice
     * unshift
 
-* Map mutator methods
+* **Map mutator methods**
    * clear
    * delete
    * set
 
-* Set mutator methods
+* **Set mutator methods**
    * add
    * clear
    * delete
