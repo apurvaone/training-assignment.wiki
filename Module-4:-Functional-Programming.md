@@ -193,3 +193,70 @@ const evenNumbers = numbers.filter(n => n % 2 === 0);
 console.log(evenNumbers); // [2, 4, 6]
 ```
 
+## Things to avoid in functional programming 
+
+* Loops
+    * while
+    * do...while
+    * for
+    * for...of
+    * for...in
+    * Variable declarations with var or let
+
+* Variable declarations with var or let
+* Void functions
+* Object mutation (for example: o.x = 5;)
+* Array mutator methods
+    * js
+    * fill
+    * pop
+    * push
+    * reverse
+    * shift
+    * sort
+    * splice
+    * unshift
+
+* Map mutator methods
+   * clear
+   * delete
+   * set
+
+* Set mutator methods
+   * add
+   * clear
+   * delete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
