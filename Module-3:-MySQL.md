@@ -455,6 +455,100 @@ Aggregate functions can also be used with the DISTINCT keyword to calculate the 
 It's important to note that aggregate functions can't be used in the `WHERE` clause, since the` WHERE` clause is used to filter rows before the aggregate function is applied. Instead, you should use the `HAVING `clause to filter the results after the aggregate function has been applied.
 
 
+## Views:
+A view in SQL is a virtual table based on the result set of an SQL query. It is used to simplify complex queries and provide a more concise and readable representation of data from multiple tables. Views do not store data themselves, but rather provide a way to retrieve data from the underlying tables.
+
+Creating a view in SQL involves defining a SELECT statement and giving it a name, and then executing the `CREATE VIEW` statement. Here is an example of creating a view:
+```sql
+CREATE VIEW customer_orders AS
+SELECT customers.name, orders.order_date, orders.order_total
+FROM customers
+INNER JOIN orders ON customers.customer_id = orders.customer_id;
+```
+This view, called "customer_orders," retrieves the name of the customer, the date of their orders, and the total cost of the orders from the "customers" and "orders" tables.
+
+Once a view is created, it can be queried like any other table:
+
+```sql
+SELECT * FROM customer_orders
+WHERE order_date > '2022-01-01';
+```
+This query will return all the customer orders that were placed after January 1st, 2022.
+
+## Temporary Tables:
+Temporary tables in SQL are tables that exist only for the duration of a user session or a transaction. They are useful for storing intermediate results that can be used in subsequent queries, or for isolating data that needs to be processed independently from other data.
+
+Temporary tables can be created in two ways:
+
+Using the `CREATE TEMPORARY TABLE` statement:
+```sql
+CREATE TEMPORARY TABLE temp_orders (
+    order_id INT PRIMARY KEY,
+    customer_id INT,
+    order_total DECIMAL(10,2)
+);
+
+INSERT INTO temp_orders (order_id, customer_id, order_total)
+SELECT order_id, customer_id, order_total
+FROM orders
+WHERE order_date > '2022-01-01';
+
+SELECT * FROM temp_orders;
+```
+In this example, a temporary table called "temp_orders" is created with three columns, and then data is inserted into it using a SELECT statement that retrieves orders placed after January 1st, 2022.
+
+Using the `SELECT INTO` statement:
+```sql
+SELECT order_id, customer_id, order_total
+INTO #temp_orders
+FROM orders
+WHERE order_date > '2022-01-01';
+
+SELECT * FROM #temp_orders;
+```
+This example creates a temporary table called "#temp_orders" using the SELECT INTO statement, which retrieves the same data as in the previous example.
+
+Temporary tables are automatically dropped when the user session or transaction ends, or when the table is explicitly dropped using the DROP TABLE statement.
+
+## Control flow statements
+
+### IF-THEN-ELSE statements: 
+These statements can be used to conditionally execute one or more SQL statements based on a specified condition. For example:
+```sql
+IF condition THEN
+    SQL statement;
+ELSE
+    SQL statement;
+END IF;
+```
+
+### CASE statements:
+These statements allow you to evaluate a condition and return a specific value based on the result. You can use this statement to perform different operations based on the result of a SELECT statement. For example:
+```sql
+SELECT column1, column2, CASE
+   WHEN condition1 THEN value1
+   WHEN condition2 THEN value2
+   ELSE value3
+END
+FROM table_name;
+```
+
+### WHILE loops:
+While loops can be used to repeatedly execute a block of SQL statements as long as a specified condition is true. For example:
+```sql
+WHILE condition DO
+    SQL statements;
+END WHILE;
+```
+
+### FOR loops:
+For loops can be used to iterate through a set of values and execute a block of SQL statements for each value. For example:
+```sql
+FOR variable IN value1..value2 LOOP
+    SQL statements;
+END LOOP;
+```
+
 ## Normalization
 
 Normalization is a process of organizing data in a relational database to reduce data redundancy and increase data integrity. The process involves dividing a table into smaller tables and defining relationships between them. Normalization helps to ensure that data is stored in a logical and efficient manner, and that data is not duplicated unnecessarily.
