@@ -55,6 +55,15 @@ salary FLOAT
 ```
 
 
+**Creating database:**
+```sql
+CREATE DATABASE example_database;
+```
+
+
+
+
+
 ### **2. ALTER**
 The `ALTER` command is used to modify the structure of an existing database object, such as a table, index, or view. It can be used to add, modify, or remove columns, constraints, or other properties of the object.
 
@@ -77,6 +86,16 @@ Example:
 ```sql
 DROP TABLE employees;
 ```
+
+
+**DROP DATABASE:**
+This command is used to delete an existing database.
+
+Example:
+```sql
+DROP DATABASE example_database;
+```
+
 
 
 ### **4. TRUNCATE**
