@@ -436,6 +436,49 @@ Aggregate functions can also be used with the DISTINCT keyword to calculate the 
 It's important to note that aggregate functions can't be used in the `WHERE` clause, since the` WHERE` clause is used to filter rows before the aggregate function is applied. Instead, you should use the `HAVING `clause to filter the results after the aggregate function has been applied.
 
 
+## Normalization
+
+Normalization is a process of organizing data in a relational database to reduce data redundancy and increase data integrity. The process involves dividing a table into smaller tables and defining relationships between them. Normalization helps to ensure that data is stored in a logical and efficient manner, and that data is not duplicated unnecessarily.
+
+Normalization in DBMS is typically categorized into several levels or normal forms.
+
+* **First Normal Form (1NF):** A table is in 1NF if it has a primary key and all columns are atomic (indivisible). In other words, each column in a table should contain only one value. For example, a table that contains multiple phone numbers in a single column is not in 1NF.
+
+* **Second Normal Form (2NF):** A table is in 2NF if it is in 1NF and all non-key columns are fully dependent on the primary key. This means that each non-key column in a table must be directly related to the primary key, and not to any other non-key column.
+
+* **Third Normal Form (3NF):** A table is in 3NF if it is in 2NF and there are no transitive dependencies. A transitive dependency occurs when a non-key column is dependent on another non-key column, which is in turn dependent on the primary key. In such cases, the non-key column should be moved to a separate table.
+
+* **Boyce-Codd Normal Form (BCNF):** A table is in BCNF if it is in 3NF and every determinant is a candidate key. A determinant is any attribute that uniquely determines another attribute.
+
+* **Fourth Normal Form (4NF):** A table is in 4NF if it is in BCNF and has no multi-valued dependencies. A multi-valued dependency occurs when a table has multiple independent relationships between the same two sets of attributes.
+
+Illustration:
+
+![normalizationedited](https://user-images.githubusercontent.com/57245377/232757541-05c8ad68-34e8-4c99-be6b-5167dea85928.jpg)
+
+
+## Keys in DBMS
+
+In a DBMS (Database Management System), a key is a unique identifier for a particular record or tuple in a table. Keys are essential to maintain data integrity and consistency in a database.
+
+There are several types of keys in a DBMS:
+
+* **Primary Key**: A primary key is a unique identifier for a record or tuple in a table. It cannot be null and must be unique for every record in the table. Primary keys are used to establish relationships between tables in a database. For example, consider a table called "students" that has a primary key of "student_id." This key is used to uniquely identify each student in the table.
+
+* **Foreign Key**: A foreign key is a key in one table that refers to the primary key of another table. It is used to establish relationships between tables in a database. For example, consider a table called "enrollments" that has a foreign key of "student_id" which refers to the primary key of the "students" table. This key is used to link the enrollment records to the corresponding student records.
+
+* **Candidate Key**: A candidate key is a set of one or more columns that can be used to uniquely identify a record or tuple in a table. It is a potential candidate for a primary key. For example, in a table of employees, the candidate keys could be "employee_id," "email," and "ssn."
+
+* **Alternate Key:** An alternate key is a candidate key that is not chosen as the primary key. For example, in a table of employees, the alternate keys could be "email" and "ssn" if "employee_id" is chosen as the primary key.
+
+* **Composite Key:** A composite key is a key that consists of two or more columns that together uniquely identify a record or tuple in a table. For example, in a table of orders, a composite key could be "order_id" and "order_date."
+
+* **Super Key:** A super key is a set of one or more columns that can be used to uniquely identify a record or tuple in a table. It is not necessarily the minimum set of columns required to uniquely identify a record. For example, in a table of employees, a super key could be "employee_id" and "email" together.
+
+In summary, keys play a vital role in a DBMS as they ensure data integrity and consistency. They are used to establish relationships between tables in a database and to uniquely identify records or tuples.
+
+
+
 
 
 
