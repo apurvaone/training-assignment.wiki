@@ -131,7 +131,7 @@ const obj = Object.freeze({ x: 1, y: 2 }); // obj is immutable
 obj.x = 3;
 console.log(obj); // { x: 1, y: 2 }
 ```
-3. **Using libraries: **
+3. **Using libraries:**
 There are several libraries such as Immutable.js and Mori that provide immutable data structures for JavaScript.
 Here's an example of using immutability to create a new array with a modified element:
 ```js
