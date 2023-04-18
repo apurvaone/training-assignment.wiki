@@ -154,3 +154,26 @@ In this example, we use the spread operator (...) to create a new array with the
 
 By using immutable data structures, we can create more predictable and maintainable code that is less prone to errors and easier to reason about.
 
+
+## Recursion
+
+Recursion is a technique in programming where a function calls itself to solve a problem that can be broken down into smaller sub-problems. Recursion is a powerful concept in functional programming and is particularly useful when working with data structures that have a recursive structure, such as trees, graphs, and lists.
+
+Here's an example of using recursion in JavaScript to compute the factorial of a number:
+
+```js
+function factorial(n) {
+  if (n === 0) {
+    return 1;
+  } else {
+    return n * factorial(n - 1);
+  }
+}
+
+
+console.log(factorial(5)); // 120
+```
+
+Recursion can be a powerful technique for solving problems in functional programming because it allows us to break down complex problems into smaller, more manageable sub-problems. However, it's important to be careful when using recursion, since it can lead to stack overflow errors if the function calls itself too many times without returning.
+
+
