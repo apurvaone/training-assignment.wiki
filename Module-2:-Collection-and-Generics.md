@@ -39,59 +39,187 @@ The _**java.util**_ package provides a set of classes that implement various col
 ![Collection-Framework-1](https://user-images.githubusercontent.com/57245377/231064173-8dd09c11-667b-4a70-bcb5-a8fe4dc93972.png)
 
 
-Example:
+### ArrayList: 
+ArrayList is a dynamic data structure in Java that implements the List interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of objects that can dynamically grow or shrink in size as needed. It is similar to an array but has additional functionality such as the ability to add and remove elements at any position within the list, as well as other methods for searching, sorting, and manipulating the data. ArrayList is widely used in Java programming for its flexibility and ease of use.
 
 ```java
-//ArrayList
-List<String> myList = new ArrayList<String>();
-myList.add("John");
-myList.add("Mary");
-myList.add("Bob");
+import java.util.ArrayList;
 
-//HashSet
-Set<Integer> mySet = new HashSet<Integer>();
-mySet.add(1);
-mySet.add(2);
-mySet.add(3);
-
-//HashMap
-Map<String, Integer> myMap = new HashMap<String, Integer>();
-myMap.put("John", 30);
-myMap.put("Mary", 25);
-myMap.put("Bob", 40);
-
-//LinkedList
-LinkedList<String> myLinkedList = new LinkedList<String>();
-myLinkedList.add("apple");
-myLinkedList.add("banana");
-myLinkedList.add("cherry");
-
-//Stack
-Stack<String> myStack = new Stack<String>();
-myStack.push("apple");
-myStack.push("banana");
-myStack.push("cherry");
-
-//Queue
-Queue<String> myQueue = new LinkedList<String>();
-myQueue.add("apple");
-myQueue.add("banana");
-myQueue.add("cherry");
-
-//TreeSet
-TreeSet<Integer> myTreeSet = new TreeSet<Integer>();
-myTreeSet.add(3);
-myTreeSet.add(1);
-myTreeSet.add(2);
-
-//Priority Queue
-PriorityQueue<String> myPriorityQueue = new PriorityQueue<String>();
-myPriorityQueue.add("apple");
-myPriorityQueue.add("banana");
-myPriorityQueue.add("cherry");
-
-
+public class ExampleArrayList {
+    public static void main(String[] args) {
+        
+        // Create an ArrayList to store integers
+        ArrayList<Integer> numbers = new ArrayList<Integer>();
+        
+        // Add some numbers to the ArrayList
+        numbers.add(1);
+        numbers.add(2);
+        numbers.add(3);
+        
+        // Print out the ArrayList
+        System.out.println("Numbers: " + numbers);
+        
+        // Access an element in the ArrayList
+        int firstNumber = numbers.get(0);
+        System.out.println("The first number is: " + firstNumber);
+        
+        // Remove an element from the ArrayList
+        numbers.remove(1);
+        System.out.println("Numbers after removing 2: " + numbers);
+        
+        // Check if the ArrayList contains an element
+        boolean containsThree = numbers.contains(3);
+        System.out.println("Does numbers contain 3? " + containsThree);
+        
+        // Get the size of the ArrayList
+        int size = numbers.size();
+        System.out.println("The size of the ArrayList is: " + size);
+        
+        // Loop through the ArrayList and print out each element
+        System.out.println("Printing out each element in numbers:");
+        for (int i = 0; i < numbers.size(); i++) {
+            int number = numbers.get(i);
+            System.out.println(number);
+        }
+    }
+}
 ```
+
+**Output:**
+
+Numbers: [1, 2, 3]\
+The first number is: 1\
+Numbers after removing 2:[1, 3]\
+Does numbers contain 3? true\
+The size of the ArrayList is: 2\
+Printing out each element in numbers:\
+1\
+3
+
+### Linked List
+LinkedList is a dynamic data structure in Java that implements the List and Deque interfaces and is part of the Java Collections Framework. It is similar to an ArrayList in that it provides a way to store and manipulate a collection of objects, but uses a linked list data structure internally to provide dynamic resizing and efficient insertion and deletion of elements.
+
+Here is an example of how to use some of the methods provided by the LinkedList class in Java:
+
+Example: 
+
+```java
+import java.util.LinkedList;
+
+public class ExampleLinkedList {
+    public static void main(String[] args) {
+        
+        // Create a LinkedList to store strings
+        LinkedList<String> names = new LinkedList<String>();
+        
+        // Add some names to the LinkedList
+        names.add("Alice");
+        names.add("Bob");
+        names.add("Charlie");
+        
+        // Print out the LinkedList
+        System.out.println("Names: " + names);
+        
+        // Access an element in the LinkedList
+        String firstPerson = names.getFirst();
+        System.out.println("The first person is: " + firstPerson);
+        
+        // Remove an element from the LinkedList
+        names.removeLast();
+        System.out.println("Names after removing Charlie: " + names);
+        
+        // Check if the LinkedList contains an element
+        boolean containsBob = names.contains("Bob");
+        System.out.println("Does names contain Bob? " + containsBob);
+        
+        // Get the size of the LinkedList
+        int size = names.size();
+        System.out.println("The size of the LinkedList is: " + size);
+        
+        // Loop through the LinkedList and print out each element
+        System.out.println("Printing out each name in names:");
+        for (String name : names) {
+            System.out.println(name);
+        }
+    }
+}
+```
+
+
+Output:
+
+Names: [Alice, Bob, Charlie]\
+The first person is: Alice\
+Names after removing Charlie: [Alice, Bob]\
+Does names contain Bob? true\
+The size of the LinkedList is: 2\
+Printing out each name in names:\
+Alice\
+Bob\
+```
+
+
+### Hashmap
+
+HashMap is a data structure in Java that implements the Map interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of key-value pairs, where each key is unique and maps to a specific value. The HashMap class uses hashing internally to provide constant-time performance for basic operations such as insertion, deletion, and lookup.
+
+```java
+import java.util.HashMap;
+
+public class ExampleHashMap {
+    public static void main(String[] args) {
+        
+        // Create a HashMap to store student grades
+        HashMap<String, Integer> grades = new HashMap<String, Integer>();
+        
+        // Add some grades to the HashMap
+        grades.put("Alice", 90);
+        grades.put("Bob", 80);
+        grades.put("Charlie", 95);
+        
+        // Print out the HashMap
+        System.out.println("Grades: " + grades);
+        
+        // Access a value in the HashMap using a key
+        int aliceGrade = grades.get("Alice");
+        System.out.println("Alice's grade is: " + aliceGrade);
+        
+        // Remove an element from the HashMap
+        grades.remove("Charlie");
+        System.out.println("Grades after removing Charlie: " + grades);
+        
+        // Check if the HashMap contains a key
+        boolean containsBob = grades.containsKey("Bob");
+        System.out.println("Does grades contain Bob? " + containsBob);
+        
+        // Get the size of the HashMap
+        int size = grades.size();
+        System.out.println("The size of the HashMap is: " + size);
+        
+        // Loop through the HashMap and print out each key-value pair
+        System.out.println("Printing out each student's name and grade:");
+        for (String name : grades.keySet()) {
+            int grade = grades.get(name);
+            System.out.println(name + ": " + grade);
+        }
+    }
+}
+```
+
+Output:
+
+Grades: {Alice=90, Bob=80, Charlie=95}\
+Alice's grade is: 90\
+Grades after removing Charlie: {Alice=90, Bob=80}\
+Does grades contain Bob? true\
+The size of the HashMap is: 2\
+Printing out each student's name and grade:\
+Alice: 90\
+Bob: 80\
+
+
+
+
 
 ## Comparator and Comparable interfaces
 
