@@ -39,7 +39,9 @@ The _**java.util**_ package provides a set of classes that implement various col
 ![Collection-Framework-1](https://user-images.githubusercontent.com/57245377/231064173-8dd09c11-667b-4a70-bcb5-a8fe4dc93972.png)
 
 
-### ArrayList: 
+
+
+* ### **ArrayList:** 
 ArrayList is a dynamic data structure in Java that implements the List interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of objects that can dynamically grow or shrink in size as needed. It is similar to an array but has additional functionality such as the ability to add and remove elements at any position within the list, as well as other methods for searching, sorting, and manipulating the data. ArrayList is widely used in Java programming for its flexibility and ease of use.
 
 ```java
@@ -96,7 +98,10 @@ Printing out each element in numbers:\
 1\
 3
 
-### Linked List
+
+
+
+* ### **Linked List**
 LinkedList is a dynamic data structure in Java that implements the List and Deque interfaces and is part of the Java Collections Framework. It is similar to an ArrayList in that it provides a way to store and manipulate a collection of objects, but uses a linked list data structure internally to provide dynamic resizing and efficient insertion and deletion of elements.
 
 Here is an example of how to use some of the methods provided by the LinkedList class in Java:
@@ -155,11 +160,12 @@ Does names contain Bob? true\
 The size of the LinkedList is: 2\
 Printing out each name in names:\
 Alice\
-Bob\
-```
+Bob
 
 
-### Hashmap
+
+
+* ### **Hashmap**
 
 HashMap is a data structure in Java that implements the Map interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of key-value pairs, where each key is unique and maps to a specific value. The HashMap class uses hashing internally to provide constant-time performance for basic operations such as insertion, deletion, and lookup.
 
@@ -215,8 +221,142 @@ Does grades contain Bob? true\
 The size of the HashMap is: 2\
 Printing out each student's name and grade:\
 Alice: 90\
-Bob: 80\
+Bob: 80
 
+
+
+
+
+* ### **Stack**
+
+Stack is a data structure in Java that implements the Last-In-First-Out (LIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the last element added is the first one to be removed. The Stack class provides several methods for adding, removing, and accessing elements in the stack.
+
+
+```java
+import java.util.Stack;
+
+public class ExampleStack {
+    public static void main(String[] args) {
+        
+        // Create a Stack to store some books
+        Stack<String> books = new Stack<String>();
+        
+        // Push some books onto the stack
+        books.push("The Great Gatsby");
+        books.push("To Kill a Mockingbird");
+        books.push("1984");
+        books.push("Pride and Prejudice");
+        
+        // Print out the stack
+        System.out.println("Books on the stack: " + books);
+        
+        // Peek at the top of the stack
+        String topBook = books.peek();
+        System.out.println("The top book on the stack is: " + topBook);
+        
+        // Pop the top element from the stack
+        String poppedBook = books.pop();
+        System.out.println("Popped book: " + poppedBook);
+        
+        // Print out the stack again
+        System.out.println("Books on the stack after popping: " + books);
+        
+        // Search for an element in the stack
+        int index = books.search("1984");
+        if (index != -1) {
+            System.out.println("1984 is at position " + index + " in the stack.");
+        } else {
+            System.out.println("1984 is not in the stack.");
+        }
+        
+        // Check if the stack is empty
+        boolean isEmpty = books.empty();
+        System.out.println("Is the stack empty? " + isEmpty);
+    }
+}
+```
+
+
+**Output:**
+
+Books on the stack: [The Great Gatsby, To Kill a Mockingbird, 1984, Pride and Prejudice]\
+The top book on the stack is: Pride and Prejudice\
+Popped book: Pride and Prejudice\
+Books on the stack after popping: [The Great Gatsby, To Kill a Mockingbird, 1984]\
+1984 is at position 1 in the stack.\
+Is the stack empty? false
+
+
+
+
+
+* ### **Queue**
+
+Queue is a data structure in Java that implements the First-In-First-Out (FIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the first element added is the first one to be removed. The Queue interface provides several methods for adding, removing, and accessing elements in the queue.
+
+Example
+```java
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class ExampleQueue {
+    public static void main(String[] args) {
+        
+        // Create a Queue to store some customers
+        Queue<String> customers = new LinkedList<String>();
+        
+        // Add some customers to the queue
+        customers.add("Alice");
+        customers.add("Bob");
+        customers.add("Charlie");
+        customers.add("Dave");
+        
+        // Print out the queue
+        System.out.println("Customers in the queue: " + customers);
+        
+        // Peek at the head of the queue
+        String firstCustomer = customers.peek();
+        System.out.println("The first customer in the queue is: " + firstCustomer);
+        
+        // Remove the head element from the queue
+        String removedCustomer = customers.remove();
+        System.out.println("Removed customer: " + removedCustomer);
+        
+        // Print out the queue again
+        System.out.println("Customers in the queue after removing one: " + customers);
+        
+        // Add a new customer to the queue
+        customers.add("Eve");
+        System.out.println("Added customer: Eve");
+        
+        // Print out the queue again
+        System.out.println("Customers in the queue after adding one: " + customers);
+        
+        // Check if the queue contains a specific element
+        boolean containsCharlie = customers.contains("Charlie");
+        System.out.println("Does the queue contain Charlie? " + containsCharlie);
+        
+        // Retrieve and remove the head of the queue
+        String retrievedCustomer = customers.poll();
+        System.out.println("Retrieved and removed customer: " + retrievedCustomer);
+        
+        // Print out the queue again
+        System.out.println("Customers in the queue after polling one: " + customers);
+    }
+}
+```
+
+**Output:**
+
+Customers in the queue: [Alice, Bob, Charlie, Dave]\
+The first customer in the queue is: Alice\
+Removed customer: Alice\
+Customers in the queue after removing one: [Bob, Charlie, Dave]\
+Added customer: Eve\
+Customers in the queue after adding one: [Bob, Charlie, Dave, Eve]\
+Does the queue contain Charlie? true\
+Retrieved and removed customer: Bob\
+Customers in the queue after polling one: [Charlie, Dave, Eve]\
 
 
 
