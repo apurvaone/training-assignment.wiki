@@ -130,7 +130,6 @@ myList.add(new Person("Bob", 40));
 Collections.sort(myList); // sorts by age in ascending order
 ```
 
-
 ## Comparator Example
 ```java
 import java.util.Comparator;
