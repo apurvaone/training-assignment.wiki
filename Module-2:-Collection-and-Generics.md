@@ -356,7 +356,7 @@ Added customer: Eve\
 Customers in the queue after adding one: [Bob, Charlie, Dave, Eve]\
 Does the queue contain Charlie? true\
 Retrieved and removed customer: Bob\
-Customers in the queue after polling one: [Charlie, Dave, Eve]\
+Customers in the queue after polling one: [Charlie, Dave, Eve]
 
 
 
