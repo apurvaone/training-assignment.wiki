@@ -42,7 +42,7 @@ The _**java.util**_ package provides a set of classes that implement various col
 
 
 * ### **ArrayList:** 
-ArrayList is a dynamic data structure in Java that implements the List interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of objects that can dynamically grow or shrink in size as needed. It is similar to an array but has additional functionality such as the ability to add and remove elements at any position within the list, as well as other methods for searching, sorting, and manipulating the data. ArrayList is widely used in Java programming for its flexibility and ease of use.
+`ArrayList` is a dynamic data structure in Java that implements the `List` interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of objects that can dynamically grow or shrink in size as needed. It is similar to an array but has additional functionality such as the ability to add and remove elements at any position within the list, as well as other methods for searching, sorting, and manipulating the data. `ArrayList` is widely used in Java programming for its flexibility and ease of use.
 
 ```java
 import java.util.ArrayList;
@@ -102,7 +102,7 @@ Printing out each element in numbers:\
 
 
 * ### **Linked List**
-LinkedList is a dynamic data structure in Java that implements the List and Deque interfaces and is part of the Java Collections Framework. It is similar to an ArrayList in that it provides a way to store and manipulate a collection of objects, but uses a linked list data structure internally to provide dynamic resizing and efficient insertion and deletion of elements.
+`LinkedList` is a dynamic data structure in Java that implements the `List` and `Deque` interfaces and is part of the Java Collections Framework. It is similar to an ArrayList in that it provides a way to store and manipulate a collection of objects, but uses a linked list data structure internally to provide dynamic resizing and efficient insertion and deletion of elements.
 
 Here is an example of how to use some of the methods provided by the LinkedList class in Java:
 
@@ -167,7 +167,7 @@ Bob
 
 * ### **Hashmap**
 
-HashMap is a data structure in Java that implements the Map interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of key-value pairs, where each key is unique and maps to a specific value. The HashMap class uses hashing internally to provide constant-time performance for basic operations such as insertion, deletion, and lookup.
+`HashMap` is a data structure in Java that implements the `Map` interface and is part of the Java Collections Framework. It provides a way to store and manipulate a collection of key-value pairs, where each key is unique and maps to a specific value. The `HashMap` class uses hashing internally to provide constant-time performance for basic operations such as insertion, deletion, and lookup.
 
 ```java
 import java.util.HashMap;
@@ -229,7 +229,7 @@ Bob: 80
 
 * ### **Stack**
 
-Stack is a data structure in Java that implements the Last-In-First-Out (LIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the last element added is the first one to be removed. The Stack class provides several methods for adding, removing, and accessing elements in the stack.
+`Stack` is a data structure in Java that implements the Last-In-First-Out (LIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the last element added is the first one to be removed. The `Stack` class provides several methods for adding, removing, and accessing elements in the stack.
 
 
 ```java
@@ -292,7 +292,7 @@ Is the stack empty? false
 
 * ### **Queue**
 
-Queue is a data structure in Java that implements the First-In-First-Out (FIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the first element added is the first one to be removed. The Queue interface provides several methods for adding, removing, and accessing elements in the queue.
+`Queue` is a data structure in Java that implements the First-In-First-Out (FIFO) principle. It is part of the Java Collections Framework and provides a way to store and manipulate a collection of elements in which the first element added is the first one to be removed. The `Queue` interface provides several methods for adding, removing, and accessing elements in the queue.
 
 Example
 ```java
