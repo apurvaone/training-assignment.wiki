@@ -599,6 +599,30 @@ Illustration:
 
 ![normalizationedited](https://user-images.githubusercontent.com/57245377/232757541-05c8ad68-34e8-4c99-be6b-5167dea85928.jpg)
 
+## Locks
+
+
+There are several types of locks that can be used in SQL:
+
+### Shared Locks (S-locks): 
+These locks allow multiple transactions to read a resource simultaneously, but only one transaction can write to it at a time. Shared locks are often used when a transaction needs to read data without modifying it.
+
+### Exclusive Locks (X-locks):
+These locks prevent any other transactions from accessing a resource, even for reading. Exclusive locks are used when a transaction needs to modify data, to ensure that no other transactions can access or modify the same data at the same time.
+
+### Update Locks (U-locks):
+These locks are a combination of shared and exclusive locks. They allow multiple transactions to read a resource simultaneously, but only one transaction can modify it at a time.
+
+### Intent Locks: 
+These locks are used to indicate the type of lock that a transaction intends to use on a resource. Intent locks are used to prevent deadlocks by allowing transactions to acquire all the required locks before accessing a resource.
+
+### Schema Locks: 
+These locks prevent any other transactions from modifying the schema of a database object, such as a table or view.
+
+In addition to these lock types, SQL also supports lock modes that specify the duration and scope of a lock. For example, a shared lock can be held for the duration of a transaction or for a specific statement and can apply to a single row or an entire table.
+
+It's important to use locks judiciously, as excessive locking can cause cont
+
 
 ## Keys in DBMS
 
