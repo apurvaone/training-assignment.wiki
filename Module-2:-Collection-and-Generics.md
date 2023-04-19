@@ -107,7 +107,7 @@ Here are the key differences between **`Comparable`** and **`Comparator`**:
 * The **`Comparable`** interface provides a single method, `compareTo()`, which takes one argument (the object to compare to) and returns an integer value indicating the order of the two objects. The Comparator interface provides a single method, `compare()`, which takes two arguments (the two objects to compare) and returns an integer value indicating their order.
 * **`Comparable`** is used when you want to define a default ordering for objects of a class, whereas **`Comparator`** is used when you want to define a custom ordering based on specific criteria.
 
-Comparable Example:
+**Comparable Example:**
 
 ```java
 public class Person implements Comparable<Person> {
@@ -130,7 +130,7 @@ myList.add(new Person("Bob", 40));
 Collections.sort(myList); // sorts by age in ascending order
 ```
 
-## Comparator Example
+**Comparator Example**
 ```java
 import java.util.Comparator;
 
