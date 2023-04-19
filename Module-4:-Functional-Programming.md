@@ -13,6 +13,7 @@ Functional code tends to be more concise, more predictable, and easier to test t
 * **Recursion**
 * **Declarative approach**
 * **Currying**
+* **Higher order functions**
 
 
 ## Pure Functions
@@ -214,6 +215,39 @@ add(3)(4); // Returns 7
 
 
 ```
+
+
+## Higher Order functions
+
+In JavaScript functional programming, a higher-order function is a function that either takes another function as an argument or returns a function as its result.
+
+Here are some examples of higher-order functions in JavaScript:
+
+### map: 
+This higher-order function takes a function as an argument and applies it to each element of an array, returning a new array with the results.
+```js
+const numbers = [1, 2, 3, 4];
+const doubledNumbers = numbers.map(number => number * 2);
+console.log(doubledNumbers); // [2, 4, 6, 8]
+```
+
+### filter: 
+This higher-order function takes a function as an argument and returns a new array with only the elements that pass a certain condition.
+```js
+const numbers = [1, 2, 3, 4];
+const evenNumbers = numbers.filter(number => number % 2 === 0);
+console.log(evenNumbers); // [2, 4]
+```
+
+### reduce: 
+This higher-order function takes a function as an argument and applies it to the elements of an array, returning a single value as the result.
+```js
+const numbers = [1, 2, 3, 4];
+const sum = numbers.reduce((acc, number) => acc + number, 0);
+console.log(sum); // 10
+```
+
+Higher-order functions are powerful tools in functional programming because they allow you to create abstractions and compose functions in interesting ways. By passing functions as arguments, you can create more generic and reusable code, and by returning functions as results, you can create functions that are customized for specific use cases.
 
 ## Things to avoid in functional programming 
 
