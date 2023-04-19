@@ -45,7 +45,7 @@ Pure Functions are preferred in functional programming because
 
 ## Funtion Composition
 
-In functional programming, function composition is the _**process of combining multiple functions into a single function to create more complex behaviour. **_ This can be achieved by passing the output of one function as the input of another function, creating a chain of functions that operate on the input data.
+In functional programming, function composition is the **process of combining multiple functions into a single function to create more complex behaviour.**_This can be achieved by passing the output of one function as the input of another function, creating a chain of functions that operate on the input data.
 
 In JavaScript, function composition can be implemented using** higher-order functions**, which are functions that take other functions as arguments or return functions as their results. There are several ways to compose functions in JavaScript:
 
