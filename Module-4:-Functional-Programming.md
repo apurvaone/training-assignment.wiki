@@ -13,6 +13,7 @@ Functional code tends to be more concise, more predictable, and easier to test t
 * **Recursion**
 * **Declarative approach**
 * **Currying**
+* **Partial Application**
 * **Higher order functions**
 
 
@@ -215,6 +216,21 @@ add(3)(4); // Returns 7
 
 
 ```
+
+
+## Partial Application
+
+Partial application is a technique in functional programming where a function that takes multiple arguments is transformed into a new function that takes fewer arguments by fixing some of its arguments. The resulting function can be called with the remaining arguments at a later time, or used as an argument to another function.
+
+```js
+function add(x, y) {
+  return x + y;
+}
+
+const addFive = add.bind(null, 5); // partial application
+console.log(addFive(3)); // 8
+console.log(addFive(7)); // 12
+``` 
 
 
 ## Higher Order functions
