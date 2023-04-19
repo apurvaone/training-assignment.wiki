@@ -12,6 +12,7 @@ Functional code tends to be more concise, more predictable, and easier to test t
 * Immutability
 * Recursion
 * Declarative approach
+* Currying
 
 
 ## Pure Functions
@@ -191,6 +192,27 @@ Here's an example of using declarative programming in JavaScript to filter an ar
 const numbers = [1, 2, 3, 4, 5, 6];
 const evenNumbers = numbers.filter(n => n % 2 === 0);
 console.log(evenNumbers); // [2, 4, 6]
+```
+
+
+## Currying
+
+Currying is a technique used in functional programming where a function that takes multiple arguments is transformed into a series of functions that take one argument each. The process of transforming a function that takes multiple arguments into a series of functions that take one argument each is called currying.
+
+For example, consider a function that takes two arguments add(x, y) and returns their sum. In a curried form, this function can be transformed into a function that takes one argument add(x) and returns another function that takes one argument add(x)(y) which returns the sum of x and y.
+
+```js
+
+function add(x) {
+  return function(y) {
+    return x + y;
+  }
+}
+
+// Usage:
+add(3)(4); // Returns 7
+
+
 ```
 
 ## Things to avoid in functional programming 
