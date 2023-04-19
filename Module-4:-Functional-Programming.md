@@ -6,13 +6,13 @@ Functional code tends to be more concise, more predictable, and easier to test t
 
 ## Features of Functional Programming
 
-* Pure functions
-* Function composition
-* Avoid shared state
-* Immutability
-* Recursion
-* Declarative approach
-* Currying
+* **Pure functions**
+* **Function composition**
+* **Avoid shared state**
+* **Immutability**
+* **Recursion**
+* **Declarative approach**
+* **Currying**
 
 
 ## Pure Functions
