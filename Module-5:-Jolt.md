@@ -41,6 +41,16 @@ There are several alternatives to Jolt for JSON transformation. Here are some po
 **5. Apache NiFi**: Apache NiFi is a data integration and processing framework that includes features for transforming and routing JSON data. It provides a visual interface for designing data flows and offers a wide range of processors for JSON manipulation, including transformation, enrichment, filtering, and routing.
 
 
+## Operations 
+
+JOLT contains the following types of operation:
+* **shift**
+* **default**
+* **remove**
+* **sort**
+* **cardinality**
+* **modify-default-beta**
+* **modify-overwrite-beta**
 
 
 
