@@ -32,7 +32,7 @@ There are several alternatives to Jolt for JSON transformation. Here are some po
 
 **1. JSONata**: JSONata is a lightweight query and transformation language specifically designed for JSON data. It allows you to perform complex transformations, filtering, and extraction of data using a concise and expressive syntax.
 
-**2. jq**:: jq is a command-line tool and programming language for JSON manipulation. It provides a range of operators and functions to filter, transform, and format JSON data. jq is widely used and known for its simplicity and power.
+**2. jq**: jq is a command-line tool and programming language for JSON manipulation. It provides a range of operators and functions to filter, transform, and format JSON data. jq is widely used and known for its simplicity and power.
 
 **3. JSONPath**: JSONPath is a query language for JSON, similar to XPath for XML. It allows you to navigate and extract data from JSON documents using a simple syntax. JSONPath can be used for basic transformation and data extraction tasks.
 
