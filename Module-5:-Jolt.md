@@ -41,6 +41,11 @@ There are several alternatives to Jolt for JSON transformation. Here are some po
 **5. Apache NiFi**: Apache NiFi is a data integration and processing framework that includes features for transforming and routing JSON data. It provides a visual interface for designing data flows and offers a wide range of processors for JSON manipulation, including transformation, enrichment, filtering, and routing.
 
 
+### Drawbacks of using Jolt
+
+* Jolt is not "stream" based, so if you have a very large Json document to transform you need to have enough memory to hold it.
+* The transform process will create and discard a lot of objects, so the garbage collector will have work to do.
+
 ## Operations 
 
 JOLT contains the following types of operation:
