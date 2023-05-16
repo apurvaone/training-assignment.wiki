@@ -266,6 +266,107 @@ The cardinality operation in Jolt can be used to change the cardinality of a JSO
 }
 ```
 
+### Modify-default-beta
+The "modify-default-beta" operation is used to modify existing fields in the output JSON or add new fields with default values if they don't exist.
+
+**Example:**
+
+**Input:**
+```json
+{
+  "products": [
+    {
+      "name": "Product A",
+      "price": 10
+    },
+    {
+      "name": "Product B",
+      "price": 20
+    }
+  ]
+}
+```
+
+**Transformation:**
+
+```json
+[
+  {
+    "operation": "modify-default-beta",
+    "spec": {
+      "products": {
+        "*": {
+          "manufacturer": "Manufacturer default"
+        }
+      }
+    }
+  }
+]
+```
+
+**Output:**
+
+```json
+
+{
+  "products" : [ {
+    "name" : "Produto A",
+    "price" : 10,
+    "manufacturer": "Manufacturer default"
+  }, {
+    "name" : "Produto B",
+    "price" : 20,
+    "manufacturer": "Manufacturer default"
+  } ]
+}
+```
+
+### Modify-overwrite-beta
+
+The "modify-overwrite-beta" operation is used to modify existing fields in the output JSON or add new fields, overwriting any existing values. It allows you to update fields regardless of their current values. The operation is defined using a JSON object that specifies the fields to modify or add along with their new values.
+
+**Example**
+
+**Input:**
+
+```json
+{
+  "data": {
+    "firstName": "John",
+    "lastName": "Smith"
+  }
+}
+```
+
+**Transformation:**
+```json
+[
+  {
+    "operation": "modify-overwrite-beta",
+    "spec": {
+      "data": {
+        "fullName": "=concat(@(1,firstName),' ',@(1,lastName))"
+      }
+    }
+  }
+]
+```
+
+**Output:**
+```json
+{
+  "data" : {
+    "firstName" : "John",
+    "lastName" : "Smith",
+    "fullName" : "John Smith"
+  }
+}
+```
+
+
+
+
+
 
 
 
