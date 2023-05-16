@@ -576,7 +576,8 @@ In RHS, on the other hand, it is applicable only to create lists and has the fun
     "value": 10, 
     "weight": 25 
   } 
-}```
+}
+```
 
 **Transformation:**
 ```
@@ -590,7 +591,8 @@ In RHS, on the other hand, it is applicable only to create lists and has the fun
       }
     }
   }
-]```
+]
+```
 
 **Output:*
 ```json
