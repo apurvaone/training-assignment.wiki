@@ -474,13 +474,14 @@ It uses the content of what is declared in the LHS to compose the structure of t
 
 ###  `@`
 
-References the value of a field or object contained in the input JSON
+References the value of a field or object contained in the input JSON, but has different effects depending on its usage.
 
 **Usage: LHS & RHS**
 
 **Example**
 
 
+**Input:**
 ```json
 
 {  
@@ -489,6 +490,74 @@ References the value of a field or object contained in the input JSON
 }
 ```
 
+
+** Transformation:**
+```json
+{  
+    "key": "code",  
+    "value": "123-ABC"
+}
+```
+
+**Output**
+```json
+{  
+    "product": {    
+        "code": "123-ABC"  
+    }
+}
+````
+
+
+### $
+
+References the name of a field or object contained in the input JSON to be used as the value of a field or object in the output JSON.
+**Usage: LHS**
+
+**Input:**
+
+```json
+
+{
+  "product": {
+    "name": "Product Example",
+    "value": 10,
+    "category": "CATEG-1",
+    "weight": 25
+  }
+}
+```
+
+**Output:**
+
+```json
+
+{
+  "product": [
+    "name",
+    "value",
+    "category",
+    "weight"
+  ]
+}
+```
+
+**Transformation:**
+
+```json
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "product": {
+        "*": {
+          "$": "product[]"
+        }
+      }
+    }
+  }
+]
+```
 
 
 
