@@ -148,3 +148,89 @@ It is used to add new fields or objects in a JSON if they do not already exist, 
 ```
 
 
+### remove
+
+Used to remove fields or objects from a JSON.
+Its use consists in navigating the input JSON structure to the desired level and informing the field to be removed.
+
+**Input JSON:**
+
+```json
+{
+  "name": "John",
+  "age": 25,
+  "address": {
+    "street": "123 Main St",
+    "city": "New York"
+  }
+} 
+```
+
+**Transformation:**
+```json
+[
+  {
+    "operation": "remove",
+    "spec": {
+      "age": "",
+      "address": {
+        "street": ""
+      }
+    }
+  }
+]
+```
+
+**Output JSON:**
+```json
+{
+  "name" : "John",
+  "address" : {
+    "city" : "New York"
+  }
+} 
+```
+
+### sort
+
+The sort operation in Jolt can be used to sort the fields and objects in a JSON in alphabetical order. The ordering of fields and objects cannot be configured, therefore all JSON will be affected. Only the fields and objects' names are ordered and not their values.
+
+**Input JSON:**
+```json
+{
+    "name": "John Doe",
+    "age": 30,
+    "address": "123 Main Street, Anytown, USA"
+  }
+```
+**Transformation:**
+
+```json
+[{
+  "operation": "sort"
+}]
+
+
+```
+
+**Output:**
+
+```json
+{
+  "address" : "123 Main Street, Anytown, USA",
+  "age" : 30,
+  "name" : "John Doe"
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
