@@ -224,6 +224,50 @@ The sort operation in Jolt can be used to sort the fields and objects in a JSON 
 ```
 
 
+### Cardinality
+
+The cardinality operation in Jolt can be used to change the cardinality of a JSON element. The cardinality of an element is the number of times it appears in the JSON. The cardinality operation can be used to change the cardinality of an element to a single value or to an array.
+
+**Input:**
+
+```json
+{
+  "products": {
+    "name": "Product A",
+    "id": "123-A",
+    "value": 10
+  }
+}
+```
+
+**Transformation:**
+
+```json
+[
+  {
+    "operation": "cardinality",
+    "spec": {
+      "products": "MANY"
+    }
+  }
+]
+```
+
+
+**Output:**
+
+```json
+{
+  "products" : [ {
+    "name": "Product A",
+    "id": "123-A",
+    "value": 10
+  } ]
+}
+```
+
+
+
 
 
 
