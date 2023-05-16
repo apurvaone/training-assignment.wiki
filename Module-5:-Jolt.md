@@ -363,6 +363,17 @@ The "modify-overwrite-beta" operation is used to modify existing fields in the o
 }
 ```
 
+## Wildcards
+
+Following are the commonly used wildcards in Jolt
+
+* Asterisk `*`
+* Ampersand `&`
+* At the `@`
+* Hash `#`
+* Pipe `|`
+* Dollar `$`
+
 
 
 
