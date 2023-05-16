@@ -630,7 +630,8 @@ Usage: LHS
     "name": "Customer Example",
     "email": "customer-example@email.com"
   }
-}```
+}
+```
 
 **Transformation**
 ```json
