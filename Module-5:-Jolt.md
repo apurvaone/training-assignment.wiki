@@ -375,7 +375,7 @@ Following are the commonly used wildcards in Jolt
 * Dollar `$`
 
 
-### `*` 
+### Asterisk `*` 
 
 In Jolt, the * operator, also known as the "star" operator or the "wildcard" operator, is used to perform transformations on multiple fields or elements in a JSON structure. It allows you to apply a specific operation to all fields or elements that match a given pattern or criteria.
 
@@ -384,7 +384,7 @@ In Jolt, the * operator, also known as the "star" operator or the "wildcard" ope
 Here's an example to illustrate the usage of the * operator in Jolt transformations:
 
 **Input JSON:**
-```
+```json
 {
   "person": {
     "firstName": "John",
@@ -400,7 +400,7 @@ Here's an example to illustrate the usage of the * operator in Jolt transformati
 ```
 
 **Transformation JSON:**
-```
+```json
 [
   {
     "operation": "modify-overwrite-beta",
@@ -417,7 +417,7 @@ Here's an example to illustrate the usage of the * operator in Jolt transformati
 ```
 
 **Output JSON:**
-```
+```json
 {
   "person" : {
     "firstName" : "Unknown",
@@ -431,6 +431,66 @@ Here's an example to illustrate the usage of the * operator in Jolt transformati
   }
 }
 ```
+
+
+### Ampersand `&`
+
+It uses the content of what is declared in the LHS to compose the structure of the output JSON, without the need to make this content explicit in the transformation. This wildcard is based on the navigation made during the transformation.
+
+**Usage: RHS**
+
+**Example**
+
+**Input:**
+```json
+{
+  "name": "Client Example",
+  "email": "client-example@email.com"
+}
+```
+
+**Transformation:**
+```json
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "name": "client.&",
+      "email": "client.&"
+    }
+  }
+]
+```
+
+**Output:**
+```json
+{
+  "client": {
+    "name": "Client Example",
+    "email": "client-example@email.com"
+  }
+}
+```
+
+###  `@`
+
+References the value of a field or object contained in the input JSON
+
+**Usage: LHS & RHS**
+
+**Example**
+
+
+```json
+
+{  
+    "key": "code",  
+    "value": "123-ABC"
+}
+```
+
+
+
 
 
 
