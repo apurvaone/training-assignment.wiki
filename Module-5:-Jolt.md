@@ -559,7 +559,50 @@ References the name of a field or object contained in the input JSON to be used 
 ]
 ```
 
+**#**
 
+If used in LHS, it has the function of entering values ​​manually in the output JSON.
+
+In RHS, on the other hand, it is applicable only to create lists and has the function of grouping certain content of the input JSON within the list to be created.
+
+**Usage: LHS & RHS**
+
+**Input:**
+
+```json
+{ 
+  "product": { 
+    "name": "Product Example", 
+    "value": 10, 
+    "weight": 25 
+  } 
+}```
+
+**Transformation:**
+```
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "product": {
+        "*": "product.&",
+        "#DEFAULT-CATEGORY": "product.category"
+      }
+    }
+  }
+]```
+
+**Output:*
+```json
+{
+  "product" : {
+    "category" : "DEFAULT-CATEGORY",
+    "name" : "Product Example",
+    "value" : 10,
+    "weight" : 25
+  }
+}
+```
 
 
 
