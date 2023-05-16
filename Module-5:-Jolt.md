@@ -375,6 +375,63 @@ Following are the commonly used wildcards in Jolt
 * Dollar `$`
 
 
+### `*` 
+
+In Jolt, the * operator, also known as the "star" operator or the "wildcard" operator, is used to perform transformations on multiple fields or elements in a JSON structure. It allows you to apply a specific operation to all fields or elements that match a given pattern or criteria.
+
+**Usage in** : **LHS**
+
+Here's an example to illustrate the usage of the * operator in Jolt transformations:
+
+**Input JSON:**
+```
+{
+  "person": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "age": 30
+  },
+  "address": {
+    "street": "123 Main St",
+    "city": "New York",
+    "postalCode": "10001"
+  }
+}
+```
+
+**Transformation JSON:**
+```
+[
+  {
+    "operation": "modify-overwrite-beta",
+    "spec": {
+      "person": {
+        "*": "Unknown"
+      },
+      "address": {
+        "*": "USA"
+      }
+    }
+  }
+]
+```
+
+**Output JSON:**
+```
+{
+  "person" : {
+    "firstName" : "Unknown",
+    "lastName" : "Unknown",
+    "age" : "Unknown"
+  },
+  "address" : {
+    "street" : "USA",
+    "city" : "USA",
+    "postalCode" : "USA"
+  }
+}
+```
+
 
 
 
