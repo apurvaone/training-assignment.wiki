@@ -53,4 +53,98 @@ JOLT contains the following types of operation:
 * **modify-overwrite-beta**
 
 
+### shift
+
+In Jolt, the "shift" operation is used to map fields from the input JSON to different field names in the output JSON. It allows you to rename fields or change their nesting level within the transformed JSON structure. The "shift" operation is defined using a JSON object that specifies the mapping rules for the fields.
+
+Here's an example to illustrate the usage of the "shift" operation:
+
+
+**Input Json:**
+```json
+
+{
+  "name": "John",
+  "age": 25,
+  "address": {
+    "street": "123 Main St",
+    "city": "New York"
+  }
+}
+``` 
+
+
+**Jolt Specification:** 
+
+```json
+
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "name": "firstName",
+      "age": "personAge",
+      "address": {
+        "street": "location.street",
+        "city": "location.city"
+      }
+    }
+  }
+]
+```
+
+**Output:**
+
+```json
+
+{
+  "firstName": "John",
+  "personAge": 25,
+  "location": {
+    "street": "123 Main St",
+    "city": "New York"
+  }
+}
+
+```
+
+### default
+
+
+It is used to add new fields or objects in a JSON if they do not already exist, also default operation is used to set default values for fields that are missing in the input JSON. It allows you to specify default values that will be assigned to fields in the output JSON if they are not present in the input JSON.
+
+**Input JSON:**
+
+```json
+{
+  "name": "John",
+  "age": 25
+}
+```
+
+**Jolt Specification:**
+
+```json
+[
+  {
+    "operation": "default",
+    "spec": {
+      "name": "Unknown",
+      "age": 0,
+      "gender": "Male"
+    }
+  }
+]
+```
+
+**Output JSON:**
+
+```json
+{
+  "name": "John",
+  "age": 25,
+  "gender": "Male"
+}
+```
+
 
