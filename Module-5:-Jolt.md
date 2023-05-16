@@ -26,6 +26,21 @@ The transformations can include operations such as renaming fields, removing fie
 * **Open-source and community-driven**: Jolt is an open-source library, and its development is driven by the community. This means that you can contribute to its development, report issues, and access community resources for support and guidance.
 
 
+### Jolt alternatives 
+
+There are several alternatives to Jolt for JSON transformation. Here are some popular ones:
+
+**1. JSONata**: JSONata is a lightweight query and transformation language specifically designed for JSON data. It allows you to perform complex transformations, filtering, and extraction of data using a concise and expressive syntax.
+
+**2. jq**:: jq is a command-line tool and programming language for JSON manipulation. It provides a range of operators and functions to filter, transform, and format JSON data. jq is widely used and known for its simplicity and power.
+
+**3. JSONPath**: JSONPath is a query language for JSON, similar to XPath for XML. It allows you to navigate and extract data from JSON documents using a simple syntax. JSONPath can be used for basic transformation and data extraction tasks.
+
+**4. Jackson**: Jackson is a popular Java library for JSON processing. While it primarily focuses on JSON serialization and deserialization, it also provides features for transforming JSON data using Java code. It offers a wide range of functionalities and flexibility for working with JSON in Java applications.
+
+**5. Apache NiFi**: Apache NiFi is a data integration and processing framework that includes features for transforming and routing JSON data. It provides a visual interface for designing data flows and offers a wide range of processors for JSON manipulation, including transformation, enrichment, filtering, and routing.
+
+
 
 
 
