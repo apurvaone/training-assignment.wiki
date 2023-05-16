@@ -559,7 +559,7 @@ References the name of a field or object contained in the input JSON to be used 
 ]
 ```
 
-**`#`**
+### `#`
 
 If used in LHS, it has the function of entering values ​​manually in the output JSON.
 
@@ -606,6 +606,46 @@ In RHS, on the other hand, it is applicable only to create lists and has the fun
 }
 ```
 
+### pipe `|`
+It allows referencing multiple fields or objects of an input JSON so that, regardless of the name of the field or object, its value is allocated to the same destination in the output JSON.
+
+**Usage: LHS**
+
+**Input:**
+
+```json
+Usage: LHS
+{
+  "customer": {
+    "fullName": "Customer Example",
+    "email": "customer-example@email.com"
+  }
+}
+```
+
+**Output:**
+```json
+{
+  "customer": {
+    "name": "Customer Example",
+    "email": "customer-example@email.com"
+  }
+}```
+
+**Transformation**
+```json
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "customer": {
+        "fullName|customerName": "customer.nome",
+        "email": "customer.&"
+      }
+    }
+  }
+]
+```
 
 
 
