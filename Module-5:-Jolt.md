@@ -614,7 +614,6 @@ It allows referencing multiple fields or objects of an input JSON so that, regar
 **Input:**
 
 ```json
-Usage: LHS
 {
   "customer": {
     "fullName": "Customer Example",
