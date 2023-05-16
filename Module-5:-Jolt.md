@@ -559,7 +559,7 @@ References the name of a field or object contained in the input JSON to be used 
 ]
 ```
 
-**#**
+**`#`**
 
 If used in LHS, it has the function of entering values ​​manually in the output JSON.
 
@@ -594,7 +594,7 @@ In RHS, on the other hand, it is applicable only to create lists and has the fun
 ]
 ```
 
-**Output:*
+**Output:**
 ```json
 {
   "product" : {
