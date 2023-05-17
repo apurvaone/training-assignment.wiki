@@ -514,6 +514,55 @@ References the value of a field or object contained in the input JSON, but has d
 ````
 
 
+**LHS Example:**
+
+**Input:**
+```json
+
+{
+  "products": [
+    {
+      "key": "code",
+      "value": "123-ABC"
+    },
+    {
+      "key2": "code",
+      "value2": "123-ABC"
+    }
+  ]
+}
+```
+
+**Transformation:**
+
+```json
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "products": {
+        "value": "product.@(1,key)",
+        "@(2,products)": "newproducts"
+      }
+    }
+  }
+]
+```
+**Output:**
+```json
+{
+  "newproducts" : [ {
+    "key" : "code",
+    "value" : "123-ABC"
+  }, {
+    "key2" : "code",
+    "value2" : "123-ABC"
+  } ]
+}
+```
+
+
+
 ### $
 
 References the name of a field or object contained in the input JSON to be used as the value of a field or object in the output JSON.
