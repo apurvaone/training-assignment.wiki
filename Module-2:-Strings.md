@@ -40,6 +40,17 @@ System.out.println(str);
 
 ```
 
+```java
+
+StringBuilder sb = new StringBuilder();
+sb.append("Hello");
+sb.append(" World");
+sb.append("!");
+
+String result = sb.toString();
+System.out.println(result); // Output: Hello World!
+```
+
 
 ## String Manipulation and Various Methods on String Class
 
