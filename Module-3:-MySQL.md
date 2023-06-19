@@ -515,14 +515,12 @@ Temporary tables are automatically dropped when the user session or transaction 
 
 ## Control flow statements
 
-### IF-THEN-ELSE statements: 
+## IF statement: 
 These statements can be used to conditionally execute one or more SQL statements based on a specified condition. For example:
 ```sql
-IF condition THEN
-    SQL statement;
-ELSE
-    SQL statement;
-END IF;
+SELECT id, first_name, last_name,
+       IF(first_name LIKE 'V%', 'Visible', 'Hidden') AS email_visibility
+FROM your_table;
 ```
 
 ### CASE statements:
