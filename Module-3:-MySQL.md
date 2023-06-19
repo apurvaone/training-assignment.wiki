@@ -123,11 +123,11 @@ RENAME TABLE employees TO staff;
 ### **6. COMMENT**
 The `COMMENT` command is used to add a comment or description to a database object, such as a table, column, or view. It can be used for documentation or reference purposes.
 
-Syntax: COMMENT ON object_type object_name IS 'comment_text'
 
 Example:
 ```sql
-COMMENT ON COLUMN employees.salary IS 'Monthly salary in USD'; 
+ALTER TABLE employees MODIFY COLUMN email VARCHAR(30) COMMENT 'official';
+
 ```
 
 
