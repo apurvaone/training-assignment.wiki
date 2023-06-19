@@ -130,7 +130,10 @@ ALTER TABLE employees MODIFY COLUMN email VARCHAR(30) COMMENT 'official';
 
 ```
 
-
+Viewing Comment:
+```sql
+SELECT COLUMN_NAME, COLUMN_COMMENT FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'employees' AND TABLE_SCHEMA = 'db2';
+```
 
 ### **7. CONSTRAINT**
 The `CONSTRAINT` command is used to add constraints to a table, such as a `primary key`, `foreign key`, or `unique` constraint. Constraints enforce rules or relationships between columns or tables.
